@@ -36,9 +36,11 @@
 - https://www.lensdrop.com/ - Unlimited stock photos for $199.00 / yr
 - https://www.pexels.com/ - Free stock photos
 - https://www.stockfreeimages.com/ - Free stock photos
+- https://www.eyeem.com/ - Authentic imagery and videos from 22 million photographers empowered by world-leading AI technology
 
 ## Open-Source ##
 - https://opensource.guide/best-practices/ - Best Practices for Maintainers
+- https://medium.com/@tomsoderlund/how-we-turned-github-issues-into-a-game-76128e24c0d0 - How we turned GitHub Issues into a game
 
 ## Donations & Promotion ##
 - https://www.producthunt.com/ - Discover your next favorite thing
