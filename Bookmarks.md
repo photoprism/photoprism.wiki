@@ -16,6 +16,7 @@
 - https://medium.com/analytics-vidhya/deploy-your-first-deep-learning-model-on-kubernetes-with-python-keras-flask-and-docker-575dc07d9e76 - Deploy Your First Deep Learning Model On Kubernetes With Python, Keras, Flask, and Docker
 - https://machinebox.io/ - A ready-to-use container image for machine learning (commercial)
 - https://github.com/jdeng/goface - Face Detector based on MTCNN, tensorflow and golang
+- https://www.veritone.com/ - Commercial provider auf "AI" tooling
 
 ## App Development ##
 - https://hackernoon.com/swift-access-ios-camera-and-photo-library-dc1dbe0cdd76 - Access iOS Camera and Photo Library
@@ -24,6 +25,9 @@
 ## Frontend Development ##
 - https://seregpie.github.io/VueWordCloud/ - Word cloud for VueJS
 - https://vuetifyjs.com/en/getting-started/quick-start - Vuetify Material Design UI docs
+- https://jamstack.org/ - Introduction to frontend development with a JAM stack
+- https://html5up.net/ - Beautiful HTML5 templates for landing pages etc
+- https://themes.gohugo.io/ - Themes for Hugo CMS
 
 ## APIs ##
 - https://developers.facebook.com/v2/products/instagram/ - Instagram Developer API
