@@ -1,20 +1,27 @@
 ## Open-Source ##
-
 - https://opensource.guide/best-practices/ - Best Practices for Maintainers
+- https://opencollective.com/ - Enables groups to quickly set up a collective, raise funds and manage them transparently
 
 ## Similar products ##
-
 - https://www.kwiltshoebox.com/ - Save your Photos & Videos to the Privacy of your Home and Access & Share them from Anywhere (appliance)
 - https://getmonument.com/ - Automatic backup and organization for your photos (appliance like Kwilt Shoebox)
 
 ## Photography Apps ##
+- https://www.deeparteffects.com/ - Deep Art Effects transforms your photos and videos into works of neural art using artistic style transfer of famous artists
 
-- https://www.deeparteffects.com/ - Deep Art Effects transforms your photos and videos into works of neural art using artistic style transfer of famous artists.
+## Stock Photos ##
+- https://unsplash.com/ - Beautiful, free photos
+- https://www.lensdrop.com/ - Unlimited stock photos for $199.00 / yr
+- https://www.pexels.com/ - Free stock photos
+- https://www.stockfreeimages.com/ - Free stock photos
+
+## Metadata ##
+- http://www.exiv2.org/tags.html - Standard Exif Tags
 
 ## Machine Learning ##
-
 - https://medium.com/analytics-vidhya/deploy-your-first-deep-learning-model-on-kubernetes-with-python-keras-flask-and-docker-575dc07d9e76 - Deploy Your First Deep Learning Model On Kubernetes With Python, Keras, Flask, and Docker
 - https://machinebox.io/ - A ready-to-use container image for machine learning (commercial)
 
 ## Infrastructure ##
 - https://hub.docker.com/r/jrcs/letsencrypt-nginx-proxy-companion/ - LetsEncrypt container for free https certs to use with nginx as proxy 
+- https://mattermost.com/ - Open source Slack-alternative in Golang and React
