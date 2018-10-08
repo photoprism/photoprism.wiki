@@ -6,6 +6,7 @@
 ## Photography Apps ##
 - https://www.deeparteffects.com/ - Deep Art Effects transforms your photos and videos into works of neural art using artistic style transfer of famous artists
 - https://shoeboxapp.com/ - Automatically backup your photos with Shoebox and view them from your phone, tablet and computer
+- http://us.leica-camera.com/Photography/Leica-Fotos/Leica-Fotos - Leica Fotos App
 
 ## Metadata ##
 - http://www.exiv2.org/tags.html - Standard Exif Tags
