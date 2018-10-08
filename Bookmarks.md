@@ -23,6 +23,12 @@
 - https://seregpie.github.io/VueWordCloud/ - Word cloud for VueJS
 - https://vuetifyjs.com/en/getting-started/quick-start - Vuetify Material Design UI docs
 
+## APIs ##
+- https://developers.facebook.com/v2/products/instagram/ - Instagram Developer API
+- https://developer.twitter.com/ - Twitter API
+- https://developers.facebook.com/docs/graph-api/photo-uploads/ - Facebook Photo API
+- https://developers.google.com/photos/ - Google Photos API
+
 ## Infrastructure ##
 - https://hub.docker.com/r/jrcs/letsencrypt-nginx-proxy-companion/ - LetsEncrypt container for free https certs to use with nginx as proxy 
 - https://mattermost.com/ - Open source Slack-alternative in Golang and React
