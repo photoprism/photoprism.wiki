@@ -31,6 +31,7 @@
 - https://forestry.io/docs/welcome/ - CMS as a service; generates static pages
 - https://gohugo.io/ - Hugo CMS (netlify and forestry use it)
 - https://github.com/github-changelog-generator/github-changelog-generator - Automatically generates a changelog from GitHub history
+- https://github.com/filebrowser/filebrowser - Web filebrowser developed in Go
 
 ## Stock Photos ##
 - https://unsplash.com/ - Beautiful, free photos
