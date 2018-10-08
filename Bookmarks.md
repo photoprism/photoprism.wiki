@@ -1,11 +1,3 @@
-## Open-Source ##
-- https://opensource.guide/best-practices/ - Best Practices for Maintainers
-
-## Donations & Promotion ##
-- https://www.producthunt.com/ - Discover your next favorite thing
-- https://opencollective.com/ - Enables groups to quickly set up a collective, raise funds and manage them transparently
-- https://www.gofundme.com/ - Free fundraising for the people and causes you care about
-
 ## Similar products ##
 - https://www.kwiltshoebox.com/ - Save your Photos & Videos to the Privacy of your Home and Access & Share them from Anywhere (appliance)
 - https://getmonument.com/ - Automatic backup and organization for your photos (appliance like Kwilt Shoebox)
@@ -13,12 +5,6 @@
 ## Photography Apps ##
 - https://www.deeparteffects.com/ - Deep Art Effects transforms your photos and videos into works of neural art using artistic style transfer of famous artists
 - https://shoeboxapp.com/ - Automatically backup your photos with Shoebox and view them from your phone, tablet and computer
-
-## Stock Photos ##
-- https://unsplash.com/ - Beautiful, free photos
-- https://www.lensdrop.com/ - Unlimited stock photos for $199.00 / yr
-- https://www.pexels.com/ - Free stock photos
-- https://www.stockfreeimages.com/ - Free stock photos
 
 ## Metadata ##
 - http://www.exiv2.org/tags.html - Standard Exif Tags
@@ -44,3 +30,17 @@
 - https://forestry.io/docs/welcome/ - CMS as a service; generates static pages
 - https://gohugo.io/ - Hugo CMS (netlify and forestry use it)
 - https://github.com/github-changelog-generator/github-changelog-generator - Automatically generates a changelog from GitHub history
+
+## Stock Photos ##
+- https://unsplash.com/ - Beautiful, free photos
+- https://www.lensdrop.com/ - Unlimited stock photos for $199.00 / yr
+- https://www.pexels.com/ - Free stock photos
+- https://www.stockfreeimages.com/ - Free stock photos
+
+## Open-Source ##
+- https://opensource.guide/best-practices/ - Best Practices for Maintainers
+
+## Donations & Promotion ##
+- https://www.producthunt.com/ - Discover your next favorite thing
+- https://opencollective.com/ - Enables groups to quickly set up a collective, raise funds and manage them transparently
+- https://www.gofundme.com/ - Free fundraising for the people and causes you care about
