@@ -11,6 +11,7 @@
 - http://www.exiv2.org/tags.html - Standard Exif Tags
 
 ## Machine Learning ##
+- http://playground.tensorflow.org/ - Experiment with neural networks in your browser
 - https://medium.com/analytics-vidhya/deploy-your-first-deep-learning-model-on-kubernetes-with-python-keras-flask-and-docker-575dc07d9e76 - Deploy Your First Deep Learning Model On Kubernetes With Python, Keras, Flask, and Docker
 - https://machinebox.io/ - A ready-to-use container image for machine learning (commercial)
 - https://github.com/jdeng/goface - Face Detector based on MTCNN, tensorflow and golang
@@ -38,6 +39,7 @@
 - https://gohugo.io/ - Hugo CMS (netlify and forestry use it)
 - https://github.com/github-changelog-generator/github-changelog-generator - Automatically generates a changelog from GitHub history
 - https://github.com/filebrowser/filebrowser - Web filebrowser developed in Go
+- https://portainer.io/ - Docker Web UI
 
 ## Stock Photos ##
 - https://unsplash.com/ - Beautiful, free photos
