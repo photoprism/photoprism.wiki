@@ -25,3 +25,8 @@
 ## Infrastructure ##
 - https://hub.docker.com/r/jrcs/letsencrypt-nginx-proxy-companion/ - LetsEncrypt container for free https certs to use with nginx as proxy 
 - https://mattermost.com/ - Open source Slack-alternative in Golang and React
+- https://readthedocs.org/ - Free documentation hosting/rendering
+- https://www.netlify.com/ - CMS as a service; generates static pages (can be used for hosting a blog etc)
+- https://forestry.io/docs/welcome/ - CMS as a service; generates static pages
+- https://gohugo.io/ - Hugo CMS (netlify and forestry use it)
+- https://github.com/github-changelog-generator/github-changelog-generator - Automatically generates a changelog from GitHub history
