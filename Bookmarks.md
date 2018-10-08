@@ -1,6 +1,10 @@
 ## Open-Source ##
 - https://opensource.guide/best-practices/ - Best Practices for Maintainers
+
+## Donations & Promotion ##
+- https://www.producthunt.com/ - Discover your next favorite thing
 - https://opencollective.com/ - Enables groups to quickly set up a collective, raise funds and manage them transparently
+- https://www.gofundme.com/ - Free fundraising for the people and causes you care about
 
 ## Similar products ##
 - https://www.kwiltshoebox.com/ - Save your Photos & Videos to the Privacy of your Home and Access & Share them from Anywhere (appliance)
@@ -8,6 +12,7 @@
 
 ## Photography Apps ##
 - https://www.deeparteffects.com/ - Deep Art Effects transforms your photos and videos into works of neural art using artistic style transfer of famous artists
+- https://shoeboxapp.com/ - Automatically backup your photos with Shoebox and view them from your phone, tablet and computer
 
 ## Stock Photos ##
 - https://unsplash.com/ - Beautiful, free photos
@@ -21,6 +26,15 @@
 ## Machine Learning ##
 - https://medium.com/analytics-vidhya/deploy-your-first-deep-learning-model-on-kubernetes-with-python-keras-flask-and-docker-575dc07d9e76 - Deploy Your First Deep Learning Model On Kubernetes With Python, Keras, Flask, and Docker
 - https://machinebox.io/ - A ready-to-use container image for machine learning (commercial)
+- https://github.com/jdeng/goface - Face Detector based on MTCNN, tensorflow and golang
+
+## App Development ##
+- https://hackernoon.com/swift-access-ios-camera-and-photo-library-dc1dbe0cdd76 - Access iOS Camera and Photo Library
+- https://github.com/Alamofire/Alamofire - HTTP Networking library for Swift
+
+## Frontend Development ##
+- https://seregpie.github.io/VueWordCloud/ - Word cloud for VueJS
+- https://vuetifyjs.com/en/getting-started/quick-start - Vuetify Material Design UI docs
 
 ## Infrastructure ##
 - https://hub.docker.com/r/jrcs/letsencrypt-nginx-proxy-companion/ - LetsEncrypt container for free https certs to use with nginx as proxy 
