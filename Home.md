@@ -9,7 +9,7 @@ Table of Contents
 + [Use Cases](Use-Cases) - the big picture of what the app does (or does not)
 + [Glossary](Glossary) - definition of terms and acronyms
 + [Infrastructure](Infrastructure) - server infrastructure and domains
-+ [Bookmarks](Bookmarks) - URLs of related products/projects, photography resources or technical tutorials
++ [Bookmarks](Bookmarks) - URLs of related projects, photography resources and technical tutorials
 + [FAQ](FAQ) - frequently asked questions
 
 Contributing
