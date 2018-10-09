@@ -1,11 +1,9 @@
-Welcome to the [PhotoPrism](https://photoprism.org/) wiki ☕️
+Welcome to the [PhotoPrism](https://photoprism.org/) Developer's Guide ☕️
 
 Table of Contents
 -----------------
 
-+ [Developer Guide](Developer-Guide) - getting started and other helpful information for developers
-+ [Motivation](Motivation) - why we are doing this and why you might want to help us
-+ [Contributors](Contributors) - people contributing to this project
++ [Getting started](Developer-Guide) - how to set up you development environment
 + [Use Cases](Use-Cases) - the big picture of what the app does (or does not)
 + [Glossary](Glossary) - definition of terms and acronyms
 + [Infrastructure](Infrastructure) - server infrastructure and domains
