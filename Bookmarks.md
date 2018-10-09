@@ -46,7 +46,7 @@
 - https://www.netlify.com/ - CMS as a service; generates static pages (can be used for hosting a blog etc)
 - https://forestry.io/docs/welcome/ - CMS as a service; generates static pages
 - https://gohugo.io/ - Hugo CMS (netlify and forestry use it)
-- https://github.com/github-changelog-generator/github-changelog-generator - Automatically generates a changelog from GitHub history
+- https://github.com/git-chglog/git-chglog - CHANGELOG generator implemented in Go 
 - https://github.com/filebrowser/filebrowser - Web filebrowser developed in Go
 - https://portainer.io/ - Docker Web UI
 
