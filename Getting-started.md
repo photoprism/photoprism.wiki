@@ -1,5 +1,5 @@
-Setup
------
+Installation
+------------
 
 Before you start, make sure you got Git and Docker installed on your system.
 Instead of using Docker, you can also setup your own runtime environment
