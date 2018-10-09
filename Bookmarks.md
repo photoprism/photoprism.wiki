@@ -74,3 +74,6 @@
 - https://www.producthunt.com/ - Discover your next favorite thing
 - https://opencollective.com/ - Enables groups to quickly set up a collective, raise funds and manage them transparently
 - https://www.gofundme.com/ - Free fundraising for the people and causes you care about
+- https://blog.cwrichardkim.com/how-to-get-hundreds-of-stars-on-your-github-project-345b065e20a2 - How To Get Thousands of Stars on Your Github Project
+- https://hackernoon.com/how-to-get-stars-and-be-github-1-5df4204a8cad - How to get stars and be GitHub #1
+- https://medium.freecodecamp.org/how-to-get-up-to-3500-github-stars-in-one-week-339102b62a8f - How to get up to 3500+ GitHub stars in one week — and why that’s important.
