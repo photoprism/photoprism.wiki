@@ -47,7 +47,7 @@ All other paths contain Go source code and scripts used for building the applica
 
 Web Frontend
 ------------
-Open a terminal an type `photoprism start` to start the built-in server. It will listen on port 80 by default.
+Open a terminal an type `photoprism start` to start the built-in server. It will listen on port 2342 by default.
 The UI is based on [Vuetify](https://vuetifyjs.com/en/), a Material Design component framework for Vue.js 2.
 
 Command-line Interface
