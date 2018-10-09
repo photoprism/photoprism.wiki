@@ -60,6 +60,7 @@
 ## Open-Source ##
 - https://opensource.guide/best-practices/ - Best Practices for Maintainers
 - https://medium.com/@tomsoderlund/how-we-turned-github-issues-into-a-game-76128e24c0d0 - How we turned GitHub Issues into a game
+- https://gopherize.me/ - Create your power animal
 
 ## Donations & Promotion ##
 - https://www.producthunt.com/ - Discover your next favorite thing
