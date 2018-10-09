@@ -1,5 +1,7 @@
 Welcome to the [PhotoPrism](https://photoprism.org/) Developer's Guide ☕️
 
+The full documentation can be found on [docs.photoprism.org](https://docs.photoprism.org/en/latest/).
+
 Table of Contents
 -----------------
 
