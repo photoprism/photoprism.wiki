@@ -3,7 +3,7 @@ Welcome to the [PhotoPrism](https://photoprism.org/) Developer's Guide ☕️
 Table of Contents
 -----------------
 
-+ [Getting started](Getting-started) - how to set up you development environment
++ [Getting started](installation) - how to set up you development environment
 + [Use Cases](Use-Cases) - the big picture of what the app does (or does not)
 + [Glossary](Glossary) - definition of terms and acronyms
 + [Infrastructure](Infrastructure) - server infrastructure and domains
