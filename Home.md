@@ -4,7 +4,7 @@ The full documentation can be found on [docs.photoprism.org](https://docs.photop
 
 ## Table of Contents ##
 
-+ [Getting started](Installation) - how to set up you development environment
++ [Getting started](Installation) - how to set up your development environment
 + [Screenshots](Screenshots) - development of our user interface in time lapse ⏱
 + [Use Cases](Use-Cases) - the big picture of what the app does (or does not)
 + [Glossary](Glossary) - definition of terms and acronyms
