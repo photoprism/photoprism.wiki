@@ -1,6 +1,6 @@
-Welcome to the [PhotoPrism](https://photoprism.org/) Developer's Guide ☕️
+# Developer Guide ☕️ #
 
-The full documentation can be found on [docs.photoprism.org](https://docs.photoprism.org/en/latest/).
+Our user guide can be found on [docs.photoprism.org](https://docs.photoprism.org/en/latest/)
 
 ## Table of Contents ##
 
