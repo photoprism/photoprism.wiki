@@ -3,7 +3,12 @@
 - https://www.kwiltshoebox.com/ - Save your Photos & Videos to the Privacy of your Home and Access & Share them from Anywhere (appliance)
 - https://getmonument.com/ - Automatic backup and organization for your photos (appliance like Kwilt Shoebox)
 
-## Photography Apps ##
+## Public Cloud ##
+- https://www.flickr.com/ - Flickr
+- https://photos.google.com/ - Google Photos
+- https://www.magentacloud.de/ - Deutsche Telekom (for Germany)
+
+## Photo Apps ##
 - https://www.deeparteffects.com/ - Deep Art Effects transforms your photos and videos into works of neural art using artistic style transfer of famous artists
 - https://shoeboxapp.com/ - Automatically backup your photos with Shoebox and view them from your phone, tablet and computer
 - http://us.leica-camera.com/Photography/Leica-Fotos/Leica-Fotos - Leica Fotos App
