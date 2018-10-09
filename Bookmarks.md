@@ -22,6 +22,9 @@
 ## App Development ##
 - https://hackernoon.com/swift-access-ios-camera-and-photo-library-dc1dbe0cdd76 - Access iOS Camera and Photo Library
 - https://github.com/Alamofire/Alamofire - HTTP Networking library for Swift
+- https://gobuffalo.io/en - A Go web development eco-system, designed to make the life of a Go web developer easier
+- https://github.com/gobuffalo/pop - A database abstraction layer for Go
+- https://github.com/jinzhu/gorm - Another database abstraction layer for Go
 
 ## Frontend Development ##
 - https://seregpie.github.io/VueWordCloud/ - Word cloud for VueJS
