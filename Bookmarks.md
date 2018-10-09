@@ -37,6 +37,7 @@
 - https://jamstack.org/ - Introduction to frontend development with a JAM stack
 - https://html5up.net/ - Beautiful HTML5 templates for landing pages etc
 - https://themes.gohugo.io/ - Themes for Hugo CMS
+- https://github.com/snorpey/jpg-glitch - JPEG Glitch lib for JS
 
 ## APIs ##
 - https://developers.facebook.com/v2/products/instagram/ - Instagram Developer API
