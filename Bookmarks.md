@@ -25,6 +25,7 @@
 - https://machinebox.io/ - A ready-to-use container image for machine learning (commercial)
 - https://github.com/jdeng/goface - Face Detector based on MTCNN, tensorflow and golang
 - https://www.veritone.com/ - Commercial provider auf "AI" tooling
+- https://www.forgetit-project.eu/en/home/ - ForgetIT: Concise Preservation by combining Managed Forgetting and Contextualized Remembering
 
 ## App Development ##
 - https://hackernoon.com/swift-access-ios-camera-and-photo-library-dc1dbe0cdd76 - Access iOS Camera and Photo Library
