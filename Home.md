@@ -4,9 +4,9 @@ Our user guide can be found on [docs.photoprism.org](https://docs.photoprism.org
 
 ## Table of Contents ##
 
-+ [Getting started](Installation) - how to set up your development environment
++ [Installation](Installation) - how to set up your development environment
 + [Screenshots](Screenshots) - development of our user interface in time lapse ⏱
-+ [Use Cases](Use-Cases) - the big picture of what the app does (or does not)
++ [Inspiration](Inspiration) - collection of links and feedback on social media
 + [Glossary](Glossary) - definition of terms and acronyms
 + [Infrastructure](Infrastructure) - server infrastructure and domains
 + [Bookmarks](Bookmarks) - URLs of related projects, photography resources and technical tutorials
