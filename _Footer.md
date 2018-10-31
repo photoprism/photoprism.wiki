@@ -1,0 +1,1 @@
+Our developer guide is open to editing by anyone with a GitHub account. Because renaming of pages in the wiki can break external links, please ask before renaming or removing any wiki page.
