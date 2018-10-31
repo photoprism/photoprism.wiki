@@ -2,6 +2,9 @@ This wiki contains information targeted to developers. Our user guide can be fou
 
 ## Developer Guide ☕️ ##
 + [[Installation]] - how to set up your development environment
++ [[Directories]] - directory overview
++ [[Frontend]] - how to build and start the Web UI
++ [[Commands]] - command-line interface
 + [[Screenshots]] - development of our user interface in time lapse ⏱
 + [[Inspiration]] - collection of links and feedback on social media
 + [[TensorFlow]] - information concerning the use of TensorFlow
