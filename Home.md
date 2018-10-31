@@ -1,15 +1,14 @@
 This wiki contains information targeted to developers. Our user guide can be found on [docs.photoprism.org](https://docs.photoprism.org/en/latest/).
 
 ## Developer Guide ☕️ ##
-
-+ [Installation](Installation) - how to set up your development environment
-+ [Screenshots](Screenshots) - development of our user interface in time lapse ⏱
-+ [Inspiration](Inspiration) - collection of links and feedback on social media
-+ [TensorFlow](TensorFlow) - information concerning the use of TensorFlow
-+ [Glossary](Glossary) - definition of terms and acronyms
-+ [Infrastructure](Infrastructure) - server infrastructure and domains
-+ [Bookmarks](Bookmarks) - URLs of related projects, photography resources and technical tutorials
-+ [FAQ](FAQ) - frequently asked questions
++ [[Installation]] - how to set up your development environment
++ [[Screenshots]] - development of our user interface in time lapse ⏱
++ [[Inspiration]] - collection of links and feedback on social media
++ [[TensorFlow]] - information concerning the use of TensorFlow
++ [[Glossary]] - definition of terms and acronyms
++ [[Infrastructure]] - server infrastructure and domains
++ [[Bookmarks]] - URLs of related projects, photography resources and technical tutorials
++ [[FAQ]] - frequently asked questions
 
 ## Package Documentation (GoDoc) ##
 + [cmd/photoprism](https://godoc.org/github.com/photoprism/photoprism/cmd/photoprism) - main application
