@@ -6,6 +6,8 @@ This wiki contains information targeted to developers. Our user guide can be fou
 + [[Config]] - configuration parameters and methods
 + [[Frontend]] - how to build and start the Web UI
 + [[Commands]] - command-line interface
++ [[Importing]] - adding photos
++ [[Indexing]] - updating the existing index
 + [[Screenshots]] - development of our user interface in time lapse ⏱
 + [[Inspiration]] - collection of links and feedback on social media
 + [[TensorFlow]] - information concerning the use of TensorFlow
