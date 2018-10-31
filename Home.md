@@ -11,6 +11,7 @@ This wiki contains information targeted to developers. Our user guide can be fou
 + [FAQ](FAQ) - frequently asked questions
 
 ## Package Documentation (GoDoc) ##
++ [cmd/photoprism](https://godoc.org/github.com/photoprism/photoprism/cmd/photoprism) - main application
 + [internal/photoprism](https://godoc.org/github.com/photoprism/photoprism/internal/photoprism) - main library package
 + [internal/server](https://godoc.org/github.com/photoprism/photoprism/internal/server) - server initialization and routing
 + [internal/api](https://godoc.org/github.com/photoprism/photoprism/internal/api) - server api 
