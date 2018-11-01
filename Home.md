@@ -5,15 +5,18 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[Installation]] - how to set up your development environment
   + [[Directories]] - directory overview
   + [[Config]] - configuration parameters and methods
+  + [[Storage]] - database and file system storage explained
+  + [[GitHub]] - how we use GitHub
+  + [[Tests]] - unit and acceptance testing
 + [[Frontend]] - how to build and start the Web UI
+  + [[Screenshots]] - development of our user interface in time lapse ⏱
 + [[Commands]] - command-line interface
   + [[Importing]] - adding photos
   + [[Indexing]] - updating the existing index
-+ [[Screenshots]] - development of our user interface in time lapse ⏱
 + [[Technologies]]
-  + [[Docker]] - our docker environment
-  + [[TensorFlow]] - information concerning the use of TensorFlow
   + [[Golang]] - helpful hints and resources for newbies
+  + [[TensorFlow]] - information concerning the use of TensorFlow
+  + [[Docker]] - our docker environment
 + [[Infrastructure]] - server infrastructure and domains
   + [[Homepage]] - things related to our public homepage
   + [[Documentation]] - docs.photoprism.org
