@@ -1,19 +1,25 @@
 This wiki contains information targeted to developers. Our user guide can be found on [docs.photoprism.org](https://docs.photoprism.org/en/latest/).
 
 ## Developer Guide ☕️ ##
-+ [[Installation]] - how to set up your development environment
-+ [[Directories]] - directory overview
-+ [[Config]] - configuration parameters and methods
++ Getting started...
+  + [[Installation]] - how to set up your development environment
+  + [[Directories]] - directory overview
+  + [[Config]] - configuration parameters and methods
 + [[Frontend]] - how to build and start the Web UI
 + [[Commands]] - command-line interface
-+ [[Importing]] - adding photos
-+ [[Indexing]] - updating the existing index
+  + [[Importing]] - adding photos
+  + [[Indexing]] - updating the existing index
 + [[Screenshots]] - development of our user interface in time lapse ⏱
-+ [[Inspiration]] - collection of links and feedback on social media
-+ [[TensorFlow]] - information concerning the use of TensorFlow
-+ [[Glossary]] - definition of terms and acronyms
++ [[Technologies]]
+  + [[Docker]] - our docker environment
+  + [[TensorFlow]] - information concerning the use of TensorFlow
+  + [[Golang]] - helpful hints and resources for newbies
 + [[Infrastructure]] - server infrastructure and domains
+  + [[Homepage]] - things related to our public homepage
+  + [[Documentation]] - docs.photoprism.org
++ [[Inspiration]] - collection of links and feedback on social media
 + [[Bookmarks]] - URLs of related projects, photography resources and technical tutorials
++ [[Glossary]] - definition of terms and acronyms
 + [[FAQ]] - frequently asked questions
 
 ## Package Documentation (GoDoc) ##
