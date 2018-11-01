@@ -1,3 +1,5 @@
+Collection of links, ideas and feedback. Only keep what is (still) relevant.
+
 ## Links ##
 * https://www.reddit.com/r/golang/comments/9nwjpf/photoprism_personal_photo_management_powered_by/
 * https://www.reddit.com/r/selfhosted/comments/9op2kn/photoprism_new_selfhosted_free_software_photo/
