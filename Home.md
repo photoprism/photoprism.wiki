@@ -17,7 +17,7 @@ This wiki contains information targeted to developers. Our user guide can be fou
 + [[Infrastructure]] - server infrastructure and domains
   + [[Homepage]] - things related to our public homepage
   + [[Documentation]] - docs.photoprism.org
-+ [[Inspiration]] - collection of links and feedback on social media
++ [[Ideas]] - collection of links, ideas and feedback
 + [[Bookmarks]] - URLs of related projects, photography resources and technical tutorials
 + [[Glossary]] - definition of terms and acronyms
 + [[FAQ]] - frequently asked questions
