@@ -9,3 +9,8 @@ We welcome contributions of any kind including bug reports, pull requests, ideas
 ### Why are you doing this? Isn't there enough photo software out there? ##
 
 Actually, we didn't find an app that has good enough quality and that can be hosted at home or on a private server. Also this project is for experimenting with new ways in product development and to dive into machine learning. If you use a commercial product, you usually can't improve it and you have to stick with what you get. See [Team](https://docs.photoprism.org/en/latest/team/).
+
+### Do I really need to copy / move / rename all of my existing files? ###
+
+You can index existing photo collections without changes, but it is not recommended: We've built PhotoPrism for actively managing all of our photos. It is not a simple gallery. As soon as you start using it for processing RAWs, uploading and deleting, it can not depend on any naming / numbering other tools previously did unless you put a lot of effort in configuration and testing. Original file and directory names can be indexed for searching / tagging though. You won't lose any information.
+See [#41 Support Photos In Place on Hard Drive](https://github.com/photoprism/photoprism/issues/41).
