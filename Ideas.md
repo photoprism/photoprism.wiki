@@ -1,4 +1,4 @@
-Collection of links, ideas and feedback. Only keep what is relevant. See also [[Inbox]] and [[Concerns]].
+Collection of links, ideas and feedback. Only keep what is relevant. See also [[Inbox]], [[Love]] and [[Concerns]].
 
 ## Links ##
 * https://www.reddit.com/r/golang/comments/9nwjpf/photoprism_personal_photo_management_powered_by/
@@ -7,3 +7,14 @@ Collection of links, ideas and feedback. Only keep what is relevant. See also [[
 * https://softwarerecs.stackexchange.com/questions/47756/digital-asset-management-for-photography
 * https://www.kickstarter.com/projects/monument/the-worlds-smartest-photo-storage-and-management-d - similar idea, but as a device and not open-source
 
+* You might be interested in a small project I've been hacking on: https://github.com/pR0Ps/PhotoFloat (it's a fork of https://git.zx2c4.com/PhotoFloat/ ). It provides a web interface that mimics the existing folder structure the photos are in on disk.
+
+* Really nice. If you're interested in adding streaming/file encryption/decryption there lots of good existing Go projects.
+If using passwords to encrypt things I recommend you copy the "decrypto" AES-CTR + HMAC + scrypt password strengthening implementation found in https://github.com/sselph/drive/tree/master/src/dcrypto.
+If you want to have client-side keys for a mobile/web app then you could use https://github.com/Xeoncross/go-aesctr-with-hmac + a Javascript version (https://stackoverflow.com/questions/36909746/aes-ctr-encrypt-in-cryptojs-and-decrypt-in-go-lang)
+
+* I wish this was integrated into Digikam https://www.digikam.org
+
+* Does it do videos to? Might be the perfect way to manage my meme collection
+
+* Any ability to add likes/comments? Would love to share photos with my family but they don’t have any way to like photos in lychee.
