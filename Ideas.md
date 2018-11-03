@@ -7,6 +7,7 @@ Collection of links, ideas and feedback. Only keep what is relevant. See also [[
 * https://softwarerecs.stackexchange.com/questions/47756/digital-asset-management-for-photography
 * https://www.kickstarter.com/projects/monument/the-worlds-smartest-photo-storage-and-management-d - similar idea, but as a device and not open-source
 
+## Ideas ##
 * You might be interested in a small project I've been hacking on: https://github.com/pR0Ps/PhotoFloat (it's a fork of https://git.zx2c4.com/PhotoFloat/ ). It provides a web interface that mimics the existing folder structure the photos are in on disk.
 
 * Really nice. If you're interested in adding streaming/file encryption/decryption there lots of good existing Go projects.
