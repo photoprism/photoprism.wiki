@@ -15,3 +15,5 @@ To configure PhotoPrism, you can either use environment variables, a config file
 | server-mode       | PHOTOPRISM_SERVER_MODE     | release                          |
 | database-driver   | PHOTOPRISM_DATABASE_DRIVER | mysql                            |
 | database-dsn      | PHOTOPRISM_DATABASE_DSN    | photoprism:photoprism@tcp(database:3306)/photoprism?parseTime=true|
+
+Next: [[Tests]]
