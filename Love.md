@@ -25,3 +25,5 @@ See also [[Ideas]], [[Inbox]], [[Related]], [[Concerns]] and [[Research]].
 * I always thought a good Google photos alternative was necessary. I have a collection ok 100k+ photos in it, it's great for storage and some sorts of searches, but very limited in some other aspects. And it's impossible to get a bug fixed (like the fact that the mobile app clogs my phone with gigabytes of thumbnails cache) or a feature implemented (grouping albums together when similar faces appear together repetitively). I'm just a front end guy, but i guess it's time to learn go ^^
 
 * Saw this being mentioned at the Go conference in Stockholm last week. Definitely following the progress of this project, seems very useful in times where ad supported image hosting sites close down from time to time.
+
+Thank you ❤️
