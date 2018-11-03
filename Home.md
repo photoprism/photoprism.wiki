@@ -32,6 +32,7 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[Related]] - related / similar apps and services
   + [[Love]] - what users love about this project
   + [[Concerns]] - list of user concerns
+  + [[Research]] - list of research papers and projects
 + [[Bookmarks]] - URLs of related projects, photography resources and technical tutorials
 + [[Glossary]] - definition of terms and acronyms
 + [[Contributors]] - list of contributors 
