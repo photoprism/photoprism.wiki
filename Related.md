@@ -2,6 +2,7 @@
 - https://mediagoblin.org/ - MediaGoblin is a free software media publishing platform that anyone can run
 - https://github.com/pR0Ps/PhotoFloat - a web interface that mimics the existing folder structure the photos are in on disk
 - https://www.digikam.org/ - open-source desktop app similar to Lightroom (?)
+- https://perkeep.org/ - Perkeep lets you permanently keep your stuff, for life
 
 ## Personal Cloud ##
 - https://www.synology.com/en-global/dsm/feature/photo_station - Synology Photo Station
