@@ -1,6 +1,7 @@
 ## Todo ##
 - Use multi-stage build to make the image smaller 
 - Don't copy full directories but single files if possible (improves docker performance)
+- We should move the app to /srv/photoprism (go modules are used anyways)
 
 ## Issues ##
 - [Docker size #39](https://github.com/photoprism/photoprism/issues/39)
