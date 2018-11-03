@@ -11,6 +11,7 @@ This wiki contains information targeted to developers. Our user guide can be fou
 + [[Frontend]] - how to build and start the Web UI
   + [[Screenshots]] - development of our user interface in time lapse ⏱
 + [[Mobile]] - ios/android app development
++ [[APIs]] - external APIs
 + [[Commands]] - command-line interface
   + [[Importing]] - adding photos
   + [[Indexing]] - updating the existing index
