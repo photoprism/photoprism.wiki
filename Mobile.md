@@ -1,6 +1,6 @@
 ## Issues ##
-- [#12 Native smartphone apps](https://github.com/photoprism/photoprism/issues/12)
-- [#33 Connect with nextcloud](https://github.com/photoprism/photoprism/issues/33) - alternative to developing own app for the start
+- [Native smartphone apps #12](https://github.com/photoprism/photoprism/issues/12)
+- [Connect with nextcloud #33](https://github.com/photoprism/photoprism/issues/33) - alternative to developing own app for the start
 
 ## Links ##
 - https://flutter.io/ - Build beautiful native apps in record time
