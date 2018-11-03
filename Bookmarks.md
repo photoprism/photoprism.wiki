@@ -1,7 +1,6 @@
 ## Machine Learning ##
 - https://machinebox.io/ - A ready-to-use container image for machine learning (commercial)
 - https://www.veritone.com/ - Commercial provider auf "AI" tooling
-- https://www.forgetit-project.eu/en/home/ - ForgetIT: Concise Preservation by combining Managed Forgetting and Contextualized Remembering
 - https://www.samasource.org/ - enrich and organize large datasets
 - See also [[TensorFlow]]
 
