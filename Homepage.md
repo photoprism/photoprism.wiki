@@ -13,3 +13,4 @@ https://github.com/photoprism/photoprism.github.io
 - https://jamstack.org/ - Introduction to frontend development with a JAM stack
 - https://html5up.net/ - Beautiful HTML5 templates for landing pages etc
 - https://themes.gohugo.io/ - Themes for Hugo CMS
+- https://formspree.io/ - Email Contact Forms (for sites with JAM stack)
