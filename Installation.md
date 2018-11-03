@@ -28,3 +28,5 @@ go run cmd/photoprism/photoprism.go start
 ```
 
 See [Quick and easy guide for migrating to Go 1.11 modules](https://blog.liquidbytes.net/2018/09/quick-and-easy-guide-for-migrating-to-go-1-11-modules/) for an introduction to Go Modules and Makefiles.
+
+Next: [[Directories]]
