@@ -22,6 +22,7 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[Documentation]] - docs.photoprism.org
 + [[Ideas]] - collection of links, ideas and feedback
   + [[Inbox]] - emails
+  + [[Love]] - what users love about this project
   + [[Concerns]] - list of user concerns
 + [[Bookmarks]] - URLs of related projects, photography resources and technical tutorials
 + [[Glossary]] - definition of terms and acronyms
