@@ -1,5 +1,6 @@
 ## Todo ##
 - Use multi-stage build to make the image smaller 
+- Don't copy full directories but single files if possible (improves docker performance)
 
 ## Issues ##
 - [Docker size #39](https://github.com/photoprism/photoprism/issues/39)
