@@ -10,7 +10,7 @@ https://github.com/photoprism/photoprism/issues
 
 Part of this project is to find better ways of organizing product development and work a lot with user / community feedback. We are looking for ways to improve transparency for others, especially those who only have very little time (everybody is in a hurry nowadays). Stay tuned.
 
-If you have an idea, you can start by discussing it in our `#photoprism` channel on [gophers.slack.com](https://gophers.slack.com). If you don't have an account yet, you can create one on [invite.slack.golangbridge.org](https://invite.slack.golangbridge.org/). Please don't use the GitHub issue tracker to ask questions.
+If you have an idea, you can start by discussing it in our `#photoprism` channel on [gophers.slack.com](https://gophers.slack.com). If you don't have an account yet, you can create one on [invite.slack.golangbridge.org](https://invite.slack.golangbridge.org/). Please don't use the GitHub issue tracker to ask questions. Note that we also have a couple of wiki pages for collecting ideas: [[Ideas]], [[Inbox]], [[Related]], [[Love]], [[Concerns]] and [[Research]].
 
 As soon as we have time, we will look for an alternative to Slack. Besides the fact that some people just don't like it, it can become slow / memory consuming quickly due to many members and high activity. Suggestions welcome.
 
