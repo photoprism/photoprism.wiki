@@ -5,8 +5,8 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[Installation]] - how to set up your development environment
   + [[Directories]] - directory overview
   + [[Config]] - configuration parameters and methods
-  + [[GitHub]] - how we use GitHub
   + [[Tests]] - unit and acceptance testing
+  + [[GitHub]] - how we use GitHub
 + [[Frontend]] - how to build and start the Web UI
   + [[Screenshots]] - development of our user interface in time lapse ⏱
 + [[Mobile]] - ios/android app development
