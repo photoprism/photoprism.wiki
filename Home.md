@@ -10,7 +10,6 @@ This wiki contains information targeted to developers. Our user guide can be fou
 + [[Frontend]] - how to build and start the Web UI
   + [[Screenshots]] - development of our user interface in time lapse ⏱
 + [[Mobile]] - ios/android app development
-+ [[APIs]] - external APIs
 + [[Commands]] - command-line interface
 + [[Storage]] - database and file system storage explained
   + [[Importing]] - adding photos
@@ -19,11 +18,12 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[Image Classification]]
   + [[Face Detection]]
   + [[Sidecar Files]]
+  + [[Metadata]]
 + [[Technologies]]
   + [[Golang]] - helpful hints and resources for newbies
   + [[TensorFlow]] - information concerning the use of TensorFlow
   + [[Docker]] - our docker environment
-+ [[Metadata]]
+  + [[APIs]] - external APIs
 + [[Infrastructure]] - server infrastructure and domains
   + [[Homepage]] - things related to our public homepage
   + [[Documentation]] - docs.photoprism.org
