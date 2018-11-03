@@ -1,4 +1,4 @@
-Collection of links, ideas and feedback. Only keep what is relevant. See also [[Inbox]], [[Love]] and [[Concerns]].
+Collection of links, ideas and feedback. Only keep what is relevant. See also [[Inbox]], [[Related]], [[Love]] and [[Concerns]].
 
 ## Links ##
 * https://www.reddit.com/r/golang/comments/9nwjpf/photoprism_personal_photo_management_powered_by/
