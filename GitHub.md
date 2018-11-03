@@ -17,7 +17,7 @@ As soon as we have time, we will look for an alternative to Slack. Besides the f
 ## Pull Requests ##
 See https://docs.photoprism.org/en/latest/contribute/#submitting-pull-requests
 
-**When you’re ready to create a pull request:**
+When you’re ready to create a pull request:
   * Sign the [Contributor License Agreement (CLA)](https://cla-assistant.io/photoprism/photoprism).
   * **Have test cases for any new code.** If you have questions about how to do this, please ask in your pull request.
   * Install [goimports](https://godoc.org/golang.org/x/tools/cmd/goimports) and run `make fmt`.
