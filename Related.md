@@ -1,3 +1,5 @@
+See also [[Ideas]], [[Inbox]], [[Love]], [[Concerns]] and [[Research]].
+
 ## Open Source ##
 - https://mediagoblin.org/ - MediaGoblin is a free software media publishing platform that anyone can run
 - https://github.com/pR0Ps/PhotoFloat - a web interface that mimics the existing folder structure the photos are in on disk
