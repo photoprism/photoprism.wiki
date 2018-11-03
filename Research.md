@@ -1,3 +1,5 @@
+See also [[Ideas]], [[Inbox]], [[Related]], [[Love]] and [[Concerns]].
+
 ## Scientists ##
 - https://www.l3s.de/de/staff/c - M. Eng. Andrea Ceroni (Temporal Information Retrieval)
 
