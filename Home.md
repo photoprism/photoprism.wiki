@@ -10,6 +10,7 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[Tests]] - unit and acceptance testing
 + [[Frontend]] - how to build and start the Web UI
   + [[Screenshots]] - development of our user interface in time lapse ⏱
++ [[MobileApps]] - ios/android app development
 + [[Commands]] - command-line interface
   + [[Importing]] - adding photos
   + [[Indexing]] - updating the existing index
