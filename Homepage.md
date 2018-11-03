@@ -8,3 +8,8 @@ https://github.com/photoprism/photoprism.github.io
 - https://www.pexels.com/ - Free stock photos
 - https://www.stockfreeimages.com/ - Free stock photos
 - https://www.eyeem.com/ - Authentic imagery and videos from 22 million photographers empowered by world-leading AI technology
+
+## Tools & Templates ##
+- https://jamstack.org/ - Introduction to frontend development with a JAM stack
+- https://html5up.net/ - Beautiful HTML5 templates for landing pages etc
+- https://themes.gohugo.io/ - Themes for Hugo CMS
