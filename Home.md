@@ -12,7 +12,7 @@ This wiki contains information targeted to developers. Our user guide can be fou
 + [[Mobile]] - ios/android app development
 + [[Commands]] - command-line interface
 + [[Storage]] - database and file system storage explained
-  + [[Importing]] - adding photos
+  + [[Importing]] - importing new images
 + [[Indexing]] - indexing new and existing images
   + [[Color Extraction]]
   + [[Image Classification]]
