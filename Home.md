@@ -18,6 +18,7 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[Color Extraction]]
   + [[Image Classification]]
   + [[Face Detection]]
+  + [[Sidecar Files]]
 + [[Technologies]]
   + [[Golang]] - helpful hints and resources for newbies
   + [[TensorFlow]] - information concerning the use of TensorFlow
