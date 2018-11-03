@@ -5,7 +5,6 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[Installation]] - how to set up your development environment
   + [[Directories]] - directory overview
   + [[Config]] - configuration parameters and methods
-  + [[Storage]] - database and file system storage explained
   + [[GitHub]] - how we use GitHub
   + [[Tests]] - unit and acceptance testing
 + [[Frontend]] - how to build and start the Web UI
@@ -13,8 +12,12 @@ This wiki contains information targeted to developers. Our user guide can be fou
 + [[Mobile]] - ios/android app development
 + [[APIs]] - external APIs
 + [[Commands]] - command-line interface
++ [[Storage]] - database and file system storage explained
   + [[Importing]] - adding photos
-  + [[Indexing]] - updating the existing index
++ [[Indexing]] - indexing new and existing images
+  + [[Color Extraction]]
+  + [[Image Classification]]
+  + [[Face Detection]]
 + [[Technologies]]
   + [[Golang]] - helpful hints and resources for newbies
   + [[TensorFlow]] - information concerning the use of TensorFlow
