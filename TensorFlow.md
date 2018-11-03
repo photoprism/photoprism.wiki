@@ -10,3 +10,4 @@ See https://pgaleone.eu/tensorflow/go/2017/05/29/understanding-tensorflow-using-
 - https://medium.com/analytics-vidhya/deploy-your-first-deep-learning-model-on-kubernetes-with-python-keras-flask-and-docker-575dc07d9e76 - Deploy Your First Deep Learning Model On Kubernetes With Python, Keras, Flask, and Docker
 - https://medium.com/mlreview/getting-inception-architectures-to-work-with-style-transfer-767d53475bf8 - Getting Inception Architectures to Work with Style Transfer
 - https://github.com/jdeng/goface - Face Detector based on MTCNN, tensorflow and golang
+- https://www.tensorflow.org/tutorials/representation/word2vec - Vector Representations of Words (for searching/tagging)
