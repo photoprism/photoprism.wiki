@@ -1,3 +1,5 @@
+See also [[Ideas]], [[Inbox]], [[Related]], [[Love]] and [[Research]].
+
 * For this to take off it needs an "import from Google Photos" feature because I'm way too lazy to do that manually and a mobile app that automatically syncs my photos to the server because not loosing them is my biggest concern and I don't want to do it manually.
   * Even better, just index perkeep (of perkeep.org), that downloads my photos from everywhere, automatically.
   * If you don't care about all the other features like picture content recognition or album sharing and 
