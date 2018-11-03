@@ -6,6 +6,7 @@
 
 ## Open-Source ##
 - https://opensource.guide/best-practices/ - Best Practices for Maintainers
+- https://opensource.guide/getting-paid/ - Getting Paid for Open Source Work
 - https://medium.com/@tomsoderlund/how-we-turned-github-issues-into-a-game-76128e24c0d0 - How we turned GitHub Issues into a game
 - https://gopherize.me/ - Create your power animal
 - https://medium.com/@robmuh/why-choose-apache-2-0-license-4253379b00ce
