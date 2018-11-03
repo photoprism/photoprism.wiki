@@ -1,5 +1,5 @@
 ## Open Source ##
-- https://mediagoblin.org/
+- https://mediagoblin.org/ - MediaGoblin is a free software media publishing platform that anyone can run
 
 ## Personal Cloud ##
 - https://www.synology.com/en-global/dsm/feature/photo_station - Synology Photo Station
