@@ -1,3 +1,5 @@
+To configure PhotoPrism, you can either use environment variables, a config file or command line parameters:
+
 | Parameter         | Environment                | Default                          |
 |:------------------|:---------------------------|:---------------------------------|
 | debug             | PHOTOPRISM_DEBUG           | false                            |
