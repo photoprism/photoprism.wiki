@@ -2,6 +2,9 @@ Our [homepage](https://photoprism.org/) is fully static and hosted on [GitHub Pa
 
 https://github.com/photoprism/photoprism.github.io
 
+## Release Notification ##
+- TODO: We need a simple sign up form to collect email addresses of those how are waiting for a release
+
 ## Stock Photos ##
 - https://unsplash.com/ - Beautiful, free photos
 - https://www.lensdrop.com/ - Unlimited stock photos for $199.00 / yr
