@@ -13,8 +13,19 @@ I just want to index and browse quickly/easily.
   * This is my biggest gripe with all these web photos managers. I'd love to use one, but unless I can just point it to my existing huge, organized photo directory it's a no-go for me.
 I'd be fine with the application having its own directory to store metadata/thumbnails, but the data directory has to stay where I have it organized in the folders the way I have it.
 
+* Unfortunately, it still wants to move and rename your files. I don't want this. It should be read only.
+
 * I'm not criticizing docker itself, but i kind of hate having docker pushed down my throat. Let me just host stuff, the old fashioned way.
+
+* I understand that "docker run blah" might be comfortable or even preferable for a lot of people. But, for an open source project written in Go(capable of spitting out single executable binary), I would have loved to see plain old build instructions without Docker. as in Download this, and connect to a MySQL database like this.
+Not everyone is comfortable with running Docker for several reasons.
+  * If you look at the Dockerfile you will realize this project uses a lot of stuff beyond just the go binary; it looks like docker is a good fit for this project.
 
 * Why are all social networks and discussion (slack) proprietary? May I suggest switch to IRC, Discourse, Mastodon, or Diaspora... Specially when it's privacy related.
 
 * After Snowden... the word "prism" on any software is a red flag for me lol
+
+* Needs auto-rotate so images are always upright.
+
+* Cool. Page needs simple download links.
+
