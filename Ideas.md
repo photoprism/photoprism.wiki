@@ -2,11 +2,11 @@ Collection of links, ideas and feedback. Only keep what is relevant.
 See also [[Inbox]], [[Related]], [[Love]], [[Concerns]] and [[Research]].
 
 ## Links ##
-* https://www.reddit.com/r/golang/comments/9nwjpf/photoprism_personal_photo_management_powered_by/
-* https://www.reddit.com/r/selfhosted/comments/9op2kn/photoprism_new_selfhosted_free_software_photo/
-* https://news.ycombinator.com/item?id=18211972
-* https://softwarerecs.stackexchange.com/questions/47756/digital-asset-management-for-photography
-* https://www.kickstarter.com/projects/monument/the-worlds-smartest-photo-storage-and-management-d - similar idea, but as a device and not open-source
+* [PhotoPrism on Reddit /r/golang](https://www.reddit.com/r/golang/comments/9nwjpf/photoprism_personal_photo_management_powered_by/)
+* [PhotoPrism on Reddit /r/selfhosted](https://www.reddit.com/r/selfhosted/comments/9op2kn/photoprism_new_selfhosted_free_software_photo/)
+* [PhotoPrism on Hacker News](https://news.ycombinator.com/item?id=18211972)
+* [Sherwood Botsford: Outline of what a good photo management package should do](https://softwarerecs.stackexchange.com/questions/47756/digital-asset-management-for-photography)
+* [Monument on Kickstarter: The world's smartest photo storage and management device](https://www.kickstarter.com/projects/monument/the-worlds-smartest-photo-storage-and-management-d) (not free / open-source)
 
 ## Ideas ##
 * You might be interested in a small project I've been hacking on: https://github.com/pR0Ps/PhotoFloat (it's a fork of https://git.zx2c4.com/PhotoFloat/ ). It provides a web interface that mimics the existing folder structure the photos are in on disk.
