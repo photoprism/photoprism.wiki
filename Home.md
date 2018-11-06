@@ -9,6 +9,7 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[GitHub]] - how we use GitHub
 + [[Frontend]] - how to build and start the Web UI
   + [[Screenshots]] - development of our user interface in time lapse ⏱
+  + [[REST API]] - for client / server communication 
 + [[Mobile]] - ios/android app development
 + [[Commands]] - command-line interface
 + [[Storage]] - database and file system storage explained
@@ -23,7 +24,7 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[Golang]] - helpful hints and resources for newbies
   + [[TensorFlow]] - information concerning the use of TensorFlow
   + [[Docker]] - our docker environment
-  + [[APIs]] - external APIs
+  + [[External APIs]] - API docs for Facebook, Twitter, Instagram, etc
 + [[Infrastructure]] - server infrastructure and domains
   + [[Homepage]] - things related to our public homepage
   + [[Documentation]] - docs.photoprism.org
