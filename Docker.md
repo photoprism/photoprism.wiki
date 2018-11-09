@@ -12,3 +12,4 @@ See https://medium.com/mobileforgood/patterns-for-continuous-integration-with-do
 ## Links ##
 - https://forge.sh/ - Define and deploy multi-container apps in Kubernetes, from source
 - https://www.telepresence.io/ - a local development environment for a remote Kubernetes cluster
+- https://hub.docker.com/r/multiarch/qemu-user-static/ - quemu for building multiarch images with Docker
