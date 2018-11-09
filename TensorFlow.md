@@ -1,8 +1,12 @@
+## Using TensorFlow with Go ##
+
 <img align="right" width="100" height="100" src="https://photoprism.org/images/tensorgologo.png" alt="created by Takuya Ueda (@tenntenn)">
 
-> TensorFlow provides APIs for use in Go programs. These APIs are particularly well-suited to loading models created in Python and executing them within a Go application.
+For an introduction see https://pgaleone.eu/tensorflow/go/2017/05/29/understanding-tensorflow-using-go/
 
-See https://pgaleone.eu/tensorflow/go/2017/05/29/understanding-tensorflow-using-go/
+The TensorFlow API for Go is well suited to loading existing models and executing them within a Go application. It requires the [TensorFlow C library](https://www.tensorflow.org/install/lang_c) to be installed. A full TensorFlow installation is not needed.
+
+It is not possible to statically link against the C library, but the [issue is known](https://github.com/tensorflow/tensorflow/issues/15563) and there might be a [fix later this year](https://github.com/bazelbuild/bazel/issues/1920). 
 
 ## Links ##
 - http://playground.tensorflow.org/ - Experiment with neural networks in your browser
