@@ -5,10 +5,13 @@ Running `photoprism` without arguments displays usage hints:
 
 ```
 NAME:
-   PhotoPrism - Digital Photo Archive
+   PhotoPrism - Browse your life in pictures
 
 USAGE:
    photoprism [global options] command [command options] [arguments...]
+
+VERSION:
+   0.20181109.194045-develop
 
 COMMANDS:
      config      Displays global configuration values
@@ -25,15 +28,18 @@ GLOBAL OPTIONS:
    --debug                              run in debug mode [$PHOTOPRISM_DEBUG]
    --config-file FILENAME, -c FILENAME  load configuration from FILENAME (default: "/etc/photoprism/photoprism.yml") [$PHOTOPRISM_CONFIG_FILE]
    --darktable-cli FILENAME             darktable command-line executable FILENAME (default: "/usr/bin/darktable-cli") [$PHOTOPRISM_DARKTABLE_CLI]
-   --originals-path PATH                originals PATH (default: "/var/photoprism/photos/originals") [$PHOTOPRISM_ORIGINALS_PATH]
-   --thumbnails-path PATH               thumbnails PATH (default: "/var/photoprism/photos/thumbnails") [$PHOTOPRISM_THUMBNAILS_PATH]
-   --import-path PATH                   import PATH (default: "/var/photoprism/photos/import") [$PHOTOPRISM_IMPORT_PATH]
-   --export-path PATH                   export PATH (default: "/var/photoprism/photos/export") [$PHOTOPRISM_EXPORT_PATH]
-   --assets-path PATH                   assets PATH (default: "/var/photoprism") [$PHOTOPRISM_ASSETS_PATH]
+   --originals-path PATH                originals PATH (default: "/srv/photoprism/photos/originals") [$PHOTOPRISM_ORIGINALS_PATH]
+   --import-path PATH                   import PATH (default: "/srv/photoprism/photos/import") [$PHOTOPRISM_IMPORT_PATH]
+   --export-path PATH                   export PATH (default: "/srv/photoprism/photos/export") [$PHOTOPRISM_EXPORT_PATH]
+   --cache-path PATH                    cache PATH (default: "/srv/photoprism/cache") [$PHOTOPRISM_CACHE_PATH]
+   --assets-path PATH                   assets PATH (default: "/srv/photoprism") [$PHOTOPRISM_ASSETS_PATH]
    --database-driver DRIVER             database DRIVER (mysql, mssql, postgres or sqlite) (default: "mysql") [$PHOTOPRISM_DATABASE_DRIVER]
-   --database-dsn DSN                   database data source name (DSN) (default: "photoprism:photoprism@tcp(localhost:3306)/photoprism") [$PHOTOPRISM_DATABASE_DSN]
+   --database-dsn DSN                   database data source name (DSN) (default: "photoprism:photoprism@tcp(database:3306)/photoprism?parseTime=true") [$PHOTOPRISM_DATABASE_DSN]
    --help, -h                           show help
    --version, -v                        print the version
+
+COPYRIGHT:
+   Copyright (c) 2018 The PhotoPrism contributors
 ```
 
 ### Example
