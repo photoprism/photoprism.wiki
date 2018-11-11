@@ -4,7 +4,7 @@ This wiki contains information targeted to developers. Our user guide can be fou
 + Getting started...
   + [[Installation]] - how to set up your development environment
   + [[Directories]] - directory overview
-  + [[Config]] - configuration parameters and methods
+  + [[Configuration]] - configuration parameters and methods
   + [[Tests]] - unit and acceptance testing
   + [[GitHub]] - how we use GitHub
 + [[Frontend]] - how to build and start the Web UI
