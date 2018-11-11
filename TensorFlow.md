@@ -19,3 +19,4 @@ It is not possible to statically link against the C library, but the [issue is k
 - https://github.com/chtorr/go-tensorflow-realtime-object-detection - Real-time object detection with Go, Tensorflow, and OpenCV
 - https://ai.googleblog.com/2018/07/accelerated-training-and-inference-with.html - Accelerated Training and Inference with the Tensorflow Object Detection API
 - https://github.com/NanoNets/object-detection-sample-golang - NanoNets Object Detection API Example for Golang
+- https://hub.packtpub.com/object-detection-go-tensorflow/ - Implementing Object detection with Go using TensorFlow
