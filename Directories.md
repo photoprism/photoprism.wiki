@@ -8,4 +8,4 @@ The frontend code is located in `frontend/`. Developers run `npm run dev` to wat
 
 All other paths contain Go source code and scripts used for building the application.
 
-Next: [[Config]]
+Next: [[Configuration]]
