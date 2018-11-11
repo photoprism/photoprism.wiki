@@ -12,10 +12,12 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[REST API]] - for client / server communication 
 + [[Mobile]] - ios/android app development
 + [[Commands]] - command-line interface
-+ [[Importing]] - importing new images
++ [[Photo Library]]
+  + [[Importing]] - importing new images
   + [[Storage]] - database and file system storage explained
   + [[Converting RAW to JPEG]] - how to create jpegs from uncompressed images
   + [[High Efficiency Image File Format]] - HEIF is a new file format for images
+  + [[Thumbnails]] - low resolution versions of originals for viewing and sharing
 + [[Indexing]] - indexing new and existing images
   + [[Color Extraction]]
   + [[Image Classification]]
