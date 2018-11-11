@@ -9,6 +9,7 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[GitHub]] - how we use GitHub
 + [[Frontend]] - how to build and start the Web UI
   + [[Screenshots]] - development of our user interface in time lapse ⏱
+  + [[UI Components]] - frontend building blocks based on vuejs and vuetify
   + [[REST API]] - for client / server communication 
 + [[Mobile]] - ios/android app development
 + [[Commands]] - command-line interface
