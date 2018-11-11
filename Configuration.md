@@ -6,7 +6,7 @@ To configure PhotoPrism, you can either use environment variables, a config file
 | config-file       | PHOTOPRISM_CONFIG_FILE     | /etc/photoprism/photoprism.yml   |
 | darktable-cli     | PHOTOPRISM_DARKTABLE_CLI   | /usr/bin/darktable-cli           |
 | assets-path       | PHOTOPRISM_ASSETS_PATH     | /var/photoprism                  |
-| thumbnails-path   | PHOTOPRISM_THUMBNAILS_PATH | /var/photoprism/thumbnails       | 
+| cache-path        | PHOTOPRISM_CACHE_PATH      | /var/photoprism/cache            | 
 | originals-path    | PHOTOPRISM_ORIGINALS_PATH  | /var/photoprism/photos/originals |
 | import-path       | PHOTOPRISM_IMPORT_PATH     | /var/photoprism/photos/import    |
 | export-path       | PHOTOPRISM_EXPORT_PATH     | /var/photoprism/photos/export    |
