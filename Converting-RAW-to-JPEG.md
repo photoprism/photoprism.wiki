@@ -21,3 +21,4 @@ We had the idea to use [cgo](https://golang.org/cmd/cgo/) and link directly agai
 - Evaluate existing tools based on their image quality and XMP support/compatibility 
 - Investigate if PhotoShop or Lightroom can be used to convert images on the command line
 - Collect example RAW files of common camera brands and models
+- Figure out how we can implement "auto-enhance" (automatically fix exposure and write XMP file while converting to JPEG)
