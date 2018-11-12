@@ -14,7 +14,7 @@ Currently, there are four targets defined for tests:
 
 Go has a really cool testing framework, it allows you to write test code using the same language, without needing to learn any library or test engine. If you feel unsure about it, please read [Go advanced testing tips & tricks](https://medium.com/@povilasve/go-advanced-tips-tricks-a872503ac859). However we are using the [testify/assert](https://github.com/stretchr/testify/tree/master/assert) package to save a few lines for common assertions.
 
-If we are doing UI acceptance tests with Go, we should also use some webdriver abstraction library for that. [Agouti](https://agouti.org/) seems to be a popular choice, although it is commonly bundled with Ginkgo and Gomega (a full featured BDD-style testing framework for Go).
+If we are doing UI acceptance tests in Go, we should also use some webdriver abstraction library for communicating with browsers. [Agouti](https://agouti.org/) seems to be a popular choice, although it is commonly bundled with Ginkgo and Gomega (a full featured BDD-style testing framework for Go).
 
 ## Integration / Slow Tests ##
 
