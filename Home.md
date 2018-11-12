@@ -13,7 +13,7 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[REST API]] - for client / server communication 
 + [[Mobile]] - ios/android app development
 + [[Commands]] - command-line interface
-+ [[Photo Library]]
++ [[Photo Library]] - supported file types and directory structure
   + [[Importing]] - importing new images
   + [[Storage]] - database and file system storage explained
   + [[Converting RAW to JPEG]] - how to create jpegs from uncompressed images
