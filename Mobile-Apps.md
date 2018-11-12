@@ -10,3 +10,5 @@ After careful evaluation, we decided to try [Flutter](https://flutter.io/) for b
 - https://hackernoon.com/swift-access-ios-camera-and-photo-library-dc1dbe0cdd76 - Access iOS Camera and Photo Library
 - https://github.com/Alamofire/Alamofire - HTTP Networking library for Swift
 - https://github.com/victorkvarghese/react-native-boilerplate - React Native Boilerplate - September 2018
+- [Flutter: Getting started](https://flutter.io/docs/get-started/install) - step by step guide for new developers
+- [Firebase](https://firebase.google.com/) - different services for app developers by Google (pay per use)
