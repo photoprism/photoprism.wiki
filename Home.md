@@ -1,7 +1,7 @@
 This wiki contains information targeted to developers. Our user guide can be found on [docs.photoprism.org](https://docs.photoprism.org/en/latest/).
 
 ## Developer Guide ☕️ ##
-+ Getting started...
++ [[Development Environment]]
   + [[Installation]] - how to set up your development environment
   + [[Directories]] - directory overview
   + [[Configuration]] - configuration parameters and methods
