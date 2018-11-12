@@ -1,2 +1,6 @@
-## EXIF ##
-- http://www.exiv2.org/tags.html - Standard Exif Tags
+## Table of contents ##
+- [[Color Extraction]]
+- [[Image Classification]]
+- [[Face Detection]]
+- [[Sidecar Files]]
+- [[EXIF]]
