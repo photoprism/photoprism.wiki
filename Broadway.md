@@ -11,7 +11,7 @@ EXPOSE 8080
 CMD broadwayd -p 8080 -a 0.0.0.0 :5
 ```
 
-When this is configured, all you need to do is open http://localhost:8080 in a browser and start any GTK application in a container (broadwayd must be running). It should be displayed instantly, otherwise the screen is white, but you shouldn't see an error.
+When this is configured, all you need to do is open http://localhost:8080 in a browser and start any GTK application in the same container (broadwayd must be running). It should be displayed instantly, otherwise the screen is white, but you shouldn't see an error.
 
 ## Screenshot ##
 
