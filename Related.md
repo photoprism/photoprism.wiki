@@ -3,8 +3,16 @@ See also [[Ideas]], [[Inbox]], [[Love]], [[Concerns]] and [[Research]].
 ## Open Source ##
 - https://mediagoblin.org/ - MediaGoblin is a free software media publishing platform that anyone can run
 - https://github.com/pR0Ps/PhotoFloat - a web interface that mimics the existing folder structure the photos are in on disk
-- https://www.digikam.org/ - open-source desktop app similar to Lightroom (?)
 - https://perkeep.org/ - Perkeep lets you permanently keep your stuff, for life
+
+## Desktop Applications ##
+- [Adobe Lightroom](https://www.adobe.com/products/photoshop-lightroom.html) -  the "standard" for photo management and RAW to JPEG conversion; available for Mac and Windows
+- [Luminar](https://skylum.com/luminar) - cheap commercial alternative to Lightroom; available for Mac and Windows
+- [darktable](https://www.darktable.org/) - popular open-source photography app and raw developer; available for Mac, Linux and Windows
+- Mac OS X ships with Preview and [sips](https://coderwall.com/p/nhp7mq/convert-raw-photos-to-jpg-in-the-mac-os-terminal) for converting images on the command line
+- [Photivo](http://photivo.org/) - open-source photo processor; available for Mac, Linux and Windows
+- [RawTherapee](https://rawtherapee.com/) - open-source RAW image processing app; available for Mac, Linux and Windows
+- [digiKam](https://www.digikam.org/about/) - open-source digital photo management application based on Qt (KDE); available for Mac, Linux and Windows
 
 ## Personal Cloud ##
 - https://www.synology.com/en-global/dsm/feature/photo_station - Synology Photo Station
