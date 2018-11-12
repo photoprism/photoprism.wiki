@@ -1,5 +1,8 @@
+XMP (Extensible Metadata Platform) is the standard sidecar file format supported by Adobe Lightroom. While YAML files might be easier to understand, read and edit for humans, using the XML-based XMP format would simplify migrating from Lightroom a lot and we could leverage the documented standard.
+
 ## Todo ##
-* Figure out how Adobe Lightroom uses Sidecar files. It seems like it supports storing all meta information in files that can be synced using google drive. Slow, but it works.
+- Experiment with Adobe Lightroom to see how it uses sidecar files
+- Create a matrix showing what fields are used/supported by which application/tool (Photoshop, Lightroom, Darktable and others, see [[Converting RAW to JPEG]]
 
 ## Issues ## 
 - [Store metadata in the filesystem #4](https://github.com/photoprism/photoprism/issues/4)
