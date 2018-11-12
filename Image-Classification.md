@@ -1,4 +1,6 @@
-Image classification is performed using a pre-trained model (Inception V3). To get a basic understanding, you might want to read [Image Classification using Deep Neural Networks — A beginner friendly approach using TensorFlow](https://medium.com/@tifa2up/image-classification-using-deep-neural-networks-a-beginner-friendly-approach-using-tensorflow-94b0a090ccd4).
+Image classification is performed using a pre-trained model (Inception V3). To get a basic understanding, you can read [Image Classification using Deep Neural Networks — A beginner friendly approach using TensorFlow](https://medium.com/@tifa2up/image-classification-using-deep-neural-networks-a-beginner-friendly-approach-using-tensorflow-94b0a090ccd4).
+
+We might want to use Inception-ResNet-v2 instead of Inception V3, see [Google AI Blog: Improving Inception and Image Classification in TensorFlow](https://ai.googleblog.com/2016/08/improving-inception-and-image.html).
 
 ## Natural Language Processing
 As an addition step search should also use natural language processing to match search terms with similar tags/labels from the model. This is not implemented. We could use [chewxy/lingo](https://github.com/chewxy/lingo) for this.
