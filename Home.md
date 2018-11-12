@@ -7,7 +7,7 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[Configuration]] - configuration parameters and methods
   + [[Tests]] - unit and acceptance testing
   + [[GitHub]] - how we use GitHub
-+ [[Frontend]] - how to build and start the Web UI
++ [[Frontend]] - frontend libraries and frameworks
   + [[Screenshots]] - development of our user interface in time lapse ⏱
   + [[UI Components]] - frontend building blocks based on vuejs and vuetify
   + [[REST API]] - for client / server communication 
@@ -29,7 +29,6 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[Golang]] - helpful hints and resources for newbies
   + [[TensorFlow]] - information concerning the use of TensorFlow
   + [[Docker]] - our docker environment
-  + [[Vuetify]] - component framework based on VueJS
   + [[External APIs]] - API docs for Facebook, Twitter, Instagram, etc
 + [[Infrastructure]] - server infrastructure and domains
   + [[Homepage]] - things related to our public homepage
