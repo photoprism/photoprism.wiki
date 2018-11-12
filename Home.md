@@ -24,7 +24,7 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[Image Classification]] - automated tagging using tensorflow 
   + [[Face Detection]] - not implemented yet, collecting ideas
   + [[XMP]] - sidecar files
-  + [[EXIF]] - Exchangeable Image File Format
+  + [[EXIF]] - exchangeable image file format (embedded)
 + [[Technologies]]
   + [[Golang]] - helpful hints and resources for newbies
   + [[TensorFlow]] - information concerning the use of TensorFlow
