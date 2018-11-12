@@ -9,7 +9,7 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[GitHub]] - how we use GitHub
 + [[Frontend]] - high-level overview, libraries and frameworks
   + [[Screenshots]] - development of our user interface in time lapse ⏱
-  + [[UI Components]] - frontend building blocks based on vuejs and vuetify
+  + [[UI Components]] - reusable building blocks
   + [[REST API]] - for client / server communication 
 + [[Mobile]] - ios/android app development
 + [[Commands]] - command-line interface
