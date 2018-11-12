@@ -11,7 +11,7 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[Screenshots]] - development of our user interface in time lapse ⏱
   + [[UI Components]] - reusable building blocks
   + [[REST API]] - for client / server communication 
-+ [[Mobile]] - ios/android app development
++ [[Mobile Apps]] - ios/android app development
 + [[Commands]] - command-line interface
 + [[Photo Library]] - supported file types and directory structure
   + [[Importing]] - importing new images
