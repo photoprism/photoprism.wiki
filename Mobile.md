@@ -1,6 +1,7 @@
-After careful evaluation, we decided to try [Flutter](https://flutter.io/) for building the UI of our mobile applications (iOS and Android). Next step will be a proof-of-concept, see [Native smartphone apps #12](https://github.com/photoprism/photoprism/issues/12). Flutter is relatively new, but already used for a lot of major apps with millions of users. It doesn't use native UI elements but renders the complete app using a simple full-screen canvas and very fast compiled widget code. That way, the UI looks the same on all devices and operating systems (only depending on screen size).
+After careful evaluation, we decided to try [Flutter](https://flutter.io/) for building the UI of our mobile applications (iOS and Android). Next step is a working [proof-of-concept](https://github.com/photoprism/photoprism/issues/12). Flutter is relatively new, but already used for a lot of major apps with millions of users. It doesn't use native UI elements but renders the complete app using a simple full-screen canvas and highly optimized compiled widgets that can render themselves. That way, the UI looks the same on all devices and operating systems (only depending on screen size).
 
 ## Issues ##
+- [Native smartphone apps #12](https://github.com/photoprism/photoprism/issues/12) - build a proof-of-concept
 - [Connect with nextcloud #33](https://github.com/photoprism/photoprism/issues/33) - alternative to developing own app for the start
 
 ## Links ##
