@@ -19,7 +19,7 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[Converting RAW to JPEG]] - how to create jpegs from uncompressed images
   + [[High Efficiency Image File Format]] - HEIF is a new file format for images
   + [[Thumbnails]] - low resolution versions of originals for viewing and sharing
-+ [[Metadata]] - indexing new and existing images
++ [[Metadata]] - embedded, in sidecar files or computed via machine learning
   + [[Color Extraction]]
   + [[Image Classification]]
   + [[Face Detection]]
