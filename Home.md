@@ -20,11 +20,11 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[High Efficiency Image File Format]] - HEIF is a new file format for images
   + [[Thumbnails]] - low resolution versions of originals for viewing and sharing
 + [[Metadata]] - embedded, in sidecar files or computed via machine learning
-  + [[Color Extraction]]
-  + [[Image Classification]]
-  + [[Face Detection]]
-  + [[Sidecar Files]]
-  + [[EXIF]]
+  + [[Color Extraction]] - what colors are dominant and relevant
+  + [[Image Classification]] - automated tagging using tensorflow 
+  + [[Face Detection]] - not implemented yet, collecting ideas
+  + [[XMP]] - sidecar files
+  + [[EXIF]] - Exchangeable Image File Format
 + [[Technologies]]
   + [[Golang]] - helpful hints and resources for newbies
   + [[TensorFlow]] - information concerning the use of TensorFlow
