@@ -29,6 +29,7 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[Golang]] - helpful hints and resources for newbies
   + [[TensorFlow]] - information concerning the use of TensorFlow
   + [[Docker]] - our docker environment
+  + [[Broadway]] - HTML5 display server for using desktop apps in a browser
   + [[External APIs]] - API docs for Facebook, Twitter, Instagram, etc
 + [[Infrastructure]] - server infrastructure and domains
   + [[Homepage]] - things related to our public homepage
