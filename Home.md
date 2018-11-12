@@ -19,12 +19,11 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[Converting RAW to JPEG]] - how to create jpegs from uncompressed images
   + [[High Efficiency Image File Format]] - HEIF is a new file format for images
   + [[Thumbnails]] - low resolution versions of originals for viewing and sharing
-+ [[Indexing]] - indexing new and existing images
++ [[Metadata]] - indexing new and existing images
   + [[Color Extraction]]
   + [[Image Classification]]
   + [[Face Detection]]
   + [[Sidecar Files]]
-  + [[Metadata]]
 + [[Technologies]]
   + [[Golang]] - helpful hints and resources for newbies
   + [[TensorFlow]] - information concerning the use of TensorFlow
