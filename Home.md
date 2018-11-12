@@ -24,6 +24,7 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[Image Classification]]
   + [[Face Detection]]
   + [[Sidecar Files]]
+  + [[EXIF]]
 + [[Technologies]]
   + [[Golang]] - helpful hints and resources for newbies
   + [[TensorFlow]] - information concerning the use of TensorFlow
