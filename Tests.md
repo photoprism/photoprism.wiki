@@ -17,7 +17,7 @@ Go has a really cool testing framework, it allows you to write test code using t
 When we are doing UI acceptance tests (on the todo list), we should add some webdriver abstraction library for communicating with browsers. [Agouti](https://agouti.org/) seems to be a popular choice, although it is commonly bundled with Ginkgo and Gomega (a full featured BDD-style testing framework for Go).
 
 ## Integration / Slow Tests ##
-Slowly running tests are annoying and a good excuse not to run tests after each change. A really nice solution to this problem is to move them to `*_integration_test.go` files and add a build tag at the beginning of the files. For example:
+Slowly running tests are annoying and a good excuse not to run tests after each change. A really nice solution to this problem is to move them to `*_integration_test.go` files and add a build tag at the beginning of each file. For example:
 
 ```Go
 // +build integration
