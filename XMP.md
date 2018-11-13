@@ -7,3 +7,6 @@ XMP (Extensible Metadata Platform) is the standard sidecar file format supported
 ## Issues ## 
 - [Store metadata in the filesystem #4](https://github.com/photoprism/photoprism/issues/4)
 - [Compare the quality and XMP compatibility of different RAW converters #65](https://github.com/photoprism/photoprism/issues/65)
+
+## Links ##
+- [XMP Specification](http://archimedespalimpsest.net/Documents/External/XMP/XMPSpecificationPart2.pdf)
