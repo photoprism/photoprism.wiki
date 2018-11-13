@@ -1,10 +1,10 @@
-Tests can be executed in a terminal with make or directly using `go test ./internal/...`.
+Tests can be executed with `make` or directly using `go test ./internal/...`.
 
 ```sh
 make test
 ```
 
-Currently, there are four targets defined for tests:
+These make targets are currently defined for tests:
 - `test`: Executes all tests found in `internal/` with a timeout of 20 min and verbose output
 - `test-race`: Same as `test` but with race condition detector (much slower) and higher timeout of 60 min
 - `test-codecov`: Same as `test` but creates a coverage log in **coverage.txt** and sends it to [Codecov](https://codecov.io/gh/photoprism/photoprism) (don't use it locally)
