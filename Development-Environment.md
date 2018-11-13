@@ -1,4 +1,4 @@
-It is easiest to build and test PhotoPrism inside a Docker container. The following documents contain all steps necessary to get you started as developer:
+It is easiest to build and test PhotoPrism inside a Docker container. The following documents contain all steps necessary to get you started as contributor:
 
 - [[Installation]] - how to set up your development environment
 - [[Directories]] - directory overview
