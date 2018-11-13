@@ -1,14 +1,17 @@
 #### Photo ####
-A photo is a still image and may have multiple image representations (e.g. JPEG and RAW) as well as sidecar files (e.g. XMP).
+A photo is a still image and may have multiple concrete representations (e.g. JPEG, RAW, color, monochrome,...) as well as sidecar files (e.g. XMP).
 
 #### Image ####
 An image is a single file, either JPEG or RAW. We don't consider GIF or PNGs images in our sense as these formats are not used for photography, see [PNG not supported? #38](https://github.com/photoprism/photoprism/issues/38).
 
 #### Sidecar File ####
-Sidecar files store metadata which is not supported by the format of a source file. There may be one or more sidecar files for each source file.
+Sidecar files store metadata which is not supported by the format of a source file or created later. There may be one or more sidecar files for each source file.
 
 #### JPEG ####
-Image files that are encoded according to JPEG File Interchange Format (JFIF ISO/IEC 10918-5:2013) - a commonly used method of lossy compression for digital images, particularly for images produced by digital photography. JPEG files are relatively small and can be displayed by most devices. They often contain EXIF metadata, whereas PNG or GIF files typically don't.
+Images that are encoded according to JPEG File Interchange Format (JFIF ISO/IEC 10918-5:2013) - a commonly used method of lossy compression for digital images, particularly for images produced by digital photography. JPEG files are relatively small and can be displayed by most devices. They often contain EXIF metadata, whereas PNG or GIF files typically don't.
+
+#### TIFF ####
+Tagged Image File Format, abbreviated TIFF or TIF, is a file format for storing images. It uses lossless compression and is supported on most devices and operating systems. Like JPEG and RAW, it can contain EXIF information. TIFF files are usually very large, similar to RAW.
 
 #### RAW ####
 RAW image files contain minimally processed data from the image sensor of a digital camera or film scanner. They usually can not be displayed directly by most devices, although some operating systems added support for displaying a preview. RAWs are meant to be processed by a RAW converter where precise adjustments can be made before conversion to a standard file format like JPEG for storage, printing, or sharing. There are dozens, if not hundreds, of RAW formats in use by different models of digital equipment.
