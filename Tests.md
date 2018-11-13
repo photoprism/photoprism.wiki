@@ -35,19 +35,11 @@ go test -tags=integration
 
 ## Test Coverage ##
 
-A `coverage.txt` file created by the Go test runner is automatically sent to [Codecov](https://codecov.io/gh/photoprism/photoprism) every time our `develop` branch was successfully built and tested on [Travis CI](https://travis-ci.org/photoprism/photoprism), see `Makefile`:
-
-```Makefile
-test-codecov:
-	$(GOTEST) -timeout 30m -coverprofile=coverage.txt -covermode=atomic -v ./internal/...
-	scripts/codecov.sh
-```
-
-Codecov provides highly integrated tools to group, merge, archive, and compare coverage reports and render a badge showing the current test coverage:
+A coverage log file created by the Go test runner is automatically sent to [Codecov](https://codecov.io/gh/photoprism/photoprism) every time our `develop` branch was successfully built and tested on [Travis CI](https://travis-ci.org/photoprism/photoprism). Codecov provides a beautiful UI to display coverage reports and render a badge showing the current test coverage:
 
 [![Test Coverage](https://codecov.io/gh/photoprism/photoprism/branch/develop/graph/badge.svg)][coverage]
 
-[codecov.yml](https://github.com/photoprism/photoprism/blob/develop/codecov.yml) in the photoprism repository root contains a number of configuration parameters. `range: 50..90` means the banner will be displayed green if the coverage is >= 90% and red if it is <= 50%.
+Custom settings for the report are located in [codecov.yml](https://github.com/photoprism/photoprism/blob/develop/codecov.yml). For example, `range: 50..90` means the badge will be green if our coverage is >= 90% and red if it is <= 50%.
 
 ## Links ##
 - https://github.com/pact-foundation/pact-go - Golang version of Pact. Pact is a contract testing framework for HTTP APIs and non-HTTP asynchronous messaging systems.
