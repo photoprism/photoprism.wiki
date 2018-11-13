@@ -34,7 +34,7 @@ go test -tags=integration
 
 ## Test Coverage ##
 
-A coverage log file created by the Go test runner is automatically sent to [Codecov](https://codecov.io/gh/photoprism/photoprism) every time our `develop` branch was successfully built and tested on [Travis CI](https://travis-ci.org/photoprism/photoprism). Codecov provides a beautiful UI to display coverage reports and render a badge showing the current test coverage:
+A coverage log file created by the Go test runner is automatically sent to [Codecov](https://codecov.io/gh/photoprism/photoprism) every time our `develop` branch was successfully built and tested on [Travis CI](https://travis-ci.org/photoprism/photoprism). Codecov provides a beautiful UI for displaying coverage reports and renders a badge showing the current test coverage:
 
 [![Test Coverage](https://codecov.io/gh/photoprism/photoprism/branch/develop/graph/badge.svg)][coverage]
 
