@@ -18,7 +18,7 @@ When we are doing UI acceptance tests (on the todo list), we should add some web
 
 ## Integration / Slow Tests ##
 
-When you have some slowly running tests, it gets annoying to wait for all the tests to complete, especially when you want to know right away whether the build runs. The solution to this problem is to move slowly running tests to `*_integration_test.go` files and add a build tag in the beginning of the file. For example:
+When you have some slowly running tests, it gets annoying to wait for all the tests to complete, especially when you want to know right away whether the build runs. The solution to this problem is to move slowly running tests to `*_integration_test.go` files and add a build tag at the beginning of the file. For example:
 
 ```Go
 // +build integration
@@ -26,8 +26,8 @@ When you have some slowly running tests, it gets annoying to wait for all the te
 package photoprism
 ```
 
-This way go test won’t include tests, which have build tags.
-In order to run all the tests you have to specify the build tag in go test:
+This way `go test` won’t include tests which have build tags by default.
+In order to run those tests, you have to specify their build tag(s) as a parameter:
 
 ```Bash
 go test -tags=integration
