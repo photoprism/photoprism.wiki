@@ -1,4 +1,4 @@
-Before you start, make sure you have Git and Docker installed on your system.
+Before you start, make sure you have [Git](https://git-scm.com/downloads) and [Docker](https://store.docker.com/search?q=docker&type=edition&offering=community) installed on your system.
 Instead of using Docker, you can also setup your own development environment
 based on the existing Docker configuration. You'll need [Go](https://golang.org/dl/) >= 1.11, [TensorFlow for C](https://www.tensorflow.org/install/lang_c) (available for Linux and Mac), [NPM](https://nodejs.org/en/download/), [Yarn](https://yarnpkg.com/en/docs/install) and [MySQL](https://dev.mysql.com/downloads/mysql/). Without Docker, you won't be able to use any of our [Dockerfiles](https://github.com/photoprism/photoprism/tree/develop/docker) and unit / integration tests might be less reliable.
 
