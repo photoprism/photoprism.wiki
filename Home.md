@@ -1,4 +1,4 @@
-This wiki contains information targeted to developers. Our user guide can be found on [docs.photoprism.org](https://docs.photoprism.org/en/latest/). Please ask via chat or email if you don't find the information you are looking for. There are no stupid questions.
+This wiki contains information targeted to developers. Our user guide can be found on [docs.photoprism.org](https://docs.photoprism.org/en/latest/). Please ask via chat or email if you don't find the information you are looking for. There are no stupid questions. Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) can be good (first) contributions.
 
 ## Developer Guide ☕️ ##
 + [[Development Environment]] - getting started
