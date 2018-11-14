@@ -46,4 +46,4 @@ Custom settings for the report are located in [codecov.yml](https://github.com/p
 
 [coverage]: https://codecov.io/gh/photoprism/photoprism
 
-Next: [[GitHub]]
+Next: **[[GitHub]]**
