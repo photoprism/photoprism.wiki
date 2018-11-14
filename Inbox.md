@@ -1,6 +1,8 @@
 See also [[Ideas]], [[Related]], [[Love]], [[Concerns]] and [[Research]].
 
-## Helpful write-up concerning photo indexing / facial recognition from Emmanuel Leroy ##
+### Really helpful advice concerning photo indexing / facial recognition from Emmanuel Leroy ###
+
+_Warning: Lots to read and understand. We keep it here until we are done._
 
 I used MongoDB right now to index stuff, just because it's easy to dump a bunch of JSON into it and sort it out later. I'd prefer something like SQLLite later one for a desktop app, but I'm open.
 
