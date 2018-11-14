@@ -7,3 +7,5 @@ It is easiest to build and test PhotoPrism inside a Docker container. The follow
 - [[GitHub]] - how we use GitHub
 
 **Please let us know if this documentation was helpful for you and how we can improve.**
+
+![](https://farm5.staticflickr.com/4842/30944177627_7cc55d119e_z_d.jpg)
