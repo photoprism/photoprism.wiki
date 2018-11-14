@@ -1,3 +1,5 @@
+Useful links that don't fit on any other page like [[External APIs]], [[Related]], [[Research]] and [[Privacy]].
+
 ## Machine Learning ##
 - https://machinebox.io/ - A ready-to-use container image for machine learning (commercial)
 - https://www.veritone.com/ - Commercial provider auf "AI" tooling
