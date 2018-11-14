@@ -14,6 +14,7 @@
 - https://opensource.com/article/17/2/decline-gpl - The decline of GPL
 - https://medium.com/@robmuh/why-choose-apache-2-0-license-4253379b00ce
 - https://astralapp.com/ - pulls down all of your starred repositories from GitHub, and allows you to organize them 
+- https://about.gitlab.com/2018/11/09/monetizing-and-being-open-source/ - How GitLab makes money and why donations don't work
 
 ## Donations & Promotion ##
 - https://www.producthunt.com/ - Discover your next favorite thing
