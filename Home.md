@@ -31,7 +31,8 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[Docker]] - our docker environment
   + [[Broadway]] - HTML5 display server for using desktop apps in a browser
   + [[External APIs]] - API docs for Facebook, Twitter, Instagram, etc
-+ [[Infrastructure]] - server infrastructure and domains
++ [[Infrastructure]] - infrastructure overview and domains
+  + [[Hosting]] - pricing, comparison, recommendations
   + [[Homepage]] - things related to our public homepage
   + [[Documentation]] - docs.photoprism.org
 + [[Ideas]] - collection of links, ideas and feedback
