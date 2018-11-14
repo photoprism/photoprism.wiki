@@ -33,4 +33,4 @@ Questions?
 * We are using [Go Modules](https://github.com/golang/go/wiki/Modules) for managing our dependencies (new in 1.11). Follow the link for more information.
 * If you never used Go before and would like to learn it, you are welcome to [reach out](mailto:hello@photoprism.org). We might start organizing regular learning sessions for beginners in Berlin.
 
-Next: [[Directories]]
+Next: **[[Directories]]**
