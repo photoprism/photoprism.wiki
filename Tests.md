@@ -6,6 +6,7 @@ make test
 
 These make targets are currently defined for tests:
 - `test`: Executes all tests found in `internal/` with a timeout of 20 min and verbose output
+- `test-fast`: Executes only fast tests found in `internal/` with a timeout of 5 min and verbose output
 - `test-race`: Same as `test` but with race condition detector (much slower) and higher timeout of 60 min
 - `test-codecov`: Same as `test` but creates a coverage log in **coverage.txt** and sends it to [Codecov](https://codecov.io/gh/photoprism/photoprism) (don't use it locally)
 - `test-coverage`: Same as `test` but creates a **coverage.txt** file as well as a human-readable report in **coverage.html**; timeout is elevated to 30 min
@@ -17,10 +18,10 @@ Go has a really cool testing framework, it allows you to write test code using t
 When we are doing UI acceptance tests (on the todo list), we should add some webdriver abstraction library for communicating with browsers. [Agouti](https://agouti.org/) seems to be a popular choice, although it is commonly bundled with Ginkgo and Gomega (a full featured BDD-style testing framework for Go).
 
 ## Integration / Slow Tests ##
-Slowly running tests are annoying and a good excuse not to run tests after each change. A really nice solution to this problem is to move them to `*_integration_test.go` files and add a build tag at the beginning of each file. For example:
+Slowly running tests are annoying and a good excuse not to run tests after each change. A really nice solution to this problem is to move them to `*_slow_test.go` and add a build tag at the beginning of each file. For example:
 
 ```Go
-// +build integration
+// +build slow
 
 package photoprism
 ```
@@ -29,8 +30,10 @@ This way `go test` won’t include tests which have build tags by default.
 In order to run those tests, you have to specify their build tag(s) as a parameter:
 
 ```Bash
-go test -tags=integration
+go test -tags=slow
 ```
+
+While unit tests should always be fast in general, our code needs to be tested with real image data. That makes it slow, especially when testing the same function with different file formats like JPEG and RAW.
 
 ## Test Coverage ##
 
