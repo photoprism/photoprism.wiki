@@ -1,6 +1,6 @@
 This page is for collecting links to related projects, applications and services. 
 
-See also [[Ideas]], [[Inbox]], [[Love]], [[Concerns]] and [[Research]].
+See also [[Ideas]], [[Inbox]], [[Love]], [[Concerns]], [[Research]] and [[Privacy]].
 
 ## Open Source ##
 - https://mediagoblin.org/ - MediaGoblin is a free software media publishing platform that anyone can run
