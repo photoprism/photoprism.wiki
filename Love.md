@@ -1,5 +1,7 @@
 See also [[Ideas]], [[Inbox]], [[Related]], [[Concerns]] and [[Research]].
 
+## What people love about this project ##
+
 * It looks amazing! Stared, will install this weekend to pay around. Good work!
 
 * Looks great! Definitely something to keep an eye on..
