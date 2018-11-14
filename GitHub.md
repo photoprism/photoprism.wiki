@@ -6,9 +6,9 @@
 ## Issues & Ideas ##
 Part of this project is to find better ways of organizing product development, for example by embracing simplicity and consistently leveraging community feedback. We are experimenting with various techniques to improve transparency, especially for contributors who have little time. Please [always share](mailto:hello@photoprism.org) your development and user experience with us, it doesn't have to be nicely formulated.
 
-We use GitHub issues for managing [bugs](https://github.com/photoprism/photoprism/labels/bug), [ideas](https://github.com/photoprism/photoprism/labels/idea) and [todos](https://github.com/photoprism/photoprism/labels/todo). Don't use the issue tracker to ask general questions.
+We use GitHub issues for managing [bugs](https://github.com/photoprism/photoprism/labels/bug), [ideas](https://github.com/photoprism/photoprism/labels/idea) and [todos](https://github.com/photoprism/photoprism/labels/todo). Don't use the issue tracker to ask general questions. There is no Kanban or Scrum board, simply pick a todo you would like to work on and tell us about it.
 
-If you have an idea, you can start by discussing it in our `#photoprism` channel on [gophers.slack.com](https://gophers.slack.com). If you don't have an account yet, you can create one on [invite.slack.golangbridge.org](https://invite.slack.golangbridge.org/). Note that we also have a couple of wiki pages for collecting ideas: [[Ideas]], [[Inbox]], [[Related]], [[Love]], [[Concerns]], [[Research]] and [[Privacy]].
+If you have an idea, you can start by discussing it in our `#photoprism` channel on [gophers.slack.com](https://gophers.slack.com). If you don't have an account yet, you can create one on [invite.slack.golangbridge.org](https://invite.slack.golangbridge.org/). Note that we also have a couple of pages in our developer guide for collecting links and ideas: [[Ideas]], [[Inbox]], [[Related]], [[Love]], [[Concerns]], [[Research]] and [[Privacy]].
 
 As soon as there is an opportunity, we will look for an alternative to Slack. Besides the fact that some people just don't like it, it can become slow / memory consuming quickly due to many members and high activity. Suggestions welcome.
 
