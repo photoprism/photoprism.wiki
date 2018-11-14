@@ -1,4 +1,4 @@
-See also [[Ideas]], [[Inbox]], [[Related]], [[Love]] and [[Research]].
+See also [[Ideas]], [[Inbox]], [[Related]], [[Love]], [[Research]] and [[Privacy]].
 
 ## What potential users are concerned about ##
 
