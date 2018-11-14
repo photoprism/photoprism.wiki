@@ -4,11 +4,9 @@
 * [photoprism-docs](https://github.com/photoprism/photoprism-docs) - user guide [[documentation]] (hosted by readthedocs.org on [docs.photoprism.org](https://docs.photoprism.org))
 
 ## Issues & Ideas ##
-We use GitHub issues for managing bugs, ideas and development tasks:
+Part of this project is to find better ways of organizing product development, for example by embracing simplicity and consistently leveraging community feedback. We are experimenting with various techniques to improve transparency, especially for contributors who have little time. Please always share your development and user experience with us, it doesn't have to be nicely formulated.
 
-https://github.com/photoprism/photoprism/issues
-
-Part of this project is to find better ways of organizing product development, for example by embracing simplicity and leveraging community feedback. We are experimenting with various techniques to improve transparency, especially for users and developers who have very little time.
+We use GitHub issues for managing [bugs](https://github.com/photoprism/photoprism/labels/bug), [ideas](https://github.com/photoprism/photoprism/labels/idea) and [todos](https://github.com/photoprism/photoprism/labels/todo). Don't use the issue tracker to ask general questions.
 
 If you have an idea, you can start by discussing it in our `#photoprism` channel on [gophers.slack.com](https://gophers.slack.com). If you don't have an account yet, you can create one on [invite.slack.golangbridge.org](https://invite.slack.golangbridge.org/). Please don't use the GitHub issue tracker to ask general questions. Note that we also have a couple of wiki pages for collecting ideas: [[Ideas]], [[Inbox]], [[Related]], [[Love]], [[Concerns]] and [[Research]].
 
