@@ -8,4 +8,4 @@ Our directory layout is loosely based on https://github.com/golang-standards/pro
 - `/internal` contains the source code of our packages (there are no public packages yet)
 - `/scripts` contains shell scripts used for building, deployment and continuous integration
 
-Next: [[Configuration]]
+Next: **[[Configuration]]**
