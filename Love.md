@@ -28,4 +28,4 @@ See also [[Ideas]], [[Inbox]], [[Related]], [[Concerns]] and [[Research]].
 
 * Saw this being mentioned at the Go conference in Stockholm last week. Definitely following the progress of this project, seems very useful in times where ad supported image hosting sites close down from time to time.
 
-Thank you ❤️
+**Thank you ❤️**
