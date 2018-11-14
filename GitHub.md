@@ -4,7 +4,7 @@
 * [photoprism-docs](https://github.com/photoprism/photoprism-docs) - user guide [[documentation]] (hosted by readthedocs.org on [docs.photoprism.org](https://docs.photoprism.org))
 
 ## Issues & Ideas ##
-Part of this project is to find better ways of organizing product development, for example by embracing simplicity and consistently leveraging community feedback. We are experimenting with various techniques to improve transparency, especially for contributors who have little time. Please always share your development and user experience with us, it doesn't have to be nicely formulated.
+Part of this project is to find better ways of organizing product development, for example by embracing simplicity and consistently leveraging community feedback. We are experimenting with various techniques to improve transparency, especially for contributors who have little time. Please [always share](mailto:hello@photoprism.org) your development and user experience with us, it doesn't have to be nicely formulated.
 
 We use GitHub issues for managing [bugs](https://github.com/photoprism/photoprism/labels/bug), [ideas](https://github.com/photoprism/photoprism/labels/idea) and [todos](https://github.com/photoprism/photoprism/labels/todo). Don't use the issue tracker to ask general questions.
 
