@@ -1,4 +1,4 @@
-See also [[Ideas]], [[Related]], [[Love]], [[Concerns]] and [[Research]].
+See also [[Ideas]], [[Related]], [[Love]], [[Concerns]], [[Research]] and [[Privacy]].
 
 ### Really helpful advice concerning photo indexing / facial recognition from Emmanuel Leroy ###
 
