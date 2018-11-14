@@ -1,4 +1,4 @@
-See also [[Ideas]], [[Inbox]], [[Related]], [[Concerns]] and [[Research]].
+See also [[Ideas]], [[Inbox]], [[Related]], [[Concerns]], [[Research]] and [[Privacy]].
 
 ## What people love about this project ##
 
