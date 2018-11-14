@@ -12,7 +12,7 @@ Part of this project is to find better ways of organizing product development, f
 
 If you have an idea, you can start by discussing it in our `#photoprism` channel on [gophers.slack.com](https://gophers.slack.com). If you don't have an account yet, you can create one on [invite.slack.golangbridge.org](https://invite.slack.golangbridge.org/). Please don't use the GitHub issue tracker to ask general questions. Note that we also have a couple of wiki pages for collecting ideas: [[Ideas]], [[Inbox]], [[Related]], [[Love]], [[Concerns]] and [[Research]].
 
-As soon as we have time, we will look for an alternative to Slack. Besides the fact that some people just don't like it, it can become slow / memory consuming quickly due to many members and high activity. Suggestions welcome.
+As soon as there is an opportunity, we will look for an alternative to Slack. Besides the fact that some people just don't like it, it can become slow / memory consuming quickly due to many members and high activity. Suggestions welcome.
 
 ## Pull Requests ##
 See https://docs.photoprism.org/en/latest/contribute/#submitting-pull-requests
