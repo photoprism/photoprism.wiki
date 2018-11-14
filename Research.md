@@ -1,8 +1,6 @@
 See also [[Ideas]], [[Inbox]], [[Related]], [[Love]], [[Concerns]] and [[Privacy]].
 
-## Scientists ##
-- https://www.l3s.de/de/staff/c - M. Eng. Andrea Ceroni (Temporal Information Retrieval)
-
 ## Links ##
-- https://www.forgetit-project.eu/en/home/ - ForgetIT: Concise Preservation by combining Managed Forgetting and Contextualized Remembering
-- https://link.springer.com/chapter/10.1007/978-3-319-73465-1_8 - Personal Photo Management and Preservation
+- [Andrea Ceroni: Methods for managing, validating and retrieving event-related information in evolving contexts](https://www.repo.uni-hannover.de/bitstream/handle/123456789/3600/phd_thesis_final.pdf) - Diss., Gottfried Wilhelm Leibniz Universität, Hannover, 2018
+- [Andrea Ceroni: Personal Photo Management and Preservation](https://link.springer.com/chapter/10.1007/978-3-319-73465-1_8) - Personal Multimedia Preservation, Springer, February 2018
+- [ForgetIT: Concise Preservation by combining Managed Forgetting and Contextualized Remembering](https://www.forgetit-project.eu/en/home/)
