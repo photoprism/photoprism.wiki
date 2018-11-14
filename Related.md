@@ -1,3 +1,5 @@
+This page is for collecting links to related projects, applications and services. 
+
 See also [[Ideas]], [[Inbox]], [[Love]], [[Concerns]] and [[Research]].
 
 ## Open Source ##
