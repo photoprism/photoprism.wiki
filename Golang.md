@@ -1,3 +1,6 @@
+## Learning ##
+- https://golangbridge.org/ - Go workshops for underrepresented communities
+
 ## Useful libraries and frameworks ##
 - https://github.com/spf13/afero - A FileSystem Abstraction System for Go
 - https://github.com/gin-gonic/gin - HTTP web framework
