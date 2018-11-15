@@ -1,5 +1,3 @@
-See also [[Ideas]], [[Inbox]], [[Related]], [[Concerns]], [[Research]] and [[Privacy]].
-
 ## What people love about this project ##
 
 * It looks amazing! Stared, will install this weekend to pay around. Good work!
@@ -30,4 +28,4 @@ See also [[Ideas]], [[Inbox]], [[Related]], [[Concerns]], [[Research]] and [[Pri
 
 **Thank you ❤️**
 
-![](https://farm5.staticflickr.com/4870/30944177807_8f5e131277_z_d.jpg)
+See also **[[Ideas]]**, **[[Inbox]]**, **[[Related]]**, **[[Concerns]]**, **[[Research]]** and **[[Privacy]]**.
