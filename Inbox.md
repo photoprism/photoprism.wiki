@@ -1,5 +1,3 @@
-See also [[Ideas]], [[Related]], [[Love]], [[Concerns]], [[Research]] and [[Privacy]].
-
 ### Really helpful advice concerning photo indexing / facial recognition from Emmanuel Leroy ###
 
 _Warning: Lots to read and understand. We keep it here until we are done._
@@ -194,3 +192,7 @@ However, you don't necessarily need specific cats as you need to know `is a=
  cat / is not a cat` so the model learn about the features of a cat.
 the key is detecting cats, then using the features detected as an input vec=
 tor for a clustering task.
+
+---
+
+See also **[[Ideas]]**, **[[Related]]**, **[[Love]]**, **[[Concerns]]**, **[[Research]]** and **[[Privacy]]**.
