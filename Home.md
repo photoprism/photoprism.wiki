@@ -42,7 +42,7 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[Concerns]] - list of user concerns
   + [[Research]] - list of research papers and projects
   + [[Privacy]] - ideas and links on privacy topics and laws
-+ [[Bookmarks]] - URLs of related projects, photography resources and technical tutorials
++ [[Open Source]] - why this has to be free software and some links
 + [[Glossary]] - definition of terms and acronyms
 + [[Contributors]] - list of contributors 
 + [[FAQ]] - frequently asked questions
