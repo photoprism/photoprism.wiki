@@ -1,5 +1,4 @@
-Collection of links, ideas and feedback. Only keep what is relevant. 
-See also [[Inbox]], [[Related]], [[Love]], [[Concerns]], [[Research]] and [[Privacy]].
+Collection of general links, ideas and feedback. Only keep what is relevant. 
 
 ## Links ##
 * [PhotoPrism on Reddit /r/golang](https://www.reddit.com/r/golang/comments/9nwjpf/photoprism_personal_photo_management_powered_by/)
@@ -20,3 +19,5 @@ If you want to have client-side keys for a mobile/web app then you could use htt
 * Does it do videos to? Might be the perfect way to manage my meme collection
 
 * Any ability to add likes/comments? Would love to share photos with my family but they don’t have any way to like photos in lychee.
+
+See also **[[Inbox]]**, **[[Related]]**, **[[Love]]**, **[[Concerns]]**, **[[Research]]** and **[[Privacy]]**.
