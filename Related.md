@@ -33,3 +33,10 @@ See also [[Ideas]], [[Inbox]], [[Love]], [[Concerns]], [[Research]] and [[Privac
 - https://www.deeparteffects.com/ - Deep Art Effects transforms your photos and videos into works of neural art using artistic style transfer of famous artists
 - https://shoeboxapp.com/ - Automatically backup your photos with Shoebox and view them from your phone, tablet and computer
 - http://us.leica-camera.com/Photography/Leica-Fotos/Leica-Fotos - Leica Fotos App
+
+## Machine Learning ##
+- https://machinebox.io/ - A ready-to-use container image for machine learning (commercial)
+- https://www.veritone.com/ - Commercial provider auf "AI" tooling
+- https://www.samasource.org/ - enrich and organize large datasets
+- https://github.com/gorgonia/gorgonia - A machine learning library written entirely in Go
+- See also [[TensorFlow]]
