@@ -1,4 +1,4 @@
-Everything about data protection, privacy and the cloud.
+Links and ideas concerning data protection, privacy and the cloud.
 <img src="http://blog.todamax.net/wp-content/uploads/2016/12/there-is-no-cloud.png" width="189" height="189" align="right" />
 ## Cloud Services ##
 - [Google Photos: You should know what you're signing up for](https://www.imore.com/google-photos-may-be-free-what-personal-cost) - It's important to know what "free" might actually cost you, and whether you're okay with that tradeoff. _The author is working for Apple now._
