@@ -32,8 +32,10 @@ EXPOSE 80
 CMD photoprism start
 ```
 
-## Links ##
+## Kubernetes ##
 - https://forge.sh/ - Define and deploy multi-container apps in Kubernetes, from source
 - https://www.telepresence.io/ - a local development environment for a remote Kubernetes cluster
+
+## Docker Images ##
 - https://hub.docker.com/r/multiarch/qemu-user-static/ - quemu for building multiarch images with Docker
 - [https://github.com/opencontainers/image-spec](https://github.com/opencontainers/image-spec/blob/master/annotations.md#pre-defined-annotation-keys) - standard labels for Docker image metadata
