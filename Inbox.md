@@ -1,4 +1,4 @@
-Our clipboard for correspondence that contains good advice, interesting ideas and valuable feedback.
+Our clipboard for unsorted correspondence that contains good advice, interesting ideas or valuable feedback.
 
 ### Really helpful advice concerning photo indexing / facial recognition from Emmanuel Leroy ###
 
