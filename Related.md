@@ -1,6 +1,4 @@
-This page is for collecting links to related projects, applications and services. 
-
-See also [[Ideas]], [[Inbox]], [[Love]], [[Concerns]], [[Research]] and [[Privacy]].
+Links to related projects, applications and services. 
 
 ## Open Source ##
 - https://mediagoblin.org/ - MediaGoblin is a free software media publishing platform that anyone can run
@@ -40,3 +38,5 @@ See also [[Ideas]], [[Inbox]], [[Love]], [[Concerns]], [[Research]] and [[Privac
 - https://www.samasource.org/ - enrich and organize large datasets
 - https://github.com/gorgonia/gorgonia - A machine learning library written entirely in Go
 - See also [[TensorFlow]]
+
+See also **[[Ideas]]**, **[[Inbox]]**, **[[Love]]**, **[[Concerns]]**, **[[Research]]** and **[[Privacy]]**.
