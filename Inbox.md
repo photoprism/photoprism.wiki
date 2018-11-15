@@ -1,3 +1,5 @@
+Our clipboard for correspondence that contains good advice, interesting ideas and valuable feedback.
+
 ### Really helpful advice concerning photo indexing / facial recognition from Emmanuel Leroy ###
 
 _Warning: Lots to read and understand. We keep it here until we are done._
