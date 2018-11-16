@@ -7,6 +7,7 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[Configuration]] - configuration parameters and methods
   + [[Tests]] - unit and acceptance testing
   + [[GitHub]] - how we use GitHub
++ [[Distribution]] - pre-built binaries for production / end users
 + [[Frontend]] - high-level overview, libraries and frameworks
   + [[Screenshots]] - development of our user interface in time lapse ⏱
   + [[UI Components]] - reusable building blocks
