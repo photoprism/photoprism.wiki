@@ -21,6 +21,4 @@ It is not possible to statically link against the C library, but the [issue is k
 - https://github.com/NanoNets/object-detection-sample-golang - NanoNets Object Detection API Example for Golang
 - https://hub.packtpub.com/object-detection-go-tensorflow/ - Implementing Object detection with Go using TensorFlow
 
-Next: **[[Docker]]**
-
-Back to: **[[Technologies]]**
+See also: **[[Technologies]]**, **[[Golang]]**, **[[Docker]]**, **[[Image Classification]]** and **[[Face Detection]]**
