@@ -7,3 +7,4 @@
 - https://developers.facebook.com/docs/graph-api/photo-uploads/ - Facebook Photo API
 - https://developers.google.com/photos/ - Google Photos API
 - https://github.com/eyeem/Public-API - EyeEm API
+- https://docs.nextcloud.com/server/12/developer_manual/core/externalapi.html - Nextcloud API
