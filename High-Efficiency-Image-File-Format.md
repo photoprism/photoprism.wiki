@@ -11,3 +11,5 @@ HEIF is a new image file format employing HEVC (h.265) image coding for the best
 - https://github.com/perkeep/perkeep/issues/969 - HEIC/HEVC support in Perkeep
 
 Next: **[[Thumbnails]]**
+
+Back to: **[[Photo-Library]]**
