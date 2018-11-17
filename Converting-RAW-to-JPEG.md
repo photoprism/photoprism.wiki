@@ -26,3 +26,5 @@ We had the idea to use [cgo](https://golang.org/cmd/cgo/) and link directly agai
 - Figure out how we can implement "auto-enhance" (automatically fix exposure and write XMP file while converting to JPEG)
 
 Next: **[[High-Efficiency-Image-File-Format]]**
+
+Back to: **[[Photo-Library]]**
