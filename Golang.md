@@ -1,6 +1,6 @@
 ## Learning ##
 - https://golang.org/doc/code.html - how to write Go code
-- https://golang.org/doc/effective_go.html -  gives tips for writing clear, idiomatic Go code.
+- https://golang.org/doc/effective_go.html -  gives tips for writing clear, idiomatic Go code
 - https://golangbridge.org/ - Go workshops for underrepresented communities
 
 ## Useful libraries and frameworks ##
