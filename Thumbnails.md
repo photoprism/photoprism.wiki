@@ -20,3 +20,5 @@ Lanczos                   | ![dstImage](https://github.com/disintegration/imagin
 - https://en.wikipedia.org/wiki/Comparison_gallery_of_image_scaling_algorithms
 - https://en.wikipedia.org/wiki/Lanczos_resampling
 - https://en.wikipedia.org/wiki/Image_scaling
+
+Back to: **[[Photo-Library]]**
