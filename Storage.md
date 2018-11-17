@@ -8,3 +8,5 @@ https://github.com/spf13/afero
 
 ## Links ##
 - http://blevesearch.com/ - full-text search and indexing for Go
+
+Next: **[[Converting-RAW-to-JPEG]]**
