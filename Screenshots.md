@@ -43,4 +43,5 @@ The detail view.
 
 ![](https://github.com/photoprism/photoprism/raw/50bec9c866c2abb46175d6207a2be0db38f9ee26/assets/docs/img/screenshot-detailview.jpg)
 
+Next: **[[UI-Components]]**
 
