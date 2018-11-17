@@ -1,4 +1,6 @@
 ## Learning ##
+- https://golang.org/doc/code.html - how to write Go code
+- https://golang.org/doc/effective_go.html -  gives tips for writing clear, idiomatic Go code.
 - https://golangbridge.org/ - Go workshops for underrepresented communities
 
 ## Useful libraries and frameworks ##
@@ -10,6 +12,4 @@
 - https://github.com/cavaliercoder/grab - A download manager package for Go
 - https://medium.com/@povilasve/go-advanced-tips-tricks-a872503ac859 - Go advanced testing tips & tricks
 
-Next: **[[TensorFlow]]**
-
-Back to: **[[Technologies]]**
+See also: **[[Technologies]]**, **[[TensorFlow]]** and **[[Docker]]**
