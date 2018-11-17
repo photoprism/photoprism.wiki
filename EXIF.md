@@ -5,3 +5,5 @@ We are using the [rwcarlsen/goexif](https://github.com/rwcarlsen/goexif) package
 
 ## Links ##
 - http://www.exiv2.org/tags.html - Standard Exif Tags
+
+Back to: **[[Metadata]]**
