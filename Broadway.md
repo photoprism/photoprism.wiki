@@ -16,3 +16,7 @@ When this is configured, all you need to do is open http://localhost:8080 in a b
 ## Screenshot ##
 
 ![Darktable in Chrome via Broadway](https://pbs.twimg.com/media/DrvRwPjX4AAnhR1.jpg:large)
+
+Next: **[[External-APIs]]**
+
+Back to: **[[Technologies]]**
