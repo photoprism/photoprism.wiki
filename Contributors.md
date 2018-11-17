@@ -2,8 +2,9 @@ If you plan to contribute or already did so, please write down your name, locati
 
 | Name                 | Location           | GitHub           | Role                            |
 |:---------------------|:-------------------|:-----------------|:--------------------------------| 
-| Michael Mayer        | Berlin, Germany    | @lastzero        | Maintainer, Developer           | 
-| Theresa Gresch       | Berlin, Germany    | @graciousgrey    | Product Management              |
+| [Michael Mayer](https://twitter.com/lastzero)        | Berlin, Germany    | @lastzero        | Maintainer, Developer           | 
+| [Theresa Gresch](https://www.linkedin.com/in/theresa-gresch-886924103/)       | Berlin, Germany    | @graciousgrey    | Product Management              |
+| [Andrea Ceroni](https://scholar.google.com/citations?user=JHsQY5YAAAAJ&hl=en)        | Berlin, Germany    |                  | Scientific Adviser              | 
 | Gergely Brautigam    | Hungary            | @Skarlso         | Contributor / Developer         |
 | Philipp Knobel       | Germany            | @philnate        | Contributor / Developer         |
 | Carlos Vazquez       |                    | @ScreamingTaco   | Contributor / Developer         |
