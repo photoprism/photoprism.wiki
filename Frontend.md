@@ -24,3 +24,4 @@ The full list of dependencies can be found in `frontend/package.json`. You need 
 - https://seregpie.github.io/VueWordCloud/ - Word cloud for VueJS
 - https://github.com/snorpey/jpg-glitch - JPEG Glitch lib for JS
 
+Next: **[[Screenshots]]**
