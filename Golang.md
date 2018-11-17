@@ -1,3 +1,5 @@
+We have chosen Go because of its simplicity and performance. On top, it enables us to build a single binary for [[distribution]].
+
 ## Learning ##
 - https://golang.org/doc/code.html - how to write Go code
 - https://golang.org/doc/effective_go.html -  gives tips for writing clear, idiomatic Go code
