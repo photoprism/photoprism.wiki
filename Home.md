@@ -27,7 +27,7 @@ This wiki contains information targeted to developers. Our user guide can be fou
   + [[XMP]] - sidecar files
   + [[EXIF]] - exchangeable image file format (embedded)
 + [[Technologies]]
-  + [[Golang]] - helpful hints and resources for newbies
+  + [[Golang]] - helpful hints and resources for developers
   + [[TensorFlow]] - information concerning the use of TensorFlow
   + [[Docker]] - our docker environment
   + [[Broadway]] - HTML5 display server for using desktop apps in a browser
