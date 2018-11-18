@@ -1,4 +1,4 @@
-This Wiki contains information targeted to developers. Our User Guide can be found on [docs.photoprism.org](https://docs.photoprism.org/en/latest/). Leave your email to get a [release notification](https://goo.gl/forms/KBPVGl9PCsOKrAv33). Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) can be good (first) contributions.
+This Wiki contains information targeted to developers. Our user guide can be found on [docs.photoprism.org](https://docs.photoprism.org/en/latest/). Leave your email to get a [release notification](https://goo.gl/forms/KBPVGl9PCsOKrAv33). Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) can be good (first) contributions.
 
 If you have a question or an idea, you are welcome to [contact us via email](mailto:hello@photoprism.org) or join our `#photoprism` channel on [gophers.slack.com](https://gophers.slack.com). Use this [form](https://invite.slack.golangbridge.org/) to create an account.
 
