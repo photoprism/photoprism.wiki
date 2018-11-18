@@ -5,7 +5,7 @@ Our directory layout is loosely based on https://github.com/golang-standards/pro
 - `/configs` contains example [[configuration]] files
 - `/docker` contains various [[Dockerfiles|Docker]] and related assets, e.g. for TensorFlow and production
 - `/frontend` contains our Web [[frontend]] JS/HTML/CSS source code
-- `/internal` contains the source code of our packages (there are no public packages yet)
+- `/internal` contains the source code of our internal Go packages
 - `/scripts` contains shell scripts used for building, deployment and continuous integration
 
 Next: **[[Configuration]]**
