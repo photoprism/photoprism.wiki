@@ -4,9 +4,9 @@
 * [photoprism-docs](https://github.com/photoprism/photoprism-docs) - user guide [[documentation]] (hosted by readthedocs.org on [docs.photoprism.org](https://docs.photoprism.org))
 
 ## Issues & Ideas ##
-Part of this project is to find better ways of organizing product development, for example by embracing simplicity and consistently leveraging community feedback. We are experimenting with various techniques to improve transparency, especially for contributors who have little time. Please [always share](mailto:hello@photoprism.org) your development and user experience with us, it doesn't have to be nicely formulated.
+We use GitHub issues for managing [bugs](https://github.com/photoprism/photoprism/labels/bug), [ideas](https://github.com/photoprism/photoprism/labels/idea) and [todos](https://github.com/photoprism/photoprism/labels/todo). Don't use the issue tracker to ask general questions. There is no Kanban or Scrum board, simply pick a todo you would like to work on and tell us about it. Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) can be good (first) contributions.
 
-We use GitHub issues for managing [bugs](https://github.com/photoprism/photoprism/labels/bug), [ideas](https://github.com/photoprism/photoprism/labels/idea) and [todos](https://github.com/photoprism/photoprism/labels/todo). Don't use the issue tracker to ask general questions. There is no Kanban or Scrum board, simply pick a todo you would like to work on and tell us about it.
+Part of this project is to find better ways of organizing product development, for example by embracing simplicity and consistently leveraging community feedback. We are experimenting with various techniques to improve transparency, especially for contributors who have little time. Please [always share](mailto:hello@photoprism.org) your development and user experience with us, it doesn't have to be nicely formulated.
 
 ## Developer Chat on Slack ##
 
