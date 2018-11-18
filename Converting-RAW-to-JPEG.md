@@ -7,7 +7,7 @@ Since we need JPEGs to create smaller [[thumbnails]] and browsers only support J
 - [Photivo](http://photivo.org/) - open-source photo processor; available for Mac, Linux and Windows; no XMP support?
 - [RawTherapee](https://rawtherapee.com/) - open-source RAW image processing app; available for Mac, Linux and Windows; no XMP support?
 - [digiKam](https://www.digikam.org/about/) - open-source digital photo management application based on Qt (KDE); available for Mac, Linux and Windows; supports XMP (compatible with photoshop/lightroom?)
-- [Unidentified Flying Raw](http://ufraw.sourceforge.net/) - UFRaw is a utility to read and manipulate raw images from digital cameras
+- [UFRaw](http://ufraw.sourceforge.net/) - Unidentified Flying Raw is a utility to read and manipulate raw images from digital cameras
 
 ## Adobe Photoshop / Lightroom ##
 
