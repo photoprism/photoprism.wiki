@@ -1,21 +1,24 @@
 Collection of general links, ideas and feedback. Only keep what is relevant. 
 
+## Categories ##
++ [[Inbox]] - clipboard for unsorted correspondence
++ [[Related]] - related / similar apps and services
++ [[Love]] - what users love about this project
++ [[Concerns]] - list of user concerns
++ [[Research]] - list of research papers and projects
++ [[Privacy]] - ideas and links on privacy topics and laws
+
 ## Social Media ##
-* [PhotoPrism on Reddit /r/golang](https://www.reddit.com/r/golang/comments/9nwjpf/photoprism_personal_photo_management_powered_by/)
-* [PhotoPrism on Reddit /r/selfhosted](https://www.reddit.com/r/selfhosted/comments/9op2kn/photoprism_new_selfhosted_free_software_photo/)
-* [PhotoPrism on Hacker News](https://news.ycombinator.com/item?id=18211972)
+- [PhotoPrism on Reddit /r/golang](https://www.reddit.com/r/golang/comments/9nwjpf/photoprism_personal_photo_management_powered_by/)
+- [PhotoPrism on Reddit /r/selfhosted](https://www.reddit.com/r/selfhosted/comments/9op2kn/photoprism_new_selfhosted_free_software_photo/)
+- [PhotoPrism on Hacker News](https://news.ycombinator.com/item?id=18211972)
 
 ## General Ideas ##
-* You might be interested in a small project I've been hacking on: https://github.com/pR0Ps/PhotoFloat (it's a fork of https://git.zx2c4.com/PhotoFloat/ ). It provides a web interface that mimics the existing folder structure the photos are in on disk.
-
-* Really nice. If you're interested in adding streaming/file encryption/decryption there lots of good existing Go projects.
+- [Sherwood Botsford: Outline of what a good photo management package should do](https://softwarerecs.stackexchange.com/questions/47756/digital-asset-management-for-photography)
+- You might be interested in a small project I've been hacking on: https://github.com/pR0Ps/PhotoFloat (it's a fork of https://git.zx2c4.com/PhotoFloat/ ). It provides a web interface that mimics the existing folder structure the photos are in on disk.
+- Really nice. If you're interested in adding streaming/file encryption/decryption there lots of good existing Go projects.
 If using passwords to encrypt things I recommend you copy the "decrypto" AES-CTR + HMAC + scrypt password strengthening implementation found in https://github.com/sselph/drive/tree/master/src/dcrypto.
 If you want to have client-side keys for a mobile/web app then you could use https://github.com/Xeoncross/go-aesctr-with-hmac + a Javascript version (https://stackoverflow.com/questions/36909746/aes-ctr-encrypt-in-cryptojs-and-decrypt-in-go-lang)
-
-* I wish this was integrated into Digikam https://www.digikam.org
-
-* Does it do videos to? Might be the perfect way to manage my meme collection
-
-* Any ability to add likes/comments? Would love to share photos with my family but they don’t have any way to like photos in lychee.
-
-See also **[[Inbox]]**, **[[Related]]**, **[[Love]]**, **[[Concerns]]**, **[[Research]]** and **[[Privacy]]**.
+- I wish this was integrated into Digikam https://www.digikam.org
+- Does it do videos to? Might be the perfect way to manage my meme collection
+- Any ability to add likes/comments? Would love to share photos with my family but they don’t have any way to like photos in lychee.
