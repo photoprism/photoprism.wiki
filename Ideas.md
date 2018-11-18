@@ -16,7 +16,7 @@ Collection of general links, ideas and feedback. Only keep what is relevant.
 ## General Inspiration ##
 - [Sherwood Botsford: Outline of what a good photo management package should do](https://softwarerecs.stackexchange.com/questions/47756/digital-asset-management-for-photography)
 - [Colorimetry](https://git.matthiasloibl.com/archive/colorimetry/src/branch/develop) is a web app with a slick & simple interface. It automagically organizes your personal photos. Developed by [Matthias Loibl](https://matthiasloibl.com/) in Go!
-- You might be interested in a small project I've been hacking on: https://github.com/pR0Ps/PhotoFloat (it's a fork of https://git.zx2c4.com/PhotoFloat/ ). It provides a web interface that mimics the existing folder structure the photos are in on disk.
+- [PhotoFloat](https://github.com/pR0Ps/PhotoFloat) - A Web 2.0 Photo Gallery based on Static JSON & Dynamic Javascript. It provides a web interface that mimics the existing folder structure the photos are in on disk.
 - Really nice. If you're interested in adding streaming/file encryption/decryption there lots of good existing Go projects.
 If using passwords to encrypt things I recommend you copy the "decrypto" AES-CTR + HMAC + scrypt password strengthening implementation found in https://github.com/sselph/drive/tree/master/src/dcrypto.
 If you want to have client-side keys for a mobile/web app then you could use https://github.com/Xeoncross/go-aesctr-with-hmac + a Javascript version (https://stackoverflow.com/questions/36909746/aes-ctr-encrypt-in-cryptojs-and-decrypt-in-go-lang)
