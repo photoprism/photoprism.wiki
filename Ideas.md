@@ -6,7 +6,7 @@ Collection of general links, ideas and feedback. Only keep what is relevant.
 + [[Love]] - what users love about this project
 + [[Concerns]] - list of user concerns
 + [[Research]] - list of research papers and projects
-+ [[Privacy]] - ideas and links on privacy topics and laws
++ [[Privacy]] - data protection, privacy and the cloud
 
 ## Social Media ##
 - [PhotoPrism on Reddit /r/golang](https://www.reddit.com/r/golang/comments/9nwjpf/photoprism_personal_photo_management_powered_by/)
