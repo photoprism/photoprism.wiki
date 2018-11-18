@@ -39,7 +39,7 @@ If you have a question or an idea, you are welcome to [contact us via email](mai
   + [[Homepage]] - things related to our public homepage
   + [[Documentation]] - docs.photoprism.org
 + [[Ideas]] - collection of links, ideas and feedback
-  + [[Inbox]] - emails
+  + [[Inbox]] - clipboard for unsorted correspondence
   + [[Related]] - related / similar apps and services
   + [[Love]] - what users love about this project
   + [[Concerns]] - list of user concerns
