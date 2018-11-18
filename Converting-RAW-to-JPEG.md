@@ -19,11 +19,12 @@ See https://photo.stackexchange.com/questions/39532/command-line-approach-to-dev
 
 We had the idea to use [cgo](https://golang.org/cmd/cgo/) and link directly against `libdarktable.so` to convert RAW images to JPEG, see [darktable-dev mailing list](https://www.mail-archive.com/darktable-dev@lists.darktable.org/msg03608.html). However this requires calling/wrapping a large number of C functions and also has other [disadvantages](https://dave.cheney.net/2016/01/18/cgo-is-not-go). The idea is postponed until a clear benefit becomes visible. Running `darktable-cli` or any other binary that does the job (see above) seems to be the way to go.
 
-## Todo ##
+## Todo / Reading List ##
 - [Compare the quality and XMP compatibility of different RAW converters #65](https://github.com/photoprism/photoprism/issues/65)
 - Investigate if PhotoShop or Lightroom can be used to convert images on the command line
 - Collect example RAW files of common camera brands and models
 - Figure out how we can implement "auto-enhance" (automatically fix exposure and write XMP file while converting to JPEG)
+- https://howtogimp.com/raw-photos-in-gimp/ - RAW converters to use with GIMP
 
 Next: **[[High-Efficiency-Image-File-Format]]**
 
