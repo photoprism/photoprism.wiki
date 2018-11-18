@@ -44,7 +44,7 @@ If you have a question or an idea, you are welcome to [contact us via email](mai
   + [[Love]] - what users love about this project
   + [[Concerns]] - list of user concerns
   + [[Research]] - list of research papers and projects
-  + [[Privacy]] - ideas and links on privacy topics and laws
+  + [[Privacy]] - data protection, privacy and the cloud
 + [[Open Source]] - why this has to be free software and some links
 + [[Glossary]] - definition of terms and acronyms
 + [[Contributors]] - list of contributors 
