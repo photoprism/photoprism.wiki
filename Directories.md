@@ -4,7 +4,7 @@ Our directory layout is loosely based on https://github.com/golang-standards/pro
 - `/cmd` contains the [application](https://github.com/photoprism/photoprism/blob/develop/cmd/photoprism/photoprism.go) source code (main package)
 - `/configs` contains example [[configuration]] files
 - `/docker` contains various [[Dockerfiles|Docker]] and related assets, e.g. for TensorFlow and production
-- `/frontend` contains our [[frontend]] JS/HTML/CSS source code
+- `/frontend` contains our Web [[frontend]] JS/HTML/CSS source code
 - `/internal` contains the source code of our packages (there are no public packages yet)
 - `/scripts` contains shell scripts used for building, deployment and continuous integration
 
