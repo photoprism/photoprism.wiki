@@ -47,9 +47,10 @@ Custom settings for the report are located in [codecov.yml](https://github.com/p
 
 While we are not there yet, our goal is complete coverage. Code that cannot be tested is flawed.
 
-## Links ##
-- https://github.com/pact-foundation/pact-go - Golang version of Pact. Pact is a contract testing framework for HTTP APIs and non-HTTP asynchronous messaging systems.
-- https://www.philosophicalhacker.com/post/integration-tests-in-go/ - Integration Tests in Go
+## Reading List ##
+- [Golang version of Pact](https://github.com/pact-foundation/pact-go) - contract testing framework for HTTP APIs and non-HTTP asynchronous messaging systems
+- [Integration Tests in Go](https://www.philosophicalhacker.com/post/integration-tests-in-go/) - blog post 
+- [Parallelize your table-driven tests](https://rakyll.org/parallelize-test-tables/) - blog post
 
 [coverage]: https://codecov.io/gh/photoprism/photoprism
 
