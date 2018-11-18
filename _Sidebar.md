@@ -2,7 +2,6 @@
 + [[Table of contents|Home]] 
 + [[Development Environment]] 
 + [[Repositories, Issues and Pull Requests|GitHub]]
-+ [[Frontend]] 
 + [[Metadata]] 
 + [[Technologies]]
 + [[Ideas]] 
