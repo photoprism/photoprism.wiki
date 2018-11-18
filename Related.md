@@ -4,6 +4,7 @@ Links to related projects, applications and services.
 - https://mediagoblin.org/ - MediaGoblin is a free software media publishing platform that anyone can run
 - https://github.com/pR0Ps/PhotoFloat - a web interface that mimics the existing folder structure the photos are in on disk
 - https://perkeep.org/ - Perkeep lets you permanently keep your stuff, for life
+- https://git.matthiasloibl.com/archive/colorimetry/src/branch/develop - Colorimetry is a web app with a slick & simple interface. It automagically organizes your personal photos. Written in Go!
 
 ## Desktop Applications ##
 - [Adobe Lightroom](https://www.adobe.com/products/photoshop-lightroom.html) -  the "standard" for photo management and RAW to JPEG conversion; available for Mac and Windows
