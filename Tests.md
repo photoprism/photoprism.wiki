@@ -35,7 +35,7 @@ While unit tests should always be fast in general, our code needs to be tested w
 
 ## Acceptance Tests ##
 
-User interface tests should be implemented using JavaScript, so that frontend developers are able to run and write them without learning Go, see [#59](https://github.com/photoprism/photoprism/issues/59). Potential test libraries: https://codecept.io/ and https://funcunit.com/.
+User interface tests should be implemented using JavaScript (or whatever it is built with), so that frontend developers are able to run and write them without learning Go, see [#59](https://github.com/photoprism/photoprism/issues/59). Potential test libraries: https://codecept.io/ and https://funcunit.com/.
 
 ## Test Coverage ##
 
@@ -44,6 +44,8 @@ A coverage log file created by the Go test runner is automatically sent to [Code
 [![Test Coverage](https://codecov.io/gh/photoprism/photoprism/branch/develop/graph/badge.svg)][coverage]
 
 Custom settings for the report are located in [codecov.yml](https://github.com/photoprism/photoprism/blob/develop/codecov.yml). For example, `range: 50..90` means the badge will be green if our coverage is >= 90% and red if it is <= 50%.
+
+While we are not there yet, our goal is complete coverage. Code that cannot be tested is flawed.
 
 ## Links ##
 - https://github.com/pact-foundation/pact-go - Golang version of Pact. Pact is a contract testing framework for HTTP APIs and non-HTTP asynchronous messaging systems.
