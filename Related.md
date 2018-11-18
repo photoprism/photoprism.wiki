@@ -1,10 +1,9 @@
 Links to related projects, applications and services. 
 
 ## Open Source ##
-- https://mediagoblin.org/ - MediaGoblin is a free software media publishing platform that anyone can run
-- https://github.com/pR0Ps/PhotoFloat - a web interface that mimics the existing folder structure the photos are in on disk
-- https://perkeep.org/ - Perkeep lets you permanently keep your stuff, for life
-- [Colorimetry](https://git.matthiasloibl.com/archive/colorimetry/src/branch/develop) - A web app with a slick & simple interface. It automagically organizes your personal photos. Written in Go!
+- [MediaGoblin](https://mediagoblin.org/) - A free software media publishing platform that anyone can run
+- [Perkeep](https://perkeep.org/) - Lets you permanently keep your stuff, for life
+- [Colorimetry](https://git.matthiasloibl.com/archive/colorimetry/src/branch/develop) - A web app with a slick & simple interface. It automagically organizes your personal photos. Developed by [Matthias Loibl](https://matthiasloibl.com/) in Go.
 - [PhotoFloat](https://github.com/pR0Ps/PhotoFloat) - A Web 2.0 Photo Gallery based on Static JSON & Dynamic Javascript. It provides a web interface that mimics the existing folder structure the photos are in on disk.
 
 ## Desktop Applications ##
