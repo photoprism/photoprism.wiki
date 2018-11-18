@@ -1,6 +1,6 @@
 ### When will PhotoPrism be released? ### 
 
-When it's done in good quality. Also depends on funding and the community. Hopefully in spring 2019.
+When it's done in good quality. You can expect a release in the first half of 2019. Leave your [email address](https://goo.gl/forms/KBPVGl9PCsOKrAv33) to get a release notification.
 
 ### How can I help? ###
 
