@@ -54,6 +54,6 @@ While we are not there yet, our goal is complete coverage. Code that cannot be t
 
 [coverage]: https://codecov.io/gh/photoprism/photoprism
 
-Next: **[[GitHub]]**
-
-Back to: **[[Development-Environment]]**
+Next: **[[Repositories, Issues and Pull Requests|GitHub]]**
+ 
+[[Back to Development Environment|Development Environment]]
