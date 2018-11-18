@@ -19,7 +19,7 @@ Links to related projects, applications and services.
 - https://www.synology.com/en-global/dsm/feature/photo_station - Synology Photo Station
 - https://www.kwiltshoebox.com/ - Save your Photos & Videos to the Privacy of your Home and Access & Share them from Anywhere (appliance)
 - https://getmonument.com/ - Automatic backup and organization for your photos (appliance like Kwilt Shoebox)
-- https://www.kickstarter.com/projects/monument/the-worlds-smartest-photo-storage-and-management-d - Monument on Kickstarter
+- [Monument on Kickstarter: The world's smartest photo storage and management device](https://www.kickstarter.com/projects/monument/the-worlds-smartest-photo-storage-and-management-d) (not free / open-source)
 - https://lychee.electerious.com/ - Open Source Photo Management
 - https://www.piwigo.org/ - Open Source Photo Management
 
