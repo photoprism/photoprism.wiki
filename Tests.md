@@ -15,9 +15,7 @@ These make targets are currently defined for tests:
 
 Go has a really cool testing framework, it allows you to write test code using the same language, without needing to learn any library or test engine. [Go advanced testing tips & tricks](https://medium.com/@povilasve/go-advanced-tips-tricks-a872503ac859) contains a lot of useful information. We only import [testify/assert](https://github.com/stretchr/testify/tree/master/assert) to save a few lines for common assertions.
 
-When we are doing UI acceptance tests (on the todo list), we should add some webdriver abstraction library for communicating with browsers. [Agouti](https://agouti.org/) seems to be a popular choice, although it is commonly bundled with Ginkgo and Gomega (a full featured BDD-style testing framework for Go).
-
-## Integration / Slow Tests ##
+## Slow Tests ##
 Slowly running tests are annoying and a good excuse not to run tests after each change. A really nice solution to this problem is to move them to `*_slow_test.go` and add a build tag at the beginning of each file. For example:
 
 ```Go
@@ -34,6 +32,10 @@ go test -tags=slow
 ```
 
 While unit tests should always be fast in general, our code needs to be tested with real image data. That makes it slow, especially when testing the same function with different file formats like JPEG and RAW.
+
+## UI / Frontend Tests ##
+
+UI acceptance tests should be implemented using JavaScript, so that frontend developers are able to run and write them without learning Go, see [#59](https://github.com/photoprism/photoprism/issues/59). Potential test libraries: https://codecept.io/ and https://funcunit.com/.
 
 ## Test Coverage ##
 
