@@ -33,9 +33,9 @@ go test -tags=slow
 
 While unit tests should always be fast in general, our code needs to be tested with real image data. That makes it slow, especially when testing the same function with different file formats like JPEG and RAW.
 
-## UI / Frontend Tests ##
+## Acceptance Tests ##
 
-UI acceptance tests should be implemented using JavaScript, so that frontend developers are able to run and write them without learning Go, see [#59](https://github.com/photoprism/photoprism/issues/59). Potential test libraries: https://codecept.io/ and https://funcunit.com/.
+User interface tests should be implemented using JavaScript, so that frontend developers are able to run and write them without learning Go, see [#59](https://github.com/photoprism/photoprism/issues/59). Potential test libraries: https://codecept.io/ and https://funcunit.com/.
 
 ## Test Coverage ##
 
