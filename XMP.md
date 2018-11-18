@@ -3,6 +3,7 @@ XMP (Extensible Metadata Platform) is the standard sidecar file format supported
 ## Todo ##
 - Experiment with Adobe Lightroom to see how it uses sidecar files
 - Create a matrix showing what fields are used/supported by which application/tool (Photoshop, Lightroom, Darktable and others, see [[Converting RAW to JPEG]]
+- Read http://www.exiv2.org/tags-xmp-crs.html (Camera Raw Schema)
 
 ## Issues ## 
 - [Store metadata in the filesystem #4](https://github.com/photoprism/photoprism/issues/4)
