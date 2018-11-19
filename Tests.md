@@ -37,23 +37,11 @@ While unit tests should always be fast in general, our code needs to be tested w
 
 User interface tests should be implemented using JavaScript (or whatever it is built with), so that frontend developers are able to run and write them without learning Go, see [#59](https://github.com/photoprism/photoprism/issues/59). Potential test libraries: https://codecept.io/ and https://funcunit.com/.
 
-## Test Coverage ##
-
-A coverage log file created by the Go test runner is automatically sent to [Codecov](https://codecov.io/gh/photoprism/photoprism) every time our `develop` branch was successfully built and tested on [Travis CI](https://travis-ci.org/photoprism/photoprism). Codecov provides a beautiful UI for displaying coverage reports and renders a badge showing the current test coverage:
-
-[![Test Coverage](https://codecov.io/gh/photoprism/photoprism/branch/develop/graph/badge.svg)][coverage]
-
-Custom settings for the report are located in [codecov.yml](https://github.com/photoprism/photoprism/blob/develop/codecov.yml). For example, `range: 50..90` means the badge will be green if our coverage is >= 90% and red if it is <= 50%.
-
-While we are not there yet, our goal is complete coverage. Code that cannot be tested is flawed.
-
 ## Reading List ##
 - [Golang version of Pact](https://github.com/pact-foundation/pact-go) - contract testing framework for HTTP APIs and non-HTTP asynchronous messaging systems
 - [Integration Tests in Go](https://www.philosophicalhacker.com/post/integration-tests-in-go/) - blog post 
 - [Parallelize your table-driven tests](https://rakyll.org/parallelize-test-tables/) - blog post
 
-[coverage]: https://codecov.io/gh/photoprism/photoprism
-
-Next: **[[Repositories, Issues and Pull Requests|GitHub]]**
+Next: **[[Code Quality]]**
  
 [[Back to Development Environment|Development Environment]]
