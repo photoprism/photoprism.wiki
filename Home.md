@@ -3,6 +3,7 @@ This Wiki contains information targeted to developers. Our user guide can be fou
 If you have a question or an idea, you are welcome to [contact us via email](mailto:hello@photoprism.org) or join our `#photoprism` channel on [gophers.slack.com](https://gophers.slack.com). Use this [form](https://invite.slack.golangbridge.org/) to create an account.
 
 ## Developer Guide ☕️ ##
++ [[Project Status]] - what we are doing and next steps
 + [[Development Environment]] - getting started
   + [[Installation]] - how to set up your development environment
   + [[Directories]] - directory overview
