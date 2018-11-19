@@ -14,9 +14,9 @@ Feel free to think ahead, just don't code ahead. But also, don't feel the need t
 Remember: You have to go slow before you can go fast.
 
 ## Test Coverage ##
-[Test coverage](https://martinfowler.com/bliki/TestCoverage.html) is a useful tool for finding untested parts of our codebase. Test coverage is of little use as a numeric statement of how good our tests are. While we are not there yet, our goal is complete coverage so that we can refactor existing code without fear of breaking something.
+[Test coverage](https://martinfowler.com/bliki/TestCoverage.html) is a useful tool for finding untested parts of our codebase. Test coverage is of little use as a numeric statement of how good our tests are.
 
-Remember: Code that cannot be tested is flawed.
+Remember: We strive for complete test coverage. Code that cannot be tested is flawed.
 
 ### Codecov ###
 A coverage log file created by the Go test runner is automatically sent to [Codecov](https://codecov.io/gh/photoprism/photoprism) every time our `develop` branch was successfully built and tested on [Travis CI](https://travis-ci.org/photoprism/photoprism). Codecov provides a beautiful UI for displaying coverage reports and renders a badge showing the current test coverage: [![Test Coverage](https://codecov.io/gh/photoprism/photoprism/branch/develop/graph/badge.svg)][coverage]. Custom settings for our report are located in [codecov.yml](https://github.com/photoprism/photoprism/blob/develop/codecov.yml). For example, `range: 50..90` means the badge will be green if coverage is >= 90% and red if it is <= 50%.
