@@ -1,5 +1,6 @@
 **Quick Navigation**
-+ [[Table of contents|Home]] 
++ [[Table of contents|Home]]
++ [[Project Status]]
 + [[Development Environment]] 
 + [[Repositories, Issues and Pull Requests|GitHub]]
 + [[Metadata]] 
