@@ -1,0 +1,20 @@
+## Recent Progress ##
+<img src="https://scontent-frx5-1.cdninstagram.com/vp/9f85f05b9e1636f05072f896bf2527b6/5C71CDAF/t51.2885-15/sh0.08/e35/s750x750/44485536_296341627756387_6548483329787109648_n.jpg" width="350" align="right" />
+
+- Published Developer Guide containing all information necessary to get you started as contributor.
+- Merged a couple of [pull requests](https://github.com/photoprism/photoprism/pulls?q=is%3Apr+is%3Aclosed).
+- Added godoc source code [documentation](https://godoc.org/github.com/photoprism/photoprism/internal/api).
+- [Refactored](https://github.com/photoprism/photoprism/issues/39) our [[Docker]] images to use multi stage building, size for production is now ~180 MB instead of ~1 GB.
+- Improved [continuous integration](https://travis-ci.org/photoprism/photoprism) infrastructure and build [scripts](https://github.com/photoprism/photoprism/tree/develop/scripts).
+- Added source code [quality](https://app.codacy.com/project/lastzero/photoprism/dashboard) monitoring and [coverage report](https://codecov.io/gh/photoprism/photoprism).
+- Added easy to understand tags to our [issues](https://github.com/photoprism/photoprism/issues). Green is an idea, blue a task/todo and red a bug.
+- Andrea Ceroni joined our team as [Scientific Adviser](https://docs.photoprism.org/en/latest/team/).
+
+## Current Activities ##
+- Complete test coverage and fast tests are critical before we can add new features. Sometimes life is black and white. Quality matters.
+- While we are doing this, there is time to get a better understanding of [XMP](https://github.com/photoprism/photoprism/issues/68) and [RAW to JPEG converters](https://github.com/photoprism/photoprism/issues/65). Help is welcome!
+
+## Next Steps ##
+- A read-only mode must be implemented for demo purposes and those who want to manage their files manually / using other photo management tools, see [#56](https://github.com/photoprism/photoprism/issues/56).
+- Publish a public demo, see [#69](https://github.com/photoprism/photoprism/issues/69).
+- We want to replace MySQL with an embedded database like sqlite in order to [[distribute|Distribution]] our app as a single binary, see [#60](https://github.com/photoprism/photoprism/issues/60).
