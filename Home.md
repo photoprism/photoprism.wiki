@@ -9,8 +9,8 @@ If you have a question or an idea, you are welcome to [contact us via email](mai
   + [[Directories]] - directory overview
   + [[Configuration]] - configuration parameters and methods
   + [[Tests]] - unit and acceptance testing
-  + [[Code Quality]] - what quality means to us and how we measure it
   + [[GitHub]] - repositories, issues and pull requests
+  + [[Code Quality]] - what quality means to us and how we measure it
 + [[Distribution]] - pre-built binaries for production / end users
 + [[Frontend]] - high-level overview, libraries and frameworks
   + [[Screenshots]] - development of our user interface in time lapse ⏱
