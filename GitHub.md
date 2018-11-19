@@ -23,4 +23,6 @@ When you’re ready to create a pull request:
   * Install [goimports](https://godoc.org/golang.org/x/tools/cmd/goimports) and run `make fmt`.
   * Add [documentation](https://github.com/photoprism/photoprism-docs) if you are adding new features or changing functionality. It is hosted on [docs.photoprism.org](https://docs.photoprism.org/en/latest/) and automatically updates whenever changes are pushed to the repository.
 
-**[[Back to Development Environment|Development Environment]]**
+Next: **[[Code Quality]]**
+
+[[Back to Development Environment|Development Environment]]
