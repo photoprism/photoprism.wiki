@@ -60,4 +60,4 @@ If you have a question or an idea, you are welcome to [contact us via email](mai
 + [internal/models](https://godoc.org/github.com/photoprism/photoprism/internal/models) - models (based on [GORM](http://gorm.io/))
 
 ## Feedback ##
-Part of this project is to find better ways of organizing product development, for example by embracing simplicity and consistently leveraging community feedback. We are experimenting with various techniques to improve transparency, especially for contributors who have little time. Please [share your experience](https://goo.gl/forms/mwDqrqhN9TY50c2Z2) with us, especially if you haven't actively contributed yet. Name and email are optional.
+Please [share your experience](https://goo.gl/forms/mwDqrqhN9TY50c2Z2) with us, especially if you haven't actively contributed yet. Name and email are optional.
