@@ -13,11 +13,14 @@ Collection of general links, ideas and feedback. Only keep what is relevant.
 - [PhotoPrism on Reddit /r/selfhosted](https://www.reddit.com/r/selfhosted/comments/9op2kn/photoprism_new_selfhosted_free_software_photo/)
 - [PhotoPrism on Hacker News](https://news.ycombinator.com/item?id=18211972)
 
+## Going Fast ##
+- [Feel free to think ahead](https://twitter.com/jbrains/status/1064212803542818816), just don't code ahead. But also, don't feel the need to decide so many details ahead. Learn enough to get started and build only what you need.
+- [John Cutler about on intuition traps/patterns in software development and going faster]( https://docs.google.com/document/d/1oNIcstoV0wbEeOBITIG5XP1lbbugaNj7AfoIe0zI7Ss/edit) - So many things in software development “make sense” on the surface. They are intuitive. They jive with our preconceived notions of how the world should work. But when we look closer at our practices, we discover that often what makes sense in theory falls apart in practice.
+
 ## General Inspiration ##
 - [Sherwood Botsford: Outline of what a good photo management package should do](https://softwarerecs.stackexchange.com/questions/47756/digital-asset-management-for-photography)
 - [Colorimetry](https://git.matthiasloibl.com/archive/colorimetry/src/branch/develop) is a web app with a slick & simple interface. It automagically organizes your personal photos. Developed by [Matthias Loibl](https://matthiasloibl.com/) in Go!
 - [PhotoFloat](https://github.com/pR0Ps/PhotoFloat) - A Web 2.0 Photo Gallery based on Static JSON & Dynamic Javascript. It provides a web interface that mimics the existing folder structure the photos are in on disk.
-- [John Cutler about on intuition traps/patterns in software development and going faster]( https://docs.google.com/document/d/1oNIcstoV0wbEeOBITIG5XP1lbbugaNj7AfoIe0zI7Ss/edit) - So many things in software development “make sense” on the surface. They are intuitive. They jive with our preconceived notions of how the world should work. But when we look closer at our practices, we discover that often what makes sense in theory falls apart in practice.
 - Really nice. If you're interested in adding streaming/file encryption/decryption there lots of good existing Go projects.
 If using passwords to encrypt things I recommend you copy the "decrypto" AES-CTR + HMAC + scrypt password strengthening implementation found in https://github.com/sselph/drive/tree/master/src/dcrypto.
 If you want to have client-side keys for a mobile/web app then you could use https://github.com/Xeoncross/go-aesctr-with-hmac + a Javascript version (https://stackoverflow.com/questions/36909746/aes-ctr-encrypt-in-cryptojs-and-decrypt-in-go-lang)
