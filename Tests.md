@@ -1,8 +1,4 @@
-Tests can be executed with `make` or directly using `go test ./internal/...`.
-
-```sh
-make test
-```
+To run all Go unit tests, type `make test` or `go test ./internal/...`.
 
 These make targets are currently defined for tests:
 - `test`: Executes all tests found in `internal/` with a timeout of 20 min and verbose output
@@ -10,6 +6,14 @@ These make targets are currently defined for tests:
 - `test-race`: Same as `test` but with race condition detector (much slower) and higher timeout of 60 min
 - `test-codecov`: Same as `test` but creates a coverage log in **coverage.txt** and sends it to [Codecov](https://codecov.io/gh/photoprism/photoprism) (don't use it locally)
 - `test-coverage`: Same as `test` but creates a **coverage.txt** file as well as a human-readable report in **coverage.html**; timeout is elevated to 30 min
+
+You can run single tests via `go test -run` in a package directory, e.g. `internal/photoprism/`:
+
+```
+$ go test -run NameOfTest
+```
+
+See [docs](https://golang.org/pkg/testing/#hdr-Subtests_and_Sub_benchmarks) for more info.
 
 ## Test Frameworks ##
 
