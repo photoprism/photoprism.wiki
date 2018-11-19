@@ -18,3 +18,7 @@
 - A read-only mode must be implemented for demo purposes and those who want to manage their files manually / using other photo management tools, see [#56](https://github.com/photoprism/photoprism/issues/56).
 - Publish a public demo, see [#69](https://github.com/photoprism/photoprism/issues/69).
 - We want to replace MySQL with an embedded database like sqlite in order to [[distribute|Distribution]] our app as a single binary, see [#60](https://github.com/photoprism/photoprism/issues/60).
+
+## Links ##
+- [Current list of issues for our MVP milestone](https://github.com/photoprism/photoprism/milestone/1) (first release)
+- [Recently updated issues](https://github.com/photoprism/photoprism/issues?utf8=%E2%9C%93&q=is%3Aissue+sort%3Aupdated-desc+) (open and closed)
