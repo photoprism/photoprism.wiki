@@ -5,7 +5,7 @@
 - Merged a couple of [pull requests](https://github.com/photoprism/photoprism/pulls?q=is%3Apr+is%3Aclosed).
 - Added godoc source code [documentation](https://godoc.org/github.com/photoprism/photoprism/internal/api).
 - [Refactored](https://github.com/photoprism/photoprism/issues/39) our [[Docker]] images to use multi stage building, size for production is now ~180 MB instead of ~1 GB.
-- Improved [continuous integration](https://travis-ci.org/photoprism/photoprism) infrastructure and build [scripts](https://github.com/photoprism/photoprism/tree/develop/scripts).
+- Improved [continuous integration](https://travis-ci.org/photoprism/photoprism) infrastructure and build [scripts](https://github.com/photoprism/photoprism/tree/develop/scripts). Builds are 50% faster now.
 - Added source code [quality](https://app.codacy.com/project/lastzero/photoprism/dashboard) monitoring and [coverage report](https://codecov.io/gh/photoprism/photoprism).
 - Added easy to understand tags to our [issues](https://github.com/photoprism/photoprism/issues). Green is an idea, blue a task/todo and red a bug.
 - Andrea Ceroni joined our team as [Scientific Adviser](https://docs.photoprism.org/en/latest/team/).
