@@ -8,6 +8,6 @@ It is easiest to build and test PhotoPrism inside a Docker container. The follow
 
 Our developer guide is open to editing by anyone, feel free to improve it without asking for permission as long as you don't rename or remove existing pages.
 
-**Please [let us know](mailto:hello@photoprism.org) about your development experience and how we can improve.**
+**Please [let us know](https://goo.gl/forms/mwDqrqhN9TY50c2Z2) about your development experience and how we can improve.**
 
 ![](https://farm5.staticflickr.com/4842/30944177627_7cc55d119e_z_d.jpg)
