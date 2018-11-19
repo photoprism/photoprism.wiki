@@ -26,8 +26,6 @@ A coverage log file created by the Go test runner is automatically sent to [Code
 
 Remember: Not every issue reported by a tool really is important and needs to be fixed instantly. Use reports for inspiration when you need some.
 
-Next: **[[Repositories, Issues and Pull Requests|GitHub]]**
- 
-[[Back to Development Environment|Development Environment]]
+**[[Back to Development Environment|Development Environment]]**
 
 [coverage]: https://codecov.io/gh/photoprism/photoprism
