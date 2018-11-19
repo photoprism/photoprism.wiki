@@ -4,7 +4,7 @@ Don't abstract when you don't have to. Only causes pain, results in bloated code
 Remember: Duplication is far cheaper than the wrong abstraction.
 
 ## Refactoring ##
-While we expect this to be difficult when working with a distributed team and pull requests, we encourage all contributors to refactor whenever they see a specific issue and they are working on related code anyways (so that you can validate if your changes are helpful). This way, there emerges no need for extra refactoring tickets or epics.  Let's experiment and see how far we get with this.
+While we expect this to be difficult when working with a distributed team and pull requests, we encourage all contributors to refactor whenever they see a specific issue and they are working on related code anyways (so that you can validate if your changes are helpful). This way, there is no need for extra refactoring tickets or epics. Let's experiment and see how far we get with this.
 
 Remember: Ugly code is not a problem as long as there are tests, there are no security issues and you can easily refactor later. Nobody needs beautiful code that doesn't work.
 
