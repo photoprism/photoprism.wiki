@@ -13,19 +13,23 @@ Feel free to think ahead, just don't code ahead. But also, don't feel the need t
 
 Remember: You have to go slow before you can go fast.
 
-## Test Coverage ##
+## Test Coverage [![Test Coverage](https://codecov.io/gh/photoprism/photoprism/branch/develop/graph/badge.svg)][codecov] ##
 [Test coverage](https://martinfowler.com/bliki/TestCoverage.html) is a useful tool for finding untested parts of our codebase. Test coverage is of little use as a numeric statement of how good our tests are.
 
 Remember: We strive for complete test coverage. Code that cannot be tested is flawed.
 
 ### Codecov ###
-A coverage log file created by the Go test runner is automatically sent to [Codecov](https://codecov.io/gh/photoprism/photoprism) every time our `develop` branch was successfully built and tested on [Travis CI](https://travis-ci.org/photoprism/photoprism). Codecov provides a beautiful UI for displaying coverage reports and renders a badge showing the current test coverage: [![Test Coverage](https://codecov.io/gh/photoprism/photoprism/branch/develop/graph/badge.svg)][coverage]. Custom settings for our report are located in [codecov.yml](https://github.com/photoprism/photoprism/blob/develop/codecov.yml). For example, `range: 50..90` means the badge will be green if coverage is >= 90% and red if it is <= 50%.
 
-## Quality Reports ##
-[Go Report Card](https://goreportcard.com/report/github.com/photoprism/photoprism) finds typical issues in Go code while [Codacy](https://www.codacy.com/project/lastzero/photoprism/dashboard) is a more general service that also reports issues found in Dockerfiles and other programming languages.
+A coverage log file created by the Go test runner is automatically sent to [Codecov][codecov] every time our `develop` branch was successfully built and tested on [Travis CI](https://travis-ci.org/photoprism/photoprism). Codecov provides a beautiful UI for displaying coverage reports and renders a badge showing the current test coverage. Custom settings for our report are located in [codecov.yml](https://github.com/photoprism/photoprism/blob/develop/codecov.yml). For example, `range: 50..90` means the badge will be green if coverage is >= 90% and red if it is <= 50%.
+
+## Quality Reports [![Code Quality](https://goreportcard.com/badge/github.com/photoprism/photoprism)][goreport] [![Codacy Badge](https://api.codacy.com/project/badge/Grade/ea5b6b16814540469f384b8ff35ba511)][codacy] ##
+
+[Go Report Card][goreport] finds typical issues in Go code while [Codacy][codacy] is a more general service that also reports issues found in Dockerfiles and other programming languages.
 
 Remember: Not every issue reported by a tool really is important and needs to be fixed instantly. Use reports for inspiration when you need some.
 
 **[[Back to Development Environment|Development Environment]]**
 
-[coverage]: https://codecov.io/gh/photoprism/photoprism
+[goreport]: https://goreportcard.com/report/github.com/photoprism/photoprism
+[codacy]: https://www.codacy.com/project/lastzero/photoprism/dashboard
+[codecov]: https://codecov.io/gh/photoprism/photoprism
