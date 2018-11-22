@@ -10,13 +10,13 @@ We use GitHub issues for managing [bugs](https://github.com/photoprism/photopris
 
 Don't use the issue tracker to ask general questions. Instead please join our [developers mailing list](https://groups.google.com/a/photoprism.org/forum/#!forum/developers) to discuss development related topics and get regular project updates. We also maintain a couple of pages for collecting more general ideas and feedback: [[Ideas]], [[Inbox]], [[Related]], [[Love]], [[Concerns]], [[Research]] and [[Privacy]].
 
-### Feedback ###
-
-Part of this project is to find better ways of organizing product development, in particular by embracing simplicity and consistently leveraging community feedback. Please [share your experience](https://goo.gl/forms/mwDqrqhN9TY50c2Z2) with us, especially if you haven't actively contributed yet. Name and email are optional.
-
 ### Developer Chat on Slack ###
 
 If you have a question or an idea, you can also start by discussing it in our `#photoprism` channel on [gophers.slack.com](https://gophers.slack.com). If you don't have an account yet, you can create one on [invite.slack.golangbridge.org](https://invite.slack.golangbridge.org/).
+
+### Feedback ###
+
+Part of this project is to find better ways of organizing product development, in particular by embracing simplicity and consistently leveraging community feedback. Please [share your experience](https://goo.gl/forms/mwDqrqhN9TY50c2Z2) with us, especially if you haven't actively contributed yet. Name and email are optional.
 
 ## Pull Requests ##
 See https://docs.photoprism.org/en/latest/contribute/#submitting-pull-requests
