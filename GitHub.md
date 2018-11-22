@@ -4,15 +4,19 @@
 * [photoprism-docs](https://github.com/photoprism/photoprism-docs) - user guide [[documentation]] (hosted by readthedocs.org on [docs.photoprism.org](https://docs.photoprism.org))
 
 ## Issues & Ideas ##
-We use GitHub issues for managing [bugs](https://github.com/photoprism/photoprism/labels/bug), [ideas](https://github.com/photoprism/photoprism/labels/idea) and [todos](https://github.com/photoprism/photoprism/labels/todo). Don't use the issue tracker to ask general questions. There is no Kanban or Scrum board, simply pick a todo you would like to work on and tell us about it. Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) can be good (first) contributions.
+We use GitHub issues for managing [bugs](https://github.com/photoprism/photoprism/labels/bug), [ideas](https://github.com/photoprism/photoprism/labels/idea) and [todos](https://github.com/photoprism/photoprism/labels/todo). There is no Kanban or Scrum board, simply pick a todo you would like to work on and tell us about it. Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) can be good (first) contributions.
+
+### Mailing List ###
+
+Don't use the issue tracker to ask general questions. Instead please join our [developers mailing list](https://groups.google.com/a/photoprism.org/forum/#!forum/developers) to discuss development related topics and get regular project updates. We also maintain a couple of pages for collecting more general ideas and feedback: [[Ideas]], [[Inbox]], [[Related]], [[Love]], [[Concerns]], [[Research]] and [[Privacy]].
+
+### Feedback ###
 
 Part of this project is to find better ways of organizing product development, in particular by embracing simplicity and consistently leveraging community feedback. Please [share your experience](https://goo.gl/forms/mwDqrqhN9TY50c2Z2) with us, especially if you haven't actively contributed yet. Name and email are optional.
 
-## Developer Chat on Slack ##
+### Developer Chat on Slack ###
 
-If you have a question or an idea, you can start by discussing it in our `#photoprism` channel on [gophers.slack.com](https://gophers.slack.com). If you don't have an account yet, you can create one on [invite.slack.golangbridge.org](https://invite.slack.golangbridge.org/). We also maintain a couple of pages in this Developer Guide for collecting interesting ideas and feedback: [[Ideas]], [[Inbox]], [[Related]], [[Love]], [[Concerns]], [[Research]] and [[Privacy]].
-
-As soon as there is an opportunity, we will look for an alternative to Slack. Besides the fact that some people just don't like it, it can become slow / memory consuming quickly due to many members and high activity. Suggestions welcome.
+If you have a question or an idea, you can also start by discussing it in our `#photoprism` channel on [gophers.slack.com](https://gophers.slack.com). If you don't have an account yet, you can create one on [invite.slack.golangbridge.org](https://invite.slack.golangbridge.org/).
 
 ## Pull Requests ##
 See https://docs.photoprism.org/en/latest/contribute/#submitting-pull-requests
