@@ -5,10 +5,9 @@
 + [[Repositories, Issues and Pull Requests|GitHub]]
 + [[Metadata]] 
 + [[Technologies]]
-+ [[Ideas]] 
-+ [[Glossary]] 
-+ [[Contributors]]
-+ [[FAQ]]
++ [[Ideas]] / [[Related]]
++ [[Contributors]] / [Team](https://docs.photoprism.org/en/latest/team/)
++ [[FAQ]] / [[Glossary]] 
 
 Our user guide can be found on [docs.photoprism.org](https://docs.photoprism.org/en/latest/).
 
