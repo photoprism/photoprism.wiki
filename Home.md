@@ -1,6 +1,6 @@
 This Wiki contains information targeted to developers. Our user guide can be found on [docs.photoprism.org](https://docs.photoprism.org/en/latest/). Leave your email to get a [release notification](https://goo.gl/forms/KBPVGl9PCsOKrAv33). Support questions can be asked in our [help forum](https://groups.google.com/a/photoprism.org/forum/#!forum/help).
 
-Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) can be good (first) contributions. Please join our [developers mailing list](https://groups.google.com/a/photoprism.org/forum/#!forum/developers) to discuss development related topics and get regular project updates.
+Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) / [easy](https://github.com/photoprism/photoprism/issues?q=is%3Aissue+is%3Aopen+label%3Aeasy) can be good (first) contributions. Please join our [developers mailing list](https://groups.google.com/a/photoprism.org/forum/#!forum/developers) to discuss development related topics and get regular project updates.
 
 ## Developer Guide ☕️ ##
 + [[Project Status]] - recent progress and next steps
