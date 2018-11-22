@@ -12,7 +12,7 @@ Don't use the issue tracker to ask general questions. Instead please join our [d
 
 ### Developer Chat on Slack ###
 
-If you have a question or an idea, you can also start by discussing it in our `#photoprism` channel on [gophers.slack.com](https://gophers.slack.com). If you don't have an account yet, you can create one on [invite.slack.golangbridge.org](https://invite.slack.golangbridge.org/).
+You are welcome to join our `#photoprism` channel on [gophers.slack.com](https://gophers.slack.com). If you don't have an account yet, you can create one on [invite.slack.golangbridge.org](https://invite.slack.golangbridge.org/).
 
 ### Feedback ###
 
