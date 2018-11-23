@@ -12,7 +12,7 @@ Issues should also contain a list of acceptance criteria that clearly define whe
 ```
 Acceptance Criteria:
 - [ ] Button is visible on login page
-- [ ] Tested in all browsers
+- [ ] Tested in latest Firefox and Chrome
 ```
 
 ### Mailing List ###
