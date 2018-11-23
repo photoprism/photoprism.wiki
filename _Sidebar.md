@@ -1,8 +1,8 @@
 **Quick Navigation**
 + [[Table of contents|Home]]
 + [[Getting started|Development Environment]]
-+ [[Project Status]]
-+ [[Pull Requests]]
++ [[Project Status]] / [[Screenshots]]
++ [[Issues]] / [[Pull Requests]]
 + [[Metadata]] 
 + [[Technologies]]
 + [[Ideas]] / [[Related]]
