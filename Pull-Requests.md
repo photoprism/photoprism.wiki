@@ -8,14 +8,14 @@ To submit new code or documentation, follow these steps:
   * [photoprism-docs](https://github.com/photoprism/photoprism-docs) - user guide [[documentation]] (hosted by readthedocs.org on [docs.photoprism.org](https://docs.photoprism.org))
 
 #### Make your changes ####
-  * Clone the forked repository on your local computer and create a new branch from `develop` (`git checkout -b [branch name]`). It should have a short and descriptive name, e.g. **NOT** "patch-1" to avoid naming conflicts.
-  * We recommend running [[tests]] after each change to make sure you didn't break anything.
+  * Clone the forked repository on your local computer and create a new branch from `develop` (main repository) or `master` (documentation and homepage). It should have a short and descriptive name, e.g. **NOT** "patch-1" to avoid naming conflicts.
+  * We recommend running [[tests]] after each change to make sure you didn't break anything (only for code).
   * If all tests are green and you see no other errors, commit your changes. To reference related [GitHub issues](https://github.com/photoprism/photoprism/issues), please end your commit message with the issue ID like `#1234`.
 
 #### When you’re ready... ####
   * Sign the [Contributor License Agreement (CLA)](https://cla-assistant.io/photoprism/photoprism).
   * **Have tests for any new code.** If you have questions about how to do this, please ask in your pull request or on our [mailing list](https://groups.google.com/a/photoprism.org/forum/#!forum/developers).
-  * Install [goimports](https://godoc.org/golang.org/x/tools/cmd/goimports) and run `make fmt`.
+  * Install [goimports](https://godoc.org/golang.org/x/tools/cmd/goimports) and run `make fmt` (only for code).
   * Add [documentation](https://github.com/photoprism/photoprism-docs) if you are adding new features or changing functionality. It is hosted on [docs.photoprism.org](https://docs.photoprism.org/en/latest/) and automatically updates whenever changes are pushed to the repository.
   * Push your changes to your forked repository on GitHub.
   * **[Create a pull request](https://help.github.com/articles/creating-a-pull-request/)** with a helpful description of what it does.
