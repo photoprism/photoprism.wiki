@@ -23,8 +23,7 @@ docker-compose up
 docker-compose exec photoprism bash
 make all
 make test
-make install
-photoprism start
+./photoprism start
 ```
 
 Questions?
