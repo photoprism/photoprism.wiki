@@ -7,7 +7,13 @@ Please start the description of new ideas and todos with a [user story](https://
 
 That makes it easier for others to understand who wants what and why. It can take a lot of time to read between the lines otherwise.
 
-Issues should also contain a list of acceptance criteria that clearly define when the story is done so that it can be tested and doesn't stay open forever.
+Issues should also contain a list of acceptance criteria that clearly define when a story is done so that it can be tested and doesn't stay open forever. This [Markdown](https://help.github.com/articles/basic-writing-and-formatting-syntax/) example renders with [clickable checkboxes](https://help.github.com/articles/about-task-lists/):
+
+```
+Acceptance Criteria:
+- [ ] Button is visible on login page
+- [ ] Tested in all browsers
+```
 
 ### Mailing List ###
 Please join our [developers mailing list](https://groups.google.com/a/photoprism.org/forum/#!forum/developers) to receive regular project updates, get in contact with other contributors and discuss your ideas. Don't be afraid to ask stupid questions.
