@@ -39,7 +39,10 @@ While unit tests should always be fast in general, our code needs to be tested w
 
 ## Acceptance Tests ##
 
-User interface tests should be implemented using JavaScript (or whatever it is built with), so that frontend developers are able to run and write them without learning Go, see [#59](https://github.com/photoprism/photoprism/issues/59). Potential test libraries: https://codecept.io/ and https://funcunit.com/.
+User interface tests should be implemented using JavaScript (or whatever it is built with), so that frontend developers are able to run and write them without learning Go, see [#59](https://github.com/photoprism/photoprism/issues/59). Potential test libraries: 
+- https://devexpress.github.io/testcafe/
+- https://codecept.io/
+- https://funcunit.com/
 
 ## Reading List ##
 - [Golang version of Pact](https://github.com/pact-foundation/pact-go) - contract testing framework for HTTP APIs and non-HTTP asynchronous messaging systems
