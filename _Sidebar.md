@@ -1,6 +1,6 @@
 **Quick Navigation**
 + [[Table of contents|Home]]
-+ [[Getting started|Development Environment]]
++ [[Getting Started]]
 + [[Project Status]]
 + [[Issues]] / [[Pull Requests]]
 + [[Metadata]] 
