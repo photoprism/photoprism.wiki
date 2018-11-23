@@ -10,4 +10,4 @@ Our directory layout is loosely based on https://github.com/golang-standards/pro
 
 Next: **[[Configuration]]**
 
-[[Back to Development Environment|Development Environment]]
+[[Back to Getting Started|Getting Started]]
