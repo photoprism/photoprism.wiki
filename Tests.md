@@ -1,4 +1,4 @@
-To run all Go unit tests, type `make test` or `go test ./internal/...`.
+To run all unit tests, type `make test` or `go test ./internal/...`.
 
 These make targets are currently defined for tests:
 - `test`: Executes all tests found in `internal/` with a timeout of 20 min and verbose output
