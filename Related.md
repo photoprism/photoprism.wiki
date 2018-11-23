@@ -22,6 +22,7 @@ Links to related projects, applications and services.
 - [Monument on Kickstarter: The world's smartest photo storage and management device](https://www.kickstarter.com/projects/monument/the-worlds-smartest-photo-storage-and-management-d) (not free / open-source)
 - https://lychee.electerious.com/ - Open Source Photo Management
 - https://www.piwigo.org/ - Open Source Photo Management
+- https://photoeditor.polarr.co/ - Polarr online photo editor (also available as local app)
 
 ## Public Cloud ##
 - https://www.flickr.com/ - Flickr
