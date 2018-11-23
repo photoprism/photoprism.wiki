@@ -4,7 +4,7 @@ It is easiest to build and test PhotoPrism inside a Docker container. The follow
 - [[Directories]] - directory overview
 - [[Configuration]] - configuration parameters and methods
 - [[Tests]] - unit and acceptance testing
-- [[GitHub]] - repositories, issues and pull requests
+- [[Issues]] - bugs, ideas, epics and todos
 - [[Pull Requests]] - how to submit code or documentation
 - [[Code Quality]] - what quality means to us and how we measure it
 
