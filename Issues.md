@@ -1,5 +1,14 @@
 We use GitHub issues for managing [bugs](https://github.com/photoprism/photoprism/labels/bug), [ideas](https://github.com/photoprism/photoprism/labels/idea), [todos](https://github.com/photoprism/photoprism/labels/todo) and [epics](https://github.com/photoprism/photoprism/labels/epic) (collection of todos). There is no Kanban or Scrum board, simply pick a todo you would like to work on and tell us about it. Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) / [easy](https://github.com/photoprism/photoprism/issues?q=is%3Aissue+is%3Aopen+label%3Aeasy) can be good (first) contributions. We also maintain a couple of pages for collecting more general ideas and feedback: [[Ideas]], [[Inbox]], [[Related]], [[Love]], [[Concerns]], [[Research]] and [[Privacy]].
 
+### User Stories ###
+Please start the description of new ideas and todos with a [user story](https://en.wikipedia.org/wiki/User_story) similar to this: 
+
+> As a [type of person] I'd like to be able to [do something] so that I can [get some result].
+
+That makes it easier for others to understand who wants what and why. It can take a lot of time to read between the lines otherwise.
+
+Issues should also contain a list of acceptance criteria that clearly define when the story is done so that it can be tested and doesn't stay open forever.
+
 ### Mailing List ###
 Please join our [developers mailing list](https://groups.google.com/a/photoprism.org/forum/#!forum/developers) to receive regular project updates, get in contact with other contributors and discuss your ideas. Don't be afraid to ask stupid questions.
 
