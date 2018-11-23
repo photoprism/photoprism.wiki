@@ -11,4 +11,4 @@ Part of this project is to find better ways of organizing product development, i
 
 Next: **[[Pull Requests]]**
 
-[[Back to Development Environment|Development Environment]]
+[[Back to Getting Started|Getting Started]]
