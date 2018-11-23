@@ -2,7 +2,7 @@
 <img src="https://scontent-frx5-1.cdninstagram.com/vp/9f85f05b9e1636f05072f896bf2527b6/5C71CDAF/t51.2885-15/sh0.08/e35/s750x750/44485536_296341627756387_6548483329787109648_n.jpg" width="350" align="right" />
 
 - Released working proof-of-concept for core [[technologies]] and [[user interface|Screenshots]].
-- Published Developer Guide containing all information necessary to [get you started](https://github.com/photoprism/photoprism/wiki/Development-Environment) as contributor.
+- Published Developer Guide containing all information necessary to [[get you started|Getting Started]] as contributor.
 - Merged [pull requests](https://github.com/photoprism/photoprism/pulls?q=is%3Apr+is%3Aclosed).
 - Added godoc source code [documentation](https://godoc.org/github.com/photoprism/photoprism/internal/api).
 - [Refactored](https://github.com/photoprism/photoprism/issues/39) our [[Docker]] images to use multi stage building, size for production is now ~180 MB instead of ~1 GB.
