@@ -1,13 +1,14 @@
 ## Recent Progress ##
 <img src="https://scontent-frx5-1.cdninstagram.com/vp/9f85f05b9e1636f05072f896bf2527b6/5C71CDAF/t51.2885-15/sh0.08/e35/s750x750/44485536_296341627756387_6548483329787109648_n.jpg" width="350" align="right" />
 
-- Wrote Developer Guide containing all information necessary to [get you started](https://github.com/photoprism/photoprism/wiki/Development-Environment) as contributor.
-- Merged a couple of [pull requests](https://github.com/photoprism/photoprism/pulls?q=is%3Apr+is%3Aclosed).
+- Released working proof-of-concept for core [[technologies]] and [[user interface|Screenshots]].
+- Published Developer Guide containing all information necessary to [get you started](https://github.com/photoprism/photoprism/wiki/Development-Environment) as contributor.
+- Merged [pull requests](https://github.com/photoprism/photoprism/pulls?q=is%3Apr+is%3Aclosed).
 - Added godoc source code [documentation](https://godoc.org/github.com/photoprism/photoprism/internal/api).
 - [Refactored](https://github.com/photoprism/photoprism/issues/39) our [[Docker]] images to use multi stage building, size for production is now ~180 MB instead of ~1 GB.
 - Improved [continuous integration](https://travis-ci.org/photoprism/photoprism) infrastructure and build [scripts](https://github.com/photoprism/photoprism/tree/develop/scripts). Builds are 50% faster now.
 - Added source code [quality](https://app.codacy.com/project/lastzero/photoprism/dashboard) monitoring and [coverage report](https://codecov.io/gh/photoprism/photoprism).
-- Added easy to understand labels for our [issues](https://github.com/photoprism/photoprism/issues). Green is an idea, blue a task/todo and red a bug. You can instantly see the status too: in-progress, waiting, please-test or done.
+- Added easy to understand labels for [issues](https://github.com/photoprism/photoprism/issues). Green is an idea, blue a todo/epic and red a bug. You can instantly see the status as well: in-progress, waiting, please-test or done.
 - Andrea Ceroni joined our team as [Scientific Adviser](https://docs.photoprism.org/en/latest/team/).
 
 ## Current Activities ##
