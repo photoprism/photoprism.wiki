@@ -26,6 +26,8 @@ make test
 ./photoprism start
 ```
 
+You can see a list of all `make` targets in our [Makefile](https://github.com/photoprism/photoprism/blob/develop/Makefile). For example, `make install` will build a `photoprism` binary without debug information in `/usr/local/bin` and copy required assets to `/srv/photoprism`.
+
 Questions?
 
 * Radomir Sohlich wrote a [pragmatic introduction to Makefiles](https://sohlich.github.io/post/go_makefile/) for Go developers. A Makefile contains the configuration for `make`.
