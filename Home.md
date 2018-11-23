@@ -11,7 +11,7 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
   + [[Directories]] - directory overview
   + [[Configuration]] - configuration parameters and methods
   + [[Tests]] - unit and acceptance testing
-  + [[GitHub]] - repositories, issues and pull requests
+  + [[Bugs, Ideas and Todos]] - tracking issues and discussing ideas
   + [[Pull Requests]] - how to submit code or documentation
   + [[Code Quality]] - what quality means to us and how we measure it
 + [[Distribution]] - pre-built binaries for production / end users
