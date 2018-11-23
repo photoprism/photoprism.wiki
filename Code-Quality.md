@@ -28,7 +28,7 @@ A coverage log file created by the Go test runner is automatically sent to [Code
 
 Remember: Not every issue reported by a tool really is important and needs to be fixed instantly. Use reports for inspiration when you need some.
 
-**[[Back to Development Environment|Development Environment]]**
+**[[Back to Getting Started|Getting Started]]**
 
 [goreport]: https://goreportcard.com/report/github.com/photoprism/photoprism
 [codacy]: https://www.codacy.com/project/lastzero/photoprism/dashboard
