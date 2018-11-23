@@ -46,6 +46,6 @@ User interface tests should be implemented using JavaScript (or whatever it is b
 - [Integration Tests in Go](https://www.philosophicalhacker.com/post/integration-tests-in-go/) - blog post 
 - [Parallelize your table-driven tests](https://rakyll.org/parallelize-test-tables/) - blog post
 
-Next: **[[Repositories, Issues and Pull Requests|GitHub]]**
+Next: **[[Issues]]**
 
 [[Back to Development Environment|Development Environment]]
