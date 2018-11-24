@@ -3,7 +3,7 @@
 + [[Project Status]]
 + [[Getting Started]] / [[Setup]]
 + [[Issues]] / [[Pull Requests]]
-+ [[Metadata]] / [[XMP]]
++ [[Metadata]] / [[XMP]] / [[EXIF]]
 + [[Technologies]]
 + [[Ideas]] / [[Related]]
 + [[Contributors]] / [Team](https://docs.photoprism.org/en/latest/team/)
