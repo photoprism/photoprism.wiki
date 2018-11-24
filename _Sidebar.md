@@ -1,9 +1,9 @@
 **Quick Navigation**
 + [[Table of contents|Home]]
-+ [[Getting Started]]
 + [[Project Status]]
++ [[Getting Started]] / [[Setup]]
 + [[Issues]] / [[Pull Requests]]
-+ [[Metadata]] 
++ [[Metadata]] / [[XMP]]
 + [[Technologies]]
 + [[Ideas]] / [[Related]]
 + [[Contributors]] / [Team](https://docs.photoprism.org/en/latest/team/)
