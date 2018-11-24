@@ -40,4 +40,4 @@ CMD photoprism start
 - https://hub.docker.com/r/multiarch/qemu-user-static/ - quemu for building multiarch images with Docker
 - [https://github.com/opencontainers/image-spec](https://github.com/opencontainers/image-spec/blob/master/annotations.md#pre-defined-annotation-keys) - standard labels for Docker image metadata
 
-See also: **[[Technologies]]**, **[[Broadway]]**, **[[Golang]]**, **[[TensorFlow]]**, **[[Getting Started]]**, **[[Setup]]** and **[[Distribution]]**
+See also: **[[Technologies]]**, **[[Golang]]**, **[[TensorFlow]]**, **[[Getting Started]]**, **[[Setup]]** and **[[Distribution]]**
