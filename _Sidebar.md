@@ -2,6 +2,7 @@
 + [[Table of contents|Home]]
 + [[Project Status]]
 + [[Getting Started]] / [[Setup]]
++ [[Tests]] / [[Documentation]]
 + [[Issues]] / [[Pull Requests]]
 + [[Metadata]] / [[XMP]] / [[EXIF]]
 + [[Technologies]] / [[Frontend]]
