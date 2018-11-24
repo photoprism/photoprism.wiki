@@ -2,8 +2,8 @@ Because we want to create the best possible product for our users, we have a set
 
 To submit new code, follow these steps:
 
-#### [Fork](https://help.github.com/articles/working-with-forks/) our main repository ####
-  * Click the Fork button in the header of our [main repository](https://github.com/photoprism/photoprism)
+## Fork our main repository ##
+  * Click the [Fork button](https://help.github.com/articles/working-with-forks/) in the header of our [main repository](https://github.com/photoprism/photoprism)
   * Clone the forked repository on your local computer: 
     * `git clone https://github.com/[your username]/photoprism`
   * Connect your local to our "upstream" main repository by [adding it as a remote](https://help.github.com/articles/configuring-a-remote-for-a-fork/): 
@@ -12,7 +12,7 @@ To submit new code, follow these steps:
     * `git checkout -b feature/your_feature_name` 
   * See also https://guides.github.com/activities/forking/
 
-#### Make your changes ####
+## Make your changes ##
   * While you are working on it and your pull request is not merged yet, pull in changes from "upstream" often so that you stay up to date and there is a lower risk for [merge conflicts](https://help.github.com/articles/resolving-a-merge-conflict-using-the-command-line/):
     * `git fetch upstream`
     * `git merge upstream/develop`
@@ -23,7 +23,7 @@ To submit new code, follow these steps:
       * `git add .`
       * `git commit -m "Your commit message #1234"`
 
-#### When you’re ready... ####
+## When you’re ready... ##
   * Sign the [Contributor License Agreement (CLA)](https://cla-assistant.io/photoprism/photoprism).
   * **Have [[tests]] for any new code.** If you have questions about how to do this, please ask in your pull request or on our [mailing list](https://groups.google.com/a/photoprism.org/forum/#!forum/developers).
   * Install [goimports](https://godoc.org/golang.org/x/tools/cmd/goimports) and run `make fmt`.
@@ -35,7 +35,7 @@ To submit new code, follow these steps:
   * **[Create a pull request](https://help.github.com/articles/creating-a-pull-request/)** with a helpful description of what it does.
   * Wait for our code review and fix remaining issues, if any.
 
-*Note: You can also create a pull request if your changes are not complete / working yet. Simply mark it as "in progress", so that it doesn't get merged. We can help you with a code review or other feedback, if needed.*
+*Note: You can also create a pull request if your changes are not complete / working yet. Simply let us know that it is in progress, so that we don't try to merge it. We can help you with a code review or other feedback, if needed.*
 
 Next: **[[Code Quality]]**
 
