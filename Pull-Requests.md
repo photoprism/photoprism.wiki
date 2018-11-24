@@ -13,12 +13,12 @@ To submit new code, follow these steps:
   * See also https://guides.github.com/activities/forking/
 
 #### Make your changes ####
-  * While you are working on it and your pull request is not merged yet, pull in changes from "upstream" often so that you stay up to date and there is a lower risk for [merge conflicts](https://help.github.com/articles/resolving-a-merge-conflict-using-the-command-line/).
+  * While you are working on it and your pull request is not merged yet, pull in changes from "upstream" often so that you stay up to date and there is a lower risk for [merge conflicts](https://help.github.com/articles/resolving-a-merge-conflict-using-the-command-line/):
     * `git fetch upstream`
     * `git merge upstream/develop`
-  * We recommend running [[tests]] after each change to make sure you didn't break anything.
+  * We recommend running [[tests]] after each change to make sure you didn't break anything:
     * `make test`
-  * If all tests are green and you see no other errors, commit your changes. To reference related [GitHub issues](https://github.com/photoprism/photoprism/issues), please end your commit message with the issue ID like `#1234`.
+  * If all tests are green and you see no other errors, commit your changes. To reference related [GitHub issues](https://github.com/photoprism/photoprism/issues), please end your commit message with the issue ID like `#1234`:
       * `git status -s`
       * `git add .`
       * `git commit -m "Your commit message #1234"`
@@ -28,8 +28,9 @@ To submit new code, follow these steps:
   * **Have [[tests]] for any new code.** If you have questions about how to do this, please ask in your pull request or on our [mailing list](https://groups.google.com/a/photoprism.org/forum/#!forum/developers).
   * Install [goimports](https://godoc.org/golang.org/x/tools/cmd/goimports) and run `make fmt`.
   * Write [[documentation]] if you are adding new features or changing functionality. It is hosted on [docs.photoprism.org](https://docs.photoprism.org/en/latest/) and automatically updates whenever changes are pushed to the repository.
-  * Make sure you didn't forget to add / commit anything: `git status -s`
-  * Push your changes to your forked repository on GitHub.
+  * Make sure you didn't forget to add / commit anything: 
+    * `git status -s`
+  * Push your changes to your forked repository on GitHub:
     * `git push -u origin feature/your_feature_name`
   * **[Create a pull request](https://help.github.com/articles/creating-a-pull-request/)** with a helpful description of what it does.
   * Wait for our code review and fix remaining issues, if any.
