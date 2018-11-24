@@ -9,7 +9,7 @@ The following pages contain all information necessary to get you started as cont
 - [[Issues]] - bugs, ideas, epics and todos
 - [[Pull Requests]] - how to submit code or documentation
 - [[Code Quality]] - what quality means to us and how we measure it
-- [[Documentation]] - docs.photoprism.org
+- [[Documentation]] - godoc and docs.photoprism.org
 
 Our developer guide is open to editing by anyone, feel free to improve it without asking for permission as long as you don't rename or remove existing pages.
 
