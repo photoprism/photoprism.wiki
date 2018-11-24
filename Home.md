@@ -14,6 +14,7 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
   + [[Issues]] - bugs, ideas, epics and todos
   + [[Pull Requests]] - how to submit code or documentation
   + [[Code Quality]] - what quality means to us and how we measure it
+  + [[Documentation]] - godoc and docs.photoprism.org
 + [[Distribution]] - pre-built binaries for production / end users
 + [[Frontend]] - high-level overview, libraries and frameworks
   + [[Screenshots]] - development of our user interface in time lapse ⏱
@@ -42,7 +43,6 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
 + [[Infrastructure]] - infrastructure overview and domains
   + [[Hosting]] - pricing, comparison, recommendations
   + [[Homepage]] - things related to our public homepage
-  + [[Documentation]] - docs.photoprism.org
 + [[Ideas]] - collection of links, ideas and feedback
   + [[Inbox]] - clipboard for unsorted correspondence
   + [[Related]] - related / similar apps and services
