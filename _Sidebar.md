@@ -4,7 +4,7 @@
 + [[Getting Started]] / [[Setup]]
 + [[Issues]] / [[Pull Requests]]
 + [[Metadata]] / [[XMP]] / [[EXIF]]
-+ [[Technologies]]
++ [[Technologies]] / [[Frontend]]
 + [[Ideas]] / [[Related]]
 + [[Contributors]] / [Team](https://docs.photoprism.org/en/latest/team/)
 + [[FAQ]] / [[Glossary]] 
