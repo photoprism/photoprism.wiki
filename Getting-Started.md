@@ -1,4 +1,4 @@
-Think of open source development as free training with a visible end result. You have the opportunity to learn Docker, Go, TensorFlow and much more.
+We welcome contributions of any kind including pull requests, ideas, bug reports, testing, writing documentation, tutorials and blog posts. If you help with development, you have the opportunity to learn Docker, Go, TensorFlow and much more.
 
 The following pages contain all information necessary to get you started as contributor:
 
