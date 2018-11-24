@@ -5,6 +5,12 @@ We have chosen Go because of its simplicity and performance. On top, it enables 
 - https://golang.org/doc/effective_go.html -  gives tips for writing clear, idiomatic Go code
 - https://golangbridge.org/ - Go workshops for underrepresented communities
 
+## Testing ##
+- https://medium.com/@povilasve/go-advanced-tips-tricks-a872503ac859 - Go advanced testing tips & tricks
+- [Golang version of Pact](https://github.com/pact-foundation/pact-go) - contract testing framework for HTTP APIs and non-HTTP asynchronous messaging systems
+- [Integration Tests in Go](https://www.philosophicalhacker.com/post/integration-tests-in-go/) - blog post 
+- [Parallelize your table-driven tests](https://rakyll.org/parallelize-test-tables/) - blog post
+
 ## Useful libraries and frameworks ##
 - https://github.com/spf13/afero - A FileSystem Abstraction System for Go
 - https://github.com/gin-gonic/gin - HTTP web framework
@@ -12,6 +18,5 @@ We have chosen Go because of its simplicity and performance. On top, it enables 
 - https://github.com/jinzhu/gorm - Another database abstraction layer for Go
 - https://github.com/appleboy/gorush - A push notification micro server using Gin framework written in Go
 - https://github.com/cavaliercoder/grab - A download manager package for Go
-- https://medium.com/@povilasve/go-advanced-tips-tricks-a872503ac859 - Go advanced testing tips & tricks
 
 See also: **[[Technologies]]**, **[[TensorFlow]]** and **[[Docker]]**
