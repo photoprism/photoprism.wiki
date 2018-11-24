@@ -28,9 +28,9 @@ To submit new code, follow these steps:
 ### When you’re ready... ###
   * Sign the [Contributor License Agreement (CLA)](https://cla-assistant.io/photoprism/photoprism).
   * Write [[documentation]] if you are adding new features or changing functionality. It is hosted on [docs.photoprism.org](https://docs.photoprism.org/en/latest/) and automatically updates whenever changes are pushed to the repository.
-  * Verify you didn't forget to add / commit anything: 
+  * Verify you didn't forget to add / commit files (output should be empty): 
     * `git status -s`
-  * Push your changes to your forked repository on GitHub:
+  * Push all commits to your forked remote repository on GitHub:
     * `git push -u origin feature/your_feature_name`
   * **[Create a pull request](https://help.github.com/articles/creating-a-pull-request/)** with a helpful description of what it does.
   * Wait for our code review and fix remaining issues, if any.
