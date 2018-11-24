@@ -18,6 +18,8 @@ To submit new code, follow these steps:
     * `git merge upstream/develop`
   * We recommend running [[tests]] after each change to make sure you didn't break anything:
     * `make test`
+  * **Add [[tests]] for any new code.** If you have questions about how to do this, please ask in your pull request or on our [mailing list](https://groups.google.com/a/photoprism.org/forum/#!forum/developers).
+  * Please run `make fmt` to ensure code is properly formatted according to our standards.
   * If all tests are green and you see no other errors, commit your changes. To reference related [GitHub issues](https://github.com/photoprism/photoprism/issues), please end your commit message with the issue ID like `#1234`:
       * `git status -s`
       * `git add .`
@@ -25,10 +27,8 @@ To submit new code, follow these steps:
 
 ### When you’re ready... ###
   * Sign the [Contributor License Agreement (CLA)](https://cla-assistant.io/photoprism/photoprism).
-  * **Have [[tests]] for any new code.** If you have questions about how to do this, please ask in your pull request or on our [mailing list](https://groups.google.com/a/photoprism.org/forum/#!forum/developers).
-  * Install [goimports](https://godoc.org/golang.org/x/tools/cmd/goimports) and run `make fmt`.
   * Write [[documentation]] if you are adding new features or changing functionality. It is hosted on [docs.photoprism.org](https://docs.photoprism.org/en/latest/) and automatically updates whenever changes are pushed to the repository.
-  * Make sure you didn't forget to add / commit anything: 
+  * Verify you didn't forget to add / commit anything: 
     * `git status -s`
   * Push your changes to your forked repository on GitHub:
     * `git push -u origin feature/your_feature_name`
