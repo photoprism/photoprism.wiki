@@ -44,10 +44,7 @@ User interface tests should be implemented using JavaScript (or whatever it is b
 - https://codecept.io/
 - https://funcunit.com/
 
-## Reading List ##
-- [Golang version of Pact](https://github.com/pact-foundation/pact-go) - contract testing framework for HTTP APIs and non-HTTP asynchronous messaging systems
-- [Integration Tests in Go](https://www.philosophicalhacker.com/post/integration-tests-in-go/) - blog post 
-- [Parallelize your table-driven tests](https://rakyll.org/parallelize-test-tables/) - blog post
+*Todo: We need to compare those options before starting to work on a test suite.*
 
 Next: **[[Issues]]**
 
