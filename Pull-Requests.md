@@ -8,7 +8,7 @@ To submit new code, follow these steps:
     * `git clone https://github.com/[your username]/photoprism`
   * Connect your local to our "upstream" main repository by [adding it as a remote](https://help.github.com/articles/configuring-a-remote-for-a-fork/): 
     * `git remote add upstream https://github.com/photoprism/photoprism.git` 
-  * Create a new branch from `develop` - it should have a short and descriptive name (not "patch-1"), for example:
+  * Create a new branch from `develop` - it should have a short and descriptive name (not "patch-1") that does not already exist, for example:
     * `git checkout -b feature/your_feature_name` 
   * See also https://guides.github.com/activities/forking/
 
