@@ -1,6 +1,6 @@
 The following pages contain all information necessary to get you started as contributor:
 
-- [[Installation]] - how to set up your development environment
+- [[Setup]] - how to set up your development environment
 - [[Directories]] - directory overview
 - [[Configuration]] - configuration parameters and methods
 - [[Tests]] - unit and acceptance testing
