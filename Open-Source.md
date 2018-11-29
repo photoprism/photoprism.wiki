@@ -12,6 +12,7 @@ The development of every commercial product is focused on monetization. We've bu
 - https://medium.com/@tomsoderlund/how-we-turned-github-issues-into-a-game-76128e24c0d0 - How we turned GitHub Issues into a game
 - https://opensource.com/article/17/2/decline-gpl - The decline of GPL
 - https://medium.com/@robmuh/why-choose-apache-2-0-license-4253379b00ce
+- https://svpg.com/missionaries-vs-mercenaries/ - Missionaries vs. Mercenaries
 - https://astralapp.com/ - pulls down all of your starred repositories from GitHub, and allows you to organize them 
 - https://about.gitlab.com/2018/11/09/monetizing-and-being-open-source/ - How GitLab makes money and why donations don't work
 - https://opencollective.com/ - Enables groups to quickly set up a collective, raise funds and manage them transparently
