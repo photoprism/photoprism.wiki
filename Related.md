@@ -5,7 +5,7 @@ Links to related projects, applications and services.
 - [Perkeep](https://perkeep.org/) - Lets you permanently keep your stuff, for life
 - [Colorimetry](https://git.matthiasloibl.com/archive/colorimetry/src/branch/develop) - A web app with a slick & simple interface. It automagically organizes your personal photos. Developed by [Matthias Loibl](https://matthiasloibl.com/) in Go.
 - [PhotoFloat](https://github.com/pR0Ps/PhotoFloat) - Web 2.0 Photo Gallery based on Static JSON & Dynamic Javascript. It provides a web interface that mimics the existing folder structure the photos are in on disk.
-- [PhotArk](http://incubator.apache.org/projects/photark.html) - a photo gallery application, accessible via the web and written in Java; PhotArk is not maintained anymore and has retired from the Apache Incubator
+- [PhotArk](http://incubator.apache.org/projects/photark.html) - A photo gallery application, accessible via the web and written in Java; PhotArk is not maintained anymore and has retired from the Apache Incubator
 - [Gogs](https://gogs.io/) - A painless self-hosted Git service (written in Go)
 
 ## Desktop Applications ##
