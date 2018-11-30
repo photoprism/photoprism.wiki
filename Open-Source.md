@@ -18,6 +18,7 @@ The development of every commercial product is focused on monetization. We've bu
 - https://opencollective.com/ - Enables groups to quickly set up a collective, raise funds and manage them transparently
 - https://www.gofundme.com/ - Free fundraising for the people and causes you care about
 - https://www.firsttimersonly.com/ - resources for first time contributors
+- https://opensource.google.com/docs/using/agpl-policy/ - Google's AGPL policy
 
 ## Promotion ##
 - https://www.producthunt.com/ - Discover your next favorite thing
