@@ -7,7 +7,7 @@
 + [[Metadata]] / [[XMP]] / [[EXIF]]
 + [[Technologies]] / [[Frontend]]
 + [[Ideas]] / [[Related]]
-+ [[Contributors]] / [Team](https://docs.photoprism.org/en/latest/team/)
++ [[Community]] / [Team](https://docs.photoprism.org/en/latest/team/)
 + [[FAQ]] / [[Glossary]] 
 
 Our user guide can be found on [docs.photoprism.org](https://docs.photoprism.org/en/latest/).
