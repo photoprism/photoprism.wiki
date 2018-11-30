@@ -43,6 +43,8 @@ User interface tests should be implemented using JavaScript (or whatever it is b
 - https://devexpress.github.io/testcafe/
 - https://codecept.io/
 - https://funcunit.com/
+- https://www.browserstack.com/
+- http://nightwatchjs.org/ (used by [Mozilla's Coral Project](https://github.com/coralproject/talk))
 
 *Todo: We need to compare those options before starting to work on a test suite.*
 
