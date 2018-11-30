@@ -89,6 +89,7 @@ $ rm inception_v3_2016_08_28.tar.gz
 - https://itnext.io/implementing-yolo-v3-in-tensorflow-tf-slim-c3c55ff59dbe - Implementing YOLO v3 in Tensorflow (TF-Slim)
 - https://github.com/chewxy/lingo - provides the data structures and algorithms required for natural language processing
 - https://modelzoo.co/ - Discover open source deep learning code and pretrained models
+- https://polarr.ai/ - Efficient and Immersive C.V. experiences on the edge
 
 Next: **[[Face-Detection]]**
 
