@@ -27,3 +27,4 @@ If you want to have client-side keys for a mobile/web app then you could use htt
 - I wish this was integrated into Digikam https://www.digikam.org
 - Does it do videos to? Might be the perfect way to manage my meme collection
 - Any ability to add likes/comments? Would love to share photos with my family but they don’t have any way to like photos in lychee.
+- We can use Webassembly for performance improvements / faster upload.
