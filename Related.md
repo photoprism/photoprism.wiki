@@ -39,6 +39,7 @@ Links to related projects, applications and services.
 - http://us.leica-camera.com/Photography/Leica-Fotos/Leica-Fotos - Leica Fotos App
 
 ## Machine Learning ##
+- https://polarr.ai/ - Efficient and Immersive C.V. experiences on the edge
 - http://codait.org/ - IBM Center for Open-Source Data & AI Technologies
 - https://machinebox.io/ - A ready-to-use container image for machine learning (commercial)
 - https://www.veritone.com/ - Commercial provider auf "AI" tooling
