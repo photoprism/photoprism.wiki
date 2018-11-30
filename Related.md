@@ -8,6 +8,7 @@ Links to related projects, applications and services.
 - [PhotArk](http://incubator.apache.org/projects/photark.html) - a photo gallery application, accessible via the web and written in Java; PhotArk is not maintained anymore and has retired from the Apache Incubator
 - [Pydio](https://pydio.com/) - a file sharing app powered by Go
 - [Gogs](https://gogs.io/) - a self-hosted Git service powered by Go
+- [photobak](https://github.com/mholt/photobak) - download photos from google photos
 
 ## Desktop Applications ##
 - [Adobe Lightroom](https://www.adobe.com/products/photoshop-lightroom.html) -  the "standard" for photo management and RAW to JPEG conversion; available for Mac and Windows
