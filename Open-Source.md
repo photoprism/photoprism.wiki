@@ -19,7 +19,7 @@ The development of every commercial product is focused on monetization. We've bu
 - https://www.gofundme.com/ - Free fundraising for the people and causes you care about
 - https://www.firsttimersonly.com/ - resources for first time contributors
 - https://opensource.google.com/docs/using/agpl-policy/ - Google's AGPL policy
-- https://opensourcediversity.org/ - diversity & inclusion in free & open source software communities
+- https://opensourcediversity.org/ - diversity & inclusion in OSS communities
 
 ## Promotion ##
 - https://www.producthunt.com/ - Discover your next favorite thing
