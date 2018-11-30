@@ -196,5 +196,19 @@ the key is detecting cats, then using the features detected as an input vec=
 tor for a clustering task.
 
 ---
+E-mail from Basti S. (sorry, in German, but contains some good ideas):
+
+Habe einen Bilderbestand von rund 100.000 Bilder. Wäre cool die Software kann das ab.
+
+Wünschenswert wären folgende Funktionen in Zukunft:
+- die Möglichkeit ein Album per ZIP herunterzuladen
+- ganz einfaches Tagging von Favoriten
+- Anzeige von Metadaten mit einem Knopfdruck zum ein und ausblenden
+- ein Zeitstrahl mit dem ich sehe wann Bilder entstanden sind und gezielt ein Datum oder auch z.b. mehrere Tage auswählen kann.
+- wie ich schon gelesen habe, ein Read only Zugriff zum gucken
+- ein shortcut mit dem ich Bilder als "abgelehnt" bewerten kann. Diese sollen allerdings nicht direkt gelöscht werden sondern in einer Kategorie "abgelehnt" erscheinen wo ich die Möglichkeit habe mich anders zu entscheiden oder endgültig zu löschen
+- eine Möglichkeit Bilder direkt im Bildbearbeitungsprogramm zu öffnen
+
+---
 
 See also **[[Ideas]]**, **[[Related]]**, **[[Love]]**, **[[Concerns]]**, **[[Research]]** and **[[Privacy]]**.
