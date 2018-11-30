@@ -20,6 +20,8 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
   + [[Screenshots]] - development of our user interface in time lapse ⏱
   + [[UI Components]] - reusable building blocks
   + [[REST API]] - for client / server communication 
+  + [[Localization]] - adaptation for different languages and cultures 
+  + [[Browsers]] - list of supported browsers
 + [[Mobile Apps]] - ios/android app development
 + [[Commands]] - command-line interface
 + [[Photo Library]] - supported file types and directory structure
