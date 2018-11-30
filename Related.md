@@ -31,6 +31,7 @@ Links to related projects, applications and services.
 - https://www.flickr.com/ - Flickr
 - https://photos.google.com/ - Google Photos
 - https://www.magentacloud.de/ - Deutsche Telekom (for Germany)
+- https://www.pixxio-bildverwaltung.de/ - professional media asset management
 
 ## Photo Apps ##
 - https://www.deeparteffects.com/ - Deep Art Effects transforms your photos and videos into works of neural art using artistic style transfer of famous artists
