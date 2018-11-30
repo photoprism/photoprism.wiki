@@ -54,7 +54,7 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
   + [[Privacy]] - data protection, privacy and the cloud
 + [[Open Source]] - why this has to be free software and related links
 + [[Glossary]] - definition of terms and acronyms
-+ [[Contributors]] - list of contributors 
++ [[Community]] - list of contributors 
 + [[FAQ]] - frequently asked questions
 
 ### Mailing List ###
