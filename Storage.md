@@ -7,7 +7,8 @@ https://github.com/spf13/afero
 - [Postgres support? #47](https://github.com/photoprism/photoprism/issues/47)
 
 ## Links ##
-- http://blevesearch.com/ - full-text search and indexing for Go
+- [Bleve](http://blevesearch.com/) - full-text search and indexing for Go
+- [TiDB](https://pingcap.com) - a distributed HTAP database compatible with the MySQL protocol, written in Go
 
 Next: **[[Converting-RAW-to-JPEG]]**
 
