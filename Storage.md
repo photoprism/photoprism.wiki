@@ -9,6 +9,7 @@ https://github.com/spf13/afero
 ## Links ##
 - [Bleve](http://blevesearch.com/) - full-text search and indexing for Go
 - [TiDB](https://pingcap.com) - a distributed HTAP database compatible with the MySQL protocol, written in Go
+- [KSQL](https://github.com/confluentinc/ksql) - the Streaming SQL Engine for Apache Kafka
 
 Next: **[[Converting-RAW-to-JPEG]]**
 
