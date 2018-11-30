@@ -38,8 +38,10 @@ Links to related projects, applications and services.
 - https://shoeboxapp.com/ - Automatically backup your photos with Shoebox and view them from your phone, tablet and computer
 - http://us.leica-camera.com/Photography/Leica-Fotos/Leica-Fotos - Leica Fotos App
 
-## Machine Learning ##
+## Computer Vision ##
 - https://polarr.ai/ - Efficient and Immersive C.V. experiences on the edge
+
+## Machine Learning ##
 - http://codait.org/ - IBM Center for Open-Source Data & AI Technologies
 - https://machinebox.io/ - A ready-to-use container image for machine learning (commercial)
 - https://www.veritone.com/ - Commercial provider auf "AI" tooling
