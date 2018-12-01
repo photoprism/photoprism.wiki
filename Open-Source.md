@@ -22,7 +22,7 @@ The development of every commercial product is focused on monetization. We've bu
 - https://opensourcediversity.org/ - diversity & inclusion in OSS communities
 - https://nextcloud.com/include/ - Supporting diversity in open source (Nextcloud)
 - [The crusade against open-source abuse](https://techcrunch.com/2018/11/29/the-crusade-against-open-source-abuse/) - Cloud infrastructure providers threaten the viability of open source
-- [https://www.mongodb.com/licensing/server-side-public-license](Server Side Public License (SSPL))
+- [Server Side Public License (SSPL)](https://www.mongodb.com/licensing/server-side-public-license)
 
 ## Promotion ##
 - https://www.producthunt.com/ - Discover your next favorite thing
