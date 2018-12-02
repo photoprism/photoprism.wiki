@@ -24,4 +24,10 @@ Links to related research projects and publications.
 - O. Chum, J. Philbin, and A. Zisserman. (2008). **Near Duplicate Image Detection: min-Hash and tf-idf Weighting**. In Proceedings of the British Machine Vision Conference 2008, BMVC'08. [[LINK](http://www.bmva.org/bmvc/2008/papers/119.pdf)]
 - Y. Ke, R. Sukthankar, and L. Huston. **An efficient parts-based near-duplicate and sub-image retrieval system**. In Proceedings of the 12th annual ACM international conference on Multimedia, MM'04, 2004. [[LINK](http://www.cs.cmu.edu/~rahuls/pub/mm2004-pcasift-rahuls.pdf)]
 
+## Face Detection and Clustering
+- S. Yang, P. Luo, C. Loy, and X. Tang. **From facial parts responses to face detection: A deep learning approach**. In
+Proceedings of the IEEE International Conference on Computer Vision, ICCV'15, 2015. [[LINK](https://www.cv-foundation.org/openaccess/content_iccv_2015/papers/Yang_From_Facial_Parts_ICCV_2015_paper.pdf)]
+- F. Schroff, D. Kalenichenko, and J. Philbin. **Facenet: A unified embedding for face recognition and clustering**. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition, CVPR'15, 2015. [[LINK](https://arxiv.org/abs/1503.03832)]
+- C. Otto, D. Wang, and A. K. Jain. **Clustering millions of faces by identity**. IEEE Transactions on Pattern Analysis and Machine Intelligence, PAMI, 40(2), 2017. [[LINK](https://ieeexplore.ieee.org/document/7873333)]
+
 See also **[[Ideas]]**, **[[Inbox]]**, **[[Related]]**, **[[Love]]**, **[[Concerns]]** and **[[Privacy]]**.
