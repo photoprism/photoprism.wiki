@@ -27,6 +27,7 @@ Links to related projects, applications and services.
 - https://lychee.electerious.com/ - Open Source Photo Management
 - https://www.piwigo.org/ - Open Source Photo Management
 - https://photoeditor.polarr.co/ - Polarr online photo editor (also available as local app)
+- https://www.canto.com/cumulus/ - Cumulus Digital Asset Management with AI powered auto-tagging
 
 ## Public Cloud ##
 - https://www.flickr.com/ - Flickr
