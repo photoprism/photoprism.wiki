@@ -7,6 +7,7 @@ https://github.com/spf13/afero
 - [Postgres support? #47](https://github.com/photoprism/photoprism/issues/47)
 
 ## Links ##
+- [LevelDB](https://github.com/google/leveldb) - fast key-value storage library written at Google
 - [Bleve](http://blevesearch.com/) - full-text search and indexing for Go
 - [TiDB](https://pingcap.com) - a distributed HTAP database compatible with the MySQL protocol, written in Go
 - [KSQL](https://github.com/confluentinc/ksql) - the Streaming SQL Engine for Apache Kafka
