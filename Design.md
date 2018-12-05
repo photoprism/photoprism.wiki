@@ -7,7 +7,7 @@
 > Any fool can make something complicated. It takes a genius to make it simple.<br />
 > — Woody Guthrie
 
-We strive to build an application that can be used and understood by everyone. We want it to be pleasant to the eye and powerful enough for (semi-)professional users. Every component embraces simplicity and avoids unexpected operations.
+We strive to build an application that can be used and understood by everyone. We want it to be pleasant to the eye and powerful enough for (semi-)professional users. Every component embraces simplicity and avoids unexpected behavior.
 
 ## Links ##
 - [[Screenshots]] - development of our user interface in time lapse ⏱
