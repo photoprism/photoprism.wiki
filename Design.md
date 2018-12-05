@@ -6,7 +6,6 @@
 
 We strive to build an application that can be used and understood by everyone. We want it to be pleasant to the eye and powerful enough for (semi-)professional users. Every component embraces simplicity and avoids unexpected operations.
 
-See also **[[Screenshots]]** (development of our user interface in time lapse ⏱).
-
 ## Links ##
-- [The 7 pillars of design](http://thesign.it/Codemotion/Berlin2018.pdf) - Slides by Raffaella Isidori (Codemotion Berlin 2018)
+- [[Screenshots]] - development of our user interface in time lapse ⏱
+- [The 7 pillars of design](http://thesign.it/Codemotion/Berlin2018.pdf) - slides by Raffaella Isidori (Codemotion Berlin 2018)
