@@ -5,7 +5,7 @@ The development of every commercial product is focused on monetization. We've bu
 ## Funding ##
 We strive to stay independent. This includes finding a sustainable way of covering our costs  e.g. by selling optional services or receiving regular donations.
 
-Please [contact us](mailto:hello@photoprism.org) if you are interested in [becoming a sponsor](https://docs.photoprism.org/en/latest/sponsorship/) or you work for an organization that might want to support our project.
+Please [contact us](mailto:hello@photoprism.org) if you are interested in [becoming a sponsor](https://docs.photoprism.org/en/latest/sponsorship/) or work for an organization that might want to support our project.
 
 - [How GitLab makes money](https://about.gitlab.com/2018/11/09/monetizing-and-being-open-source/) and why donations don't work 
 - [Open Collective](https://opencollective.com/) enables groups to quickly set up a collective, raise funds and manage them transparently
