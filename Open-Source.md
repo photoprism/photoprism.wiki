@@ -1,6 +1,6 @@
 ## Why this has to be free software ##
 <img src="https://farm5.staticflickr.com/4870/30944177807_8f5e131277_z_d.jpg" width="320" height="320" align="right" /> 
-The development of every commercial product is focused on monetization. We've built similar apps more than once and every single time the constraints of working in a profit-oriented corporate environment were an impediment. We are sure we can do better with only a fraction of the budget. Simplicity can be very powerful. Go, the programming language we're using, is a great example. It is heavily influenced by the ideas of Niklaus Wirth. See also [[Design]].
+The development of every commercial product is focused on monetization. We've built similar apps more than once and every single time the constraints of working in a profit-oriented corporate environment were an impediment. We are sure we can do better with only a fraction of the budget. [[Simplicity|Design]] can be very powerful. Go, the programming language we're using, is a great example. It is heavily influenced by the ideas of Niklaus Wirth.
 
 ## Funding ##
 We strive to stay independent. This includes finding a sustainable way of covering our costs  e.g. by selling optional services or receiving regular donations.
