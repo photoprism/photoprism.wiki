@@ -6,6 +6,7 @@ Collection of general links, ideas and feedback. Only keep what is relevant.
 + [[Love]] - what users love about this project
 + [[Concerns]] - list of user concerns
 + [[Research]] - list of research papers and projects
++ [[Security]] - finding and avoiding vulnerabilities
 + [[Privacy]] - data protection, privacy and the cloud
 
 ## Social Media ##
