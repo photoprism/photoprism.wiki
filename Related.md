@@ -9,7 +9,7 @@ Links to related projects, applications and services.
 - [RawTherapee](https://rawtherapee.com/) - open-source RAW image processing app; available for Mac, Linux and Windows
 - [digiKam](https://www.digikam.org/about/) - open-source digital photo management application based on Qt (KDE); available for Mac, Linux and Windows
 
-## Personal Cloud ##
+## Personal Cloud (Home) ##
 - [MediaGoblin](https://mediagoblin.org/) - a free software media publishing platform that anyone can run
 - https://www.synology.com/en-global/dsm/feature/photo_station - Synology Photo Station
 - https://www.kwiltshoebox.com/ - Save your Photos & Videos to the Privacy of your Home and Access & Share them from Anywhere (appliance)
@@ -22,7 +22,7 @@ Links to related projects, applications and services.
 - [PhotoFloat](https://github.com/pR0Ps/PhotoFloat) - Web 2.0 Photo Gallery based on Static JSON & Dynamic Javascript. It provides a web interface that mimics the existing folder structure the photos are in on disk.
 - [PhotArk](http://incubator.apache.org/projects/photark.html) - a photo gallery application, accessible via the web and written in Java; PhotArk is not maintained anymore and has retired from the Apache Incubator
 
-## Private Cloud (Commercial) ##
+## Private Cloud (Business) ##
 - https://www.canto.com/cumulus/ - Cumulus Digital Asset Management with AI powered auto-tagging
 - https://www.pixxio-bildverwaltung.de/ - professional media asset management
 
