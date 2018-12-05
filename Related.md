@@ -1,15 +1,5 @@
 Links to related projects, applications and services. 
 
-## Open Source ##
-- [MediaGoblin](https://mediagoblin.org/) - a free software media publishing platform that anyone can run
-- [Perkeep](https://perkeep.org/) - Lets you permanently keep your stuff, for life
-- [Colorimetry](https://git.matthiasloibl.com/archive/colorimetry/src/branch/develop) - A web app with a slick & simple interface. It automagically organizes your personal photos. Developed by [Matthias Loibl](https://matthiasloibl.com/) in Go.
-- [PhotoFloat](https://github.com/pR0Ps/PhotoFloat) - Web 2.0 Photo Gallery based on Static JSON & Dynamic Javascript. It provides a web interface that mimics the existing folder structure the photos are in on disk.
-- [PhotArk](http://incubator.apache.org/projects/photark.html) - a photo gallery application, accessible via the web and written in Java; PhotArk is not maintained anymore and has retired from the Apache Incubator
-- [Pydio](https://pydio.com/) - a file sharing app powered by Go
-- [Gogs](https://gogs.io/) - a self-hosted Git service powered by Go
-- [photobak](https://github.com/mholt/photobak) - download photos from google photos
-
 ## Desktop Applications ##
 - [Adobe Lightroom](https://www.adobe.com/products/photoshop-lightroom.html) -  the "standard" for photo management and RAW to JPEG conversion; available for Mac and Windows
 - [Luminar](https://skylum.com/luminar) - cheap commercial alternative to Lightroom; available for Mac and Windows
@@ -20,6 +10,7 @@ Links to related projects, applications and services.
 - [digiKam](https://www.digikam.org/about/) - open-source digital photo management application based on Qt (KDE); available for Mac, Linux and Windows
 
 ## Personal Cloud ##
+- [MediaGoblin](https://mediagoblin.org/) - a free software media publishing platform that anyone can run
 - https://www.synology.com/en-global/dsm/feature/photo_station - Synology Photo Station
 - https://www.kwiltshoebox.com/ - Save your Photos & Videos to the Privacy of your Home and Access & Share them from Anywhere (appliance)
 - https://getmonument.com/ - Automatic backup and organization for your photos (appliance like Kwilt Shoebox)
@@ -27,18 +18,31 @@ Links to related projects, applications and services.
 - https://lychee.electerious.com/ - Open Source Photo Management
 - https://www.piwigo.org/ - Open Source Photo Management
 - https://photoeditor.polarr.co/ - Polarr online photo editor (also available as local app)
+- [Colorimetry](https://git.matthiasloibl.com/archive/colorimetry/src/branch/develop) - A web app with a slick & simple interface. It automagically organizes your personal photos. Developed by [Matthias Loibl](https://matthiasloibl.com/) in Go.
+- [PhotoFloat](https://github.com/pR0Ps/PhotoFloat) - Web 2.0 Photo Gallery based on Static JSON & Dynamic Javascript. It provides a web interface that mimics the existing folder structure the photos are in on disk.
+- [PhotArk](http://incubator.apache.org/projects/photark.html) - a photo gallery application, accessible via the web and written in Java; PhotArk is not maintained anymore and has retired from the Apache Incubator
+
+## Private Cloud (Commercial) ##
 - https://www.canto.com/cumulus/ - Cumulus Digital Asset Management with AI powered auto-tagging
+- https://www.pixxio-bildverwaltung.de/ - professional media asset management
 
 ## Public Cloud ##
 - https://www.flickr.com/ - Flickr
 - https://photos.google.com/ - Google Photos
 - https://www.magentacloud.de/ - Deutsche Telekom (for Germany)
-- https://www.pixxio-bildverwaltung.de/ - professional media asset management
+- https://www.smugmug.com/ - Create a stunning photo website ([example](https://photos.michaeldehaan.net/))
 
 ## Photo Apps ##
 - https://www.deeparteffects.com/ - Deep Art Effects transforms your photos and videos into works of neural art using artistic style transfer of famous artists
 - https://shoeboxapp.com/ - Automatically backup your photos with Shoebox and view them from your phone, tablet and computer
 - http://us.leica-camera.com/Photography/Leica-Fotos/Leica-Fotos - Leica Fotos App
+- https://www.polarr.co/web/0?platform=polarr&label=homepage_website - Polarr Photo Editor
+
+## Related Software / Tools ##
+- [Perkeep](https://perkeep.org/) - Lets you permanently keep your stuff, for life
+- [Pydio](https://pydio.com/) - a file sharing app powered by Go
+- [Gogs](https://gogs.io/) - a self-hosted Git service powered by Go
+- [photobak](https://github.com/mholt/photobak) - download photos from google photos
 
 ## Computer Vision ##
 - https://polarr.ai/ - Efficient and Immersive C.V. experiences on the edge
