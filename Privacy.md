@@ -6,4 +6,4 @@ Links and ideas concerning data protection, privacy and the cloud.
 - [
 Kicking Google out of my life: Day 1](https://www.networkworld.com/article/2940176/opensource-subnet/kicking-google-out-of-my-life-day-1.html) - Just to see if I can do it, I'm removing every trace of Google in my digital life. Easier said than done.
 
-See also **[[Ideas]]**, **[[Inbox]]**, **[[Related]]**, **[[Love]]**, **[[Concerns]]** and **[[Research]]**.
+See also **[[Ideas]]**, **[[Inbox]]**, **[[Related]]**, **[[Love]]**, **[[Concerns]]**, **[[Research]]** and **[[Security]]**.
