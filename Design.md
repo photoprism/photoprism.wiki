@@ -4,6 +4,9 @@
 > Choice is the enemy of productivity. Put another way, if your solution does everything, and has no opinions about anything, then it solves nothing.<br />
 > — Asim Aslam
 
+> Any fool can make something complicated. It takes a genius to make it simple.<br />
+> — Woody Guthrie
+
 We strive to build an application that can be used and understood by everyone. We want it to be pleasant to the eye and powerful enough for (semi-)professional users. Every component embraces simplicity and avoids unexpected operations.
 
 ## Links ##
