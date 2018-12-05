@@ -11,23 +11,27 @@ Please [contact us](mailto:hello@photoprism.org) if you are interested in [becom
 - https://gopherize.me/ - Create your power animal
 - https://www.happinesspackets.io/ - open-source happiness packets for saying thank you
 
-## Maintaining & Licensing ##
-- https://opensource.guide/best-practices/ - Best Practices for Maintainers
-- https://opensource.guide/getting-paid/ - Getting Paid for Open Source Work
-- https://medium.com/@tomsoderlund/how-we-turned-github-issues-into-a-game-76128e24c0d0 - How we turned GitHub Issues into a game
-- https://opensource.com/article/17/2/decline-gpl - The decline of GPL
-- https://medium.com/@robmuh/why-choose-apache-2-0-license-4253379b00ce
-- https://svpg.com/missionaries-vs-mercenaries/ - Missionaries vs. Mercenaries
+## Maintaining ##
+- https://opensource.guide/best-practices/ - best Practices for Maintainers
+- https://medium.com/@tomsoderlund/how-we-turned-github-issues-into-a-game-76128e24c0d0 - how we turned GitHub Issues into a game
 - https://astralapp.com/ - pulls down all of your starred repositories from GitHub, and allows you to organize them 
-- https://about.gitlab.com/2018/11/09/monetizing-and-being-open-source/ - How GitLab makes money and why donations don't work
+- https://www.firsttimersonly.com/ - resources for first time contributors
+- https://nextcloud.com/include/ - supporting diversity in open source (Nextcloud)
+- https://opensourcediversity.org/ - diversity & inclusion in OSS communities
+
+## Funding ##
+- [How GitLab makes money](https://about.gitlab.com/2018/11/09/monetizing-and-being-open-source/) and why donations don't work 
 - https://opencollective.com/ - Enables groups to quickly set up a collective, raise funds and manage them transparently
 - https://www.gofundme.com/ - Free fundraising for the people and causes you care about
-- https://www.firsttimersonly.com/ - resources for first time contributors
-- https://opensource.google.com/docs/using/agpl-policy/ - Google's AGPL policy
-- https://opensourcediversity.org/ - diversity & inclusion in OSS communities
-- https://nextcloud.com/include/ - Supporting diversity in open source (Nextcloud)
+- https://opensource.guide/getting-paid/ - Getting Paid for Open Source Work
+- https://svpg.com/missionaries-vs-mercenaries/ - Missionaries vs. Mercenaries
+
+## Licensing ##
+- https://opensource.com/article/17/2/decline-gpl - The decline of GPL
+- https://medium.com/@robmuh/why-choose-apache-2-0-license-4253379b00ce
 - [The crusade against open-source abuse](https://techcrunch.com/2018/11/29/the-crusade-against-open-source-abuse/) - Cloud infrastructure providers threaten the viability of open source
 - [Server Side Public License (SSPL)](https://www.mongodb.com/licensing/server-side-public-license)
+- https://opensource.google.com/docs/using/agpl-policy/ - Google's AGPL policy
 
 ## Promotion ##
 - https://www.producthunt.com/ - Discover your next favorite thing
