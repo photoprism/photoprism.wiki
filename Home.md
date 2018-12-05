@@ -17,6 +17,7 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
   + [[Documentation]] - godoc and docs.photoprism.org
 + [[Distribution]] - pre-built binaries for production / end users
   + [[Security]] - finding and avoiding vulnerabilities
+  + [[Privacy]] - data protection, privacy and the cloud
 + [[Frontend]] - high-level overview, libraries and frameworks
   + [[Screenshots]] - development of our user interface in time lapse ⏱
   + [[UI Components]] - reusable building blocks
@@ -52,7 +53,6 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
   + [[Love]] - what users love about this project
   + [[Concerns]] - list of user concerns
   + [[Research]] - list of research papers and projects
-  + [[Privacy]] - data protection, privacy and the cloud
 + [[Open Source]] - why this has to be free software and related links
 + [[Glossary]] - definition of terms and acronyms
 + [[Community]] - list of contributors 
