@@ -7,6 +7,7 @@
 + [[Metadata]] / [[XMP]] / [[EXIF]]
 + [[Technologies]] / [[Frontend]]
 + [[Ideas]] / [[Related]]
++ [[Open Source]] / [[Design]]
 + [[Community]] / [Team](https://docs.photoprism.org/en/latest/team/)
 + [[FAQ]] / [[Glossary]] 
 
