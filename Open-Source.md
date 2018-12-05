@@ -8,7 +8,6 @@ We strive to stay independent. This includes finding a sustainable way of coveri
 Please [contact us](mailto:hello@photoprism.org) if you are interested in [becoming a sponsor](https://docs.photoprism.org/en/latest/sponsorship/) or work for an organization that might want to support our project.
 
 - [How GitLab makes money](https://about.gitlab.com/2018/11/09/monetizing-and-being-open-source/) and why donations don't work 
-- [Open Collective](https://opencollective.com/) enables groups to quickly set up a collective, raise funds and manage them transparently
 - [GoFundMe](https://www.gofundme.com/) offers free fundraising for the people and causes you care about
 - [GitHub Open Source Guide](https://opensource.guide/getting-paid/): Getting paid for open-source work
 - [Silicon Valley Product Group](https://svpg.com/missionaries-vs-mercenaries/): Missionaries vs. Mercenaries
