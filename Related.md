@@ -36,7 +36,6 @@ Links to related projects, applications and services.
 - https://www.deeparteffects.com/ - Deep Art Effects transforms your photos and videos into works of neural art using artistic style transfer of famous artists
 - https://shoeboxapp.com/ - Automatically backup your photos with Shoebox and view them from your phone, tablet and computer
 - http://us.leica-camera.com/Photography/Leica-Fotos/Leica-Fotos - Leica Fotos App
-- https://www.polarr.co/web/0?platform=polarr&label=homepage_website - Polarr Photo Editor
 
 ## Related Software / Tools ##
 - [Perkeep](https://perkeep.org/) - Lets you permanently keep your stuff, for life
