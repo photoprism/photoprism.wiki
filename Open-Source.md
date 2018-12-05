@@ -7,6 +7,12 @@ We strive to stay independent. This includes finding a sustainable way of coveri
 
 Please [contact us](mailto:hello@photoprism.org) if you are interested in [becoming a sponsor](https://docs.photoprism.org/en/latest/sponsorship/) or you work for an organization that might want to support our project.
 
+- [How GitLab makes money](https://about.gitlab.com/2018/11/09/monetizing-and-being-open-source/) and why donations don't work 
+- https://opencollective.com/ - Enables groups to quickly set up a collective, raise funds and manage them transparently
+- https://www.gofundme.com/ - Free fundraising for the people and causes you care about
+- https://opensource.guide/getting-paid/ - Getting Paid for Open Source Work
+- https://svpg.com/missionaries-vs-mercenaries/ - Missionaries vs. Mercenaries
+
 ## Happiness ##
 - https://gopherize.me/ - Create your power animal
 - https://www.happinesspackets.io/ - open-source happiness packets for saying thank you
@@ -18,13 +24,6 @@ Please [contact us](mailto:hello@photoprism.org) if you are interested in [becom
 - https://www.firsttimersonly.com/ - resources for first time contributors
 - https://nextcloud.com/include/ - supporting diversity in open source (Nextcloud)
 - https://opensourcediversity.org/ - diversity & inclusion in OSS communities
-
-## Funding ##
-- [How GitLab makes money](https://about.gitlab.com/2018/11/09/monetizing-and-being-open-source/) and why donations don't work 
-- https://opencollective.com/ - Enables groups to quickly set up a collective, raise funds and manage them transparently
-- https://www.gofundme.com/ - Free fundraising for the people and causes you care about
-- https://opensource.guide/getting-paid/ - Getting Paid for Open Source Work
-- https://svpg.com/missionaries-vs-mercenaries/ - Missionaries vs. Mercenaries
 
 ## Licensing ##
 - https://opensource.com/article/17/2/decline-gpl - The decline of GPL
