@@ -16,6 +16,7 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
   + [[Code Quality]] - what quality means to us and how we measure it
   + [[Documentation]] - godoc and docs.photoprism.org
 + [[Distribution]] - pre-built binaries for production / end users
+  + [[Security]] - finding and avoiding vulnerabilities
 + [[Frontend]] - high-level overview, libraries and frameworks
   + [[Screenshots]] - development of our user interface in time lapse ⏱
   + [[UI Components]] - reusable building blocks
