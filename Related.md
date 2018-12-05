@@ -49,6 +49,7 @@ Links to related projects, applications and services.
 - https://www.veritone.com/ - Commercial provider auf "AI" tooling
 - https://www.samasource.org/ - enrich and organize large datasets
 - https://github.com/gorgonia/gorgonia - A machine learning library written entirely in Go
+- https://scikit-learn.org/stable/ - Open-Source Machine Learning in Python
 - See also [[TensorFlow]]
 
 See also **[[Ideas]]**, **[[Inbox]]**, **[[Love]]**, **[[Concerns]]**, **[[Research]]** and **[[Privacy]]**.
