@@ -11,7 +11,7 @@ https://github.com/spf13/afero
 - [Bleve](http://blevesearch.com/) - full-text search and indexing for Go
 - [TiDB](https://pingcap.com) - a distributed HTAP database compatible with the MySQL protocol (written in Go)
 - [KSQL](https://github.com/confluentinc/ksql) - the Streaming SQL Engine for Apache Kafka
-- [CockroachDB](https://www.cockroachlabs.com/) - ultra-resilient SQL for global business (written in Go)
+- [CockroachDB](https://github.com/cockroachdb/cockroach/) - ultra-resilient SQL for global business (written in Go)
 
 Next: **[[Converting-RAW-to-JPEG]]**
 
