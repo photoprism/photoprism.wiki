@@ -2,11 +2,16 @@
 <img src="https://farm5.staticflickr.com/4870/30944177807_8f5e131277_z_d.jpg" width="320" height="320" align="right" /> 
 The development of every commercial product is focused on monetization. We've built similar apps more than once and every single time the constraints of working in a profit-oriented corporate environment were an impediment. We are sure we can do better with only a fraction of the budget. Simplicity can be very powerful. Go, the programming language we're using, is a great example. It is heavily influenced by the ideas of Niklaus Wirth.
 
+## Funding ##
+We strive to stay independent. This includes finding a sustainable way of covering our costs  e.g. by selling optional services or receiving regular donations.
+
+Please [contact us](mailto:hello@photoprism.org) if you are interested in [becoming a sponsor](https://docs.photoprism.org/en/latest/sponsorship/) or you work for an organization that might want to support our project.
+
 ## Happiness ##
 - https://gopherize.me/ - Create your power animal
 - https://www.happinesspackets.io/ - open-source happiness packets for saying thank you
 
-## Maintaining & Funding ##
+## Maintaining & Licensing ##
 - https://opensource.guide/best-practices/ - Best Practices for Maintainers
 - https://opensource.guide/getting-paid/ - Getting Paid for Open Source Work
 - https://medium.com/@tomsoderlund/how-we-turned-github-issues-into-a-game-76128e24c0d0 - How we turned GitHub Issues into a game
