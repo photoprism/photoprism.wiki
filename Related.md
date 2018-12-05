@@ -37,7 +37,7 @@ Links to related projects, applications and services.
 - https://shoeboxapp.com/ - Automatically backup your photos with Shoebox and view them from your phone, tablet and computer
 - http://us.leica-camera.com/Photography/Leica-Fotos/Leica-Fotos - Leica Fotos App
 
-## Related Software / Tools ##
+## Tools ##
 - [Perkeep](https://perkeep.org/) - Lets you permanently keep your stuff, for life
 - [Pydio](https://pydio.com/) - a file sharing app powered by Go
 - [Gogs](https://gogs.io/) - a self-hosted Git service powered by Go
