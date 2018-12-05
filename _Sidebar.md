@@ -6,7 +6,7 @@
 + [[Issues]] / [[Pull Requests]]
 + [[Metadata]] / [[XMP]] / [[EXIF]]
 + [[Technologies]] / [[Frontend]]
-+ [[Ideas]] / [[Related]] / [[Love]]
++ [[Ideas]] / [[Related]] / [[Research]]
 + [[Open Source]] / [[Design]]
 + [[Community]] / [Team](https://docs.photoprism.org/en/latest/team/)
 + [[FAQ]] / [[Glossary]] 
