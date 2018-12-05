@@ -29,3 +29,4 @@ If you want to have client-side keys for a mobile/web app then you could use htt
 - Does it do videos to? Might be the perfect way to manage my meme collection
 - Any ability to add likes/comments? Would love to share photos with my family but they don’t have any way to like photos in lychee.
 - We can use Webassembly for performance improvements / faster upload.
+- [ETH Zürich: Department of Computer Science](https://www.inf.ethz.ch/news-and-events/spotlights/nwirth_80.html) - Niklaus Wirth and the art of simplicity
