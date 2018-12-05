@@ -4,7 +4,7 @@
 > Choice is the enemy of productivity. Put another way, if your solution does everything, and has no opinions about anything, then it solves nothing.<br />
 > — Asim Aslam
 
-We strive to build an application that can be used and understood by everyone. We want it to be pleasant to the eye and powerful enough for (semi-)professional users. It avoids unexpected operations, unnecessary complexity and embraces simplicity.
+We strive to build an application that can be used and understood by everyone. We want it to be pleasant to the eye and powerful enough for (semi-)professional users. It avoids unexpected operations and unnecessary complexity (→ simplicity).
 
 See also **[[Screenshots]]** (development of our user interface in time lapse ⏱).
 
