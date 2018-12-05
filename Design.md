@@ -8,4 +8,5 @@ We strive to build an application that can be used and understood by everyone. W
 
 ## Links ##
 - [[Screenshots]] - development of our user interface in time lapse ⏱
+- [[Open Source]] - why this has to be free software
 - [The 7 pillars of design](http://thesign.it/Codemotion/Berlin2018.pdf) - slides by Raffaella Isidori (Codemotion Berlin 2018)
