@@ -1,6 +1,6 @@
 ## Why this has to be free software ##
 <img src="https://farm5.staticflickr.com/4870/30944177807_8f5e131277_z_d.jpg" width="320" height="320" align="right" /> 
-The development of every commercial product is focused on monetization. We've built similar apps more than once and every single time the constraints of working in a profit-oriented corporate environment were an impediment. We are sure we can do better with only a fraction of the budget. Simplicity can be very powerful. Go, the programming language we're using, is a great example. It is heavily influenced by the ideas of Niklaus Wirth.
+The development of every commercial product is focused on monetization. We've built similar apps more than once and every single time the constraints of working in a profit-oriented corporate environment were an impediment. We are sure we can do better with only a fraction of the budget. Simplicity can be very powerful. Go, the programming language we're using, is a great example. It is heavily influenced by the ideas of Niklaus Wirth. See also [[Design]].
 
 ## Funding ##
 We strive to stay independent. This includes finding a sustainable way of covering our costs  e.g. by selling optional services or receiving regular donations.
@@ -8,10 +8,10 @@ We strive to stay independent. This includes finding a sustainable way of coveri
 Please [contact us](mailto:hello@photoprism.org) if you are interested in [becoming a sponsor](https://docs.photoprism.org/en/latest/sponsorship/) or you work for an organization that might want to support our project.
 
 - [How GitLab makes money](https://about.gitlab.com/2018/11/09/monetizing-and-being-open-source/) and why donations don't work 
-- https://opencollective.com/ - Enables groups to quickly set up a collective, raise funds and manage them transparently
-- https://www.gofundme.com/ - Free fundraising for the people and causes you care about
-- https://opensource.guide/getting-paid/ - Getting Paid for Open Source Work
-- https://svpg.com/missionaries-vs-mercenaries/ - Missionaries vs. Mercenaries
+- [Open Collective](https://opencollective.com/) enables groups to quickly set up a collective, raise funds and manage them transparently
+- [GoFundMe](https://www.gofundme.com/) offers free fundraising for the people and causes you care about
+- [GitHub Open Source Guide](https://opensource.guide/getting-paid/): Getting paid for open-source work
+- [Silicon Valley Product Group](https://svpg.com/missionaries-vs-mercenaries/): Missionaries vs. Mercenaries
 
 ## Maintaining, Contributing & Diversity ##
 - https://opensource.guide/best-practices/ - best Practices for Maintainers
