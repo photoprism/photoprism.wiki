@@ -10,6 +10,7 @@ It is not possible to statically link against the C library, but the [issue is k
 
 ## Links ##
 - http://playground.tensorflow.org/ - Experiment with neural networks in your browser
+- http://jupyter.org/ - open-source web application for creating and sharing documents that contain live code
 - https://developers.google.com/machine-learning/crash-course/ - Machine Learning Crash Course with TensorFlow APIs
 - https://medium.com/implodinggradients/tensorflow-or-keras-which-one-should-i-learn-5dd7fa3f9ca0
 - https://medium.com/analytics-vidhya/deploy-your-first-deep-learning-model-on-kubernetes-with-python-keras-flask-and-docker-575dc07d9e76 - Deploy Your First Deep Learning Model On Kubernetes With Python, Keras, Flask, and Docker
