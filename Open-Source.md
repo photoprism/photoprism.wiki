@@ -13,17 +13,17 @@ Please [contact us](mailto:hello@photoprism.org) if you are interested in [becom
 - https://opensource.guide/getting-paid/ - Getting Paid for Open Source Work
 - https://svpg.com/missionaries-vs-mercenaries/ - Missionaries vs. Mercenaries
 
-## Happiness ##
-- https://gopherize.me/ - Create your power animal
-- https://www.happinesspackets.io/ - open-source happiness packets for saying thank you
-
-## Maintaining ##
+## Maintaining, Contributing & Diversity ##
 - https://opensource.guide/best-practices/ - best Practices for Maintainers
 - https://medium.com/@tomsoderlund/how-we-turned-github-issues-into-a-game-76128e24c0d0 - how we turned GitHub Issues into a game
 - https://astralapp.com/ - pulls down all of your starred repositories from GitHub, and allows you to organize them 
 - https://www.firsttimersonly.com/ - resources for first time contributors
 - https://nextcloud.com/include/ - supporting diversity in open source (Nextcloud)
 - https://opensourcediversity.org/ - diversity & inclusion in OSS communities
+
+## Happiness ##
+- https://gopherize.me/ - Create your power animal
+- https://www.happinesspackets.io/ - open-source happiness packets for saying thank you
 
 ## Licensing ##
 - https://opensource.com/article/17/2/decline-gpl - The decline of GPL
