@@ -3,9 +3,10 @@
 The development of every commercial product is focused on monetization. We've built similar apps more than once and every single time the constraints of working in a profit-oriented corporate environment were an impediment. We are sure we can do better with only a fraction of the budget. [[Simplicity|Design]] can be very powerful. Go, the programming language we're using, is a great example. It is heavily influenced by the ideas of Niklaus Wirth.
 
 ## Funding ##
-We strive to stay independent. This includes finding a sustainable way of covering our costs  e.g. by selling optional services or receiving regular donations.
+We welcome support from corporate sponsors and foundations to improve our funding.
+Our long-term strategy includes finding a sustainable way of covering our costs e.g. by selling optional services or receiving regular donations.
 
-Please [contact us](mailto:hello@photoprism.org) if you are interested in [becoming a sponsor](https://docs.photoprism.org/en/latest/sponsorship/) or work for an organization that might want to support our project.
+Please [contact us](mailto:hello@photoprism.org) if you work for an organization that might want to [support our project](https://docs.photoprism.org/en/latest/sponsorship/).
 
 - [How GitLab makes money](https://about.gitlab.com/2018/11/09/monetizing-and-being-open-source/) and why donations don't work 
 - [GoFundMe](https://www.gofundme.com/) offers free fundraising for the people and causes you care about
