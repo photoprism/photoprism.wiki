@@ -3,15 +3,15 @@
 The development of every commercial product is focused on monetization. We've built similar apps more than once and every single time the constraints of working in a profit-oriented corporate environment were an impediment. We are sure we can do better with only a fraction of the budget. [[Simplicity|Design]] can be very powerful. Go, the programming language we're using, is a great example. It is heavily influenced by the ideas of Niklaus Wirth.
 
 ## Funding ##
-We welcome support from corporate sponsors and foundations to improve our funding.
-Our long-term strategy includes finding a sustainable way of covering our costs e.g. by selling optional services or receiving regular donations.
-
-Please [contact us](mailto:hello@photoprism.org) if you work for an organization that might want to [support our project](https://docs.photoprism.org/en/latest/sponsorship/).
+Our long-term strategy includes finding a sustainable way of covering our costs e.g. by selling optional services or receiving regular donations. Please [reach out](mailto:hello@photoprism.org) to us if you work for an organization that would like to [sponsor our project](https://docs.photoprism.org/en/latest/sponsorship/). Grants will be used for organizing meetups, visiting conferences, buying test devices, offering perks for contributions and covering the cost of living for full-time developers.
 
 - [How GitLab makes money](https://about.gitlab.com/2018/11/09/monetizing-and-being-open-source/) and why donations don't work 
 - [GoFundMe](https://www.gofundme.com/) offers free fundraising for the people and causes you care about
-- [GitHub Open Source Guide](https://opensource.guide/getting-paid/): Getting paid for open-source work
-- [Silicon Valley Product Group](https://svpg.com/missionaries-vs-mercenaries/): Missionaries vs. Mercenaries
+- [GitHub Open Source Guide](https://opensource.guide/getting-paid/) - Getting paid for open-source work
+- [Silicon Valley Product Group](https://svpg.com/missionaries-vs-mercenaries/) - Missionaries vs. Mercenaries
+- [It's FOSS](https://itsfoss.com/open-source-funding-platforms/) - Easily Fund Open Source Projects With These Platforms
+- [Spice Program](https://spiceprogram.org/) - An open source and social impact program sponsored by [Futurice](https://www.futurice.com/)
+- [A guide for researching ways of funding open source projects](https://github.com/ralphtheninja/open-funding)
 
 ## Maintaining, Contributing & Diversity ##
 - https://opensource.guide/best-practices/ - best Practices for Maintainers
