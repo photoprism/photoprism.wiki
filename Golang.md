@@ -12,11 +12,12 @@ We have chosen Go because of its simplicity and performance. On top, it enables 
 - [Parallelize your table-driven tests](https://rakyll.org/parallelize-test-tables/) - blog post
 
 ## Useful libraries and frameworks ##
-- https://github.com/spf13/afero - A FileSystem Abstraction System for Go
+- https://github.com/spf13/afero - A FileSystem Abstraction System
 - https://github.com/gin-gonic/gin - HTTP web framework
-- https://github.com/gobuffalo/pop - A database abstraction layer for Go
-- https://github.com/jinzhu/gorm - Another database abstraction layer for Go
-- https://github.com/appleboy/gorush - A push notification micro server using Gin framework written in Go
-- https://github.com/cavaliercoder/grab - A download manager package for Go
+- https://github.com/gobuffalo/pop - A database abstraction layer
+- https://github.com/jinzhu/gorm - Another database abstraction layer
+- https://github.com/appleboy/gorush - A push notification micro server for Gin
+- https://github.com/cavaliercoder/grab - A download manager package
+- https://github.com/russross/blackfriday - Library for rendering Markdown
 
 See also: **[[Technologies]]**, **[[TensorFlow]]** and **[[Docker]]**
