@@ -10,6 +10,8 @@
 - Added source code [quality](https://app.codacy.com/project/lastzero/photoprism/dashboard) monitoring and [coverage report](https://codecov.io/gh/photoprism/photoprism).
 - Added easy to understand labels for [issues](https://github.com/photoprism/photoprism/issues). Green is an idea, blue a todo/epic and red a bug. You can instantly see the status as well: in-progress, waiting, please-test or done.
 - Andrea Ceroni joined our team as [Scientific Adviser](https://docs.photoprism.org/en/latest/team/).
+- Our new Patreon page is now online at https://www.patreon.com/photoprism and we've also added a [SPONSORS.md](https://github.com/photoprism/photoprism/blob/develop/SPONSORS.md) file. This is a first attempt to cover our expenses and hopefully find a way to work full-time on this.
+- We've spent a significant amount of time presenting PhotoPrism to potential contributors and sponsors. Our [2nd Meetup in Berlin](https://groups.google.com/a/photoprism.org/forum/#!topic/developers/ExgZkK8AMwU) will take place on 12/12/2018.
 
 ## Current Activities ##
 - Complete test coverage and fast tests are critical before we can add new features. Sometimes life is black and white. Quality matters.
