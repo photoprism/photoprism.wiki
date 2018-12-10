@@ -6,7 +6,7 @@ We are sure we can do better with only a fraction of the budget. [[Simplicity|De
 
 ## Funding ##
 Developing open-source software is a community effort. Our strategy includes finding a sustainable way of covering our costs e.g. by selling optional services or receiving regular donations.
-Please visit our new [Patreon](https://www.patreon.com/photoprism) page or [reach out](mailto:hello@photoprism.org) to us if you work for an organization that would like to sponsor our project.
+Please visit our new [Patreon](https://www.patreon.com/photoprism) page or [reach out](mailto:hello@photoprism.org) to us if you work for an organization that would like to [sponsor our project](https://raw.githubusercontent.com/photoprism/photoprism/develop/SPONSORS.md).
 Your support is highly appreciated and will have significant impact on our work.
 
 Grants and donations will be used for organizing meetups, visiting conferences, buying test devices, offering perks for contributions, and covering our cost of living.
