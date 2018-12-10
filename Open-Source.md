@@ -3,7 +3,11 @@
 The development of every commercial product is focused on monetization. We've built similar apps more than once and every single time the constraints of working in a profit-oriented corporate environment were an impediment. We are sure we can do better with only a fraction of the budget. [[Simplicity|Design]] can be very powerful. Go, the programming language we're using, is a great example. It is heavily influenced by the ideas of Niklaus Wirth.
 
 ## Funding ##
-Our long-term strategy includes finding a sustainable way of covering our costs e.g. by selling optional services or [receiving regular donations](https://www.patreon.com/photoprism). Please [reach out](mailto:hello@photoprism.org) to us if you work for an organization that would like to [sponsor our project](https://github.com/photoprism/photoprism/blob/develop/SPONSORS.md). Grants and donations will be used for organizing meetups, visiting conferences, buying test devices, offering perks for contributions, and covering our cost of living.
+Developing open-source software is a community effort. Our strategy includes finding a sustainable way of covering our costs e.g. by selling optional services or receiving regular donations.
+Please visit our new [Patreon](https://www.patreon.com/photoprism) page or [reach out](mailto:hello@photoprism.org) to us if you work for an organization that would like to sponsor our project.
+Your support is highly appreciated and will have significant impact on our work.
+
+Grants and donations will be used for organizing meetups, visiting conferences, buying test devices, offering perks for contributions, and covering our cost of living.
 
 - [How GitLab makes money](https://about.gitlab.com/2018/11/09/monetizing-and-being-open-source/) and why donations don't work 
 - [GoFundMe](https://www.gofundme.com/) offers free fundraising for the people and causes you care about
@@ -12,6 +16,7 @@ Our long-term strategy includes finding a sustainable way of covering our costs 
 - [It's FOSS](https://itsfoss.com/open-source-funding-platforms/) - Easily Fund Open Source Projects With These Platforms
 - [Spice Program](https://spiceprogram.org/) - An open source and social impact program sponsored by [Futurice](https://www.futurice.com/)
 - [A guide for researching ways of funding open source projects](https://github.com/ralphtheninja/open-funding)
+- [Sloan Foundation](https://sloan.org/programs/digital-technology/data-and-computational-research#grants) - Data & Computational Research Grants
 
 ## Maintaining, Contributing & Diversity ##
 - https://opensource.guide/best-practices/ - best Practices for Maintainers
