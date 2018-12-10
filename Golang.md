@@ -20,4 +20,7 @@ We have chosen Go because of its simplicity and performance. On top, it enables 
 - https://github.com/cavaliercoder/grab - a download manager package
 - https://github.com/russross/blackfriday - a library for rendering Markdown
 
+## Jobs ##
+- [SoundCloud](https://soundcloud.com/jobs) is looking for backend developers (Berlin, permanent, full-time)
+
 See also: **[[Technologies]]**, **[[TensorFlow]]** and **[[Docker]]**
