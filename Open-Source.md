@@ -5,9 +5,7 @@ The development of every commercial product is focused on monetization. We've bu
 We are sure we can do better with only a fraction of the budget. [[Simplicity|Design]] can be very powerful. Go, the programming language we're using, is a great example. It is heavily influenced by the ideas of Niklaus Wirth.
 
 ## Funding ##
-Developing open-source software is a community effort. Our strategy includes finding a sustainable way of covering our costs e.g. by selling optional services or receiving regular donations.
-
-Please visit our new [Patreon](https://www.patreon.com/photoprism) page or [reach out](mailto:hello@photoprism.org) to us if you work for an organization that would like to [sponsor our project](https://github.com/photoprism/photoprism/blob/develop/SPONSORS.md).
+Our strategy includes finding a sustainable way of covering our costs e.g. by selling optional services or receiving regular donations. Please visit our new [Patreon](https://www.patreon.com/photoprism) page or [reach out](mailto:hello@photoprism.org) to us if you work for an organization that would like to [sponsor our project](https://github.com/photoprism/photoprism/blob/develop/SPONSORS.md).
 Your support is highly appreciated and will have significant impact on our progress.
 
 Grants and donations will be used for organizing meetups, visiting conferences, buying test devices, offering perks for contributions, and covering our cost of living.
