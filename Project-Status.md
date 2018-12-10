@@ -11,9 +11,10 @@
 - Added easy to understand labels for [issues](https://github.com/photoprism/photoprism/issues). Green is an idea, blue a todo/epic and red a bug. You can instantly see the status as well: in-progress, waiting, please-test or done.
 - Andrea Ceroni joined our team as [Scientific Adviser](https://docs.photoprism.org/en/latest/team/).
 - Our new Patreon page is now online at https://www.patreon.com/photoprism and we've also added a [SPONSORS.md](https://github.com/photoprism/photoprism/blob/develop/SPONSORS.md) file. This is a first attempt to cover our expenses and hopefully find a way to work full-time on this.
-- We've spent a significant amount of time presenting PhotoPrism to potential contributors and sponsors. Our [2nd Meetup in Berlin](https://groups.google.com/a/photoprism.org/forum/#!topic/developers/ExgZkK8AMwU) will take place on 12/12/2018.
+- We've recently spent a significant amount of time presenting PhotoPrism to potential contributors and sponsors. While we love coding, we felt this is important too.
 
 ## Current Activities ##
+- Our [2nd Meetup in Berlin](https://groups.google.com/a/photoprism.org/forum/#!topic/developers/ExgZkK8AMwU) will take place on 12/12/2018.
 - Complete test coverage and fast tests are critical before we can add new features. Sometimes life is black and white. Quality matters.
 - While we are doing this, there is time to get a better understanding of [XMP](https://github.com/photoprism/photoprism/issues/68) and [RAW to JPEG converters](https://github.com/photoprism/photoprism/issues/65). Help is welcome!
 
