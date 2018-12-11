@@ -38,7 +38,7 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
   + [[Color Extraction]] - what colors are dominant and relevant
   + [[Image Classification]] - automated tagging using tensorflow 
   + [[Face Recognition]] - how to detect and recognise human faces 
-  + [[XMP]] - sidecar files
+  + [[XMP]] is the only [[Sidecar File|Sidecar Files]] format we currently support
   + [[EXIF]] - exchangeable image file format (embedded)
 + [[Technologies]]
   + [[Golang]] - helpful hints and resources for developers
