@@ -1,4 +1,5 @@
 ## Table of contents ##
++ [[Geocoding]] - OpenStreetMap and Google Maps
 + [[Color Extraction]] - what colors are dominant and relevant
 + [[Image Classification]] - automated tagging using tensorflow 
 + [[Face Detection]] - not implemented yet, collecting ideas
