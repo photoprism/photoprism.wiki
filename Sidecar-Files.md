@@ -1,5 +1,3 @@
+[[XMP]] is the only sidecar file format we currently support.
 
-
-Next: **[[EXIF]]**
-
-Back to: **[[Metadata]]**
+**[[Back to Metadata|Metadata]]** - see also: [[EXIF]], [[XMP]], [[Color Extraction]], [[Image Classification]]
