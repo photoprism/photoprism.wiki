@@ -37,7 +37,7 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
   + [[Geocoding]] - OpenStreetMap and Google Maps
   + [[Color Extraction]] - what colors are dominant and relevant
   + [[Image Classification]] - automated tagging using tensorflow 
-  + [[Face Detection]] - not implemented yet, collecting ideas
+  + [[Face Recognition]] - not implemented yet, collecting ideas
   + [[XMP]] - sidecar files
   + [[EXIF]] - exchangeable image file format (embedded)
 + [[Technologies]]
