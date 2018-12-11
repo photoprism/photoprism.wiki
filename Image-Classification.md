@@ -91,4 +91,4 @@ $ rm inception_v3_2016_08_28.tar.gz
 - https://modelzoo.co/ - Discover open source deep learning code and pretrained models
 - https://polarr.ai/ - Efficient and Immersive C.V. experiences on the edge
 
-**[[Back to Metadata|Metadata]]** - see also: [[Face Recognition]]
+**[[Back to Metadata|Metadata]]** - see also: [[Color Extraction]], [[Face Recognition]], [[Face Recognition]], [[Geocoding]]
