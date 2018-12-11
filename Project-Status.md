@@ -12,7 +12,7 @@
 - Andrea Ceroni joined our team as [Scientific Adviser](https://docs.photoprism.org/en/latest/team/), see [[Research]].
 - The [license](https://github.com/photoprism/photoprism/blob/develop/LICENSE) of our main repository has changed from Apache 2.0 to GPL v3 after an interesting [discussion on our developers list](https://groups.google.com/a/photoprism.org/forum/#!topic/developers/ntddgu3uiNM).
 - Our new Patreon page is now online at https://www.patreon.com/photoprism and we've also added a [SPONSORS.md](https://github.com/photoprism/photoprism/blob/develop/SPONSORS.md) file. This is a first attempt to cover our expenses and hopefully find a way to work full-time on this.
-- We've spent a significant amount of time presenting PhotoPrism to potential contributors and sponsors. While we love coding, we felt this is important too. [Feedback](mailto:hello@photoprism.org) on the [slides we created for this](https://photoprism.org/downloads/PhotoPrism.pdf) is welcome!
+- We've spent a significant amount of time presenting PhotoPrism to potential contributors and sponsors. While we love coding, we felt this is important too. [Feedback](mailto:hello@photoprism.org) on the [slides we created](https://photoprism.org/downloads/PhotoPrism.pdf) is welcome!
 
 ## Current Activities ##
 - Our [2nd Meetup in Berlin](https://groups.google.com/a/photoprism.org/forum/#!topic/developers/ExgZkK8AMwU) will take place on 12/12/2018.
