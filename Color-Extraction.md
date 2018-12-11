@@ -5,6 +5,4 @@
 - https://opencv.org/
 - https://github.com/RobCherry/vibrant
 
-Next: **[[Image-Classification]]**
-
-Back to: **[[Metadata]]**
+**[[Back to Metadata| Metadata]]** - see also: [[Image Classification]], [[Face Recognition]], [[Geocoding]]
