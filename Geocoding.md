@@ -1,0 +1,1 @@
+TODO: Add infos on how we use the OpenStreetMap and Google Maps API plus everything that is helpful 👍 
