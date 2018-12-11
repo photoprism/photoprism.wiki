@@ -7,3 +7,5 @@ Code: https://github.com/photoprism/photoprism/blob/develop/internal/photoprism/
 
 ## Google Maps ##
 Support for Google Maps in planned, see https://github.com/photoprism/photoprism/issues/10
+
+**[[Back to Metadata|Metadata]]** - see also: [[Color Extraction]], [[Face Recognition]], [[Image Classification]]
