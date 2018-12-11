@@ -34,6 +34,7 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
   + [[High Efficiency Image File Format]] - HEIF is a new file format for images
   + [[Thumbnails]] - low resolution versions of originals for viewing and sharing
 + [[Metadata]] - embedded, in sidecar files or computed via machine learning
+  + [[Geocoding]] - OpenStreetMap and Google Maps
   + [[Color Extraction]] - what colors are dominant and relevant
   + [[Image Classification]] - automated tagging using tensorflow 
   + [[Face Detection]] - not implemented yet, collecting ideas
