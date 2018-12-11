@@ -68,3 +68,7 @@ You are welcome to join our `#photoprism` channel on [gophers.slack.com](https:/
 
 ### Feedback ###
 Part of this project is to find better ways of organizing product development, in particular by embracing simplicity and consistently leveraging community feedback. Please [share your experience](https://goo.gl/forms/mwDqrqhN9TY50c2Z2) with us, especially if you haven't actively contributed yet.
+
+***
+
+#### Little by little, we build our nest 🐣 ####
