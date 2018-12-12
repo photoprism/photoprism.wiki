@@ -12,4 +12,4 @@ Lots of useful information provided by [Emmanuel Leroy](https://www.linkedin.com
 - https://gocv.io/ - GoCV gives access to the [OpenCV](https://opencv.org/) 4 computer vision library
 - https://github.com/davidsandberg/facenet - Face Recognition using Tensorflow (Python, not Go)
 
-**[[Back to Metadata|Metadata]]** - see also: [[Sidecar Files]]
+**[[Back to Metadata|Metadata]]** - see also: [[Sidecar Files]], [[Color Extraction]], [[Image Classification]]
