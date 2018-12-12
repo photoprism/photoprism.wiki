@@ -7,9 +7,9 @@ Lots of useful information provided by [Emmanuel Leroy](https://www.linkedin.com
 ## Links ##
 - https://cheppers.com/deploying-distributed-face-recognition-application-kubernetes - Deploying a distributed face-recognition application with Kubernetes
 - http://dlib.net/ - Machine learning library, good for face recognition
-- https://github.com/Kagami/go-face - implements face recognition for Go using dlib,
+- https://github.com/Kagami/go-face - implements face recognition for Go using [dlib](http://dlib.net/)
 - https://github.com/esimov/pigo - Pigo is a face detection library implemented in Go
-- https://gocv.io/ - GoCV gives access to the OpenCV 4 computer vision library.
+- https://gocv.io/ - GoCV gives access to the [OpenCV](https://opencv.org/) 4 computer vision library
 - https://github.com/davidsandberg/facenet - Face Recognition using Tensorflow (Python, not Go)
 
 **[[Back to Metadata|Metadata]]** - see also: [[Sidecar Files]]
