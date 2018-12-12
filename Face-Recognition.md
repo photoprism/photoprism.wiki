@@ -1,6 +1,6 @@
-Since we're linking against [[TensorFlow]] anyways and want to keep the number of dependencies small, we should investigate an approach similar to https://github.com/davidsandberg/facenet **instead of using dlib** (which is the more popular/standard way also used by [go-face](https://github.com/Kagami/go-face)).
+Since we're already linking against [[TensorFlow]] and want to keep the number of dependencies small, we should investigate alternative approaches in addition to the obvious solution to use dlib (which is the popular/standard way, see [go-face](https://github.com/Kagami/go-face)).
 
-Lots of useful information provided by Emmanuel Leroy can be found in [[Inbox]].
+Lots of useful information provided by [Emmanuel Leroy](https://www.linkedin.com/in/emmanuel-leroy-34b406/) can be found in [[Inbox]].
 
 ![](https://www.facefirst.com/wp-content/uploads/2017/01/AdobeStock_123607404-copy.jpeg)
 
@@ -10,5 +10,6 @@ Lots of useful information provided by Emmanuel Leroy can be found in [[Inbox]].
 - https://github.com/Kagami/go-face - implements face recognition for Go using dlib,
 - https://github.com/esimov/pigo - Pigo is a face detection library implemented in Go
 - https://gocv.io/ - GoCV gives access to the OpenCV 4 computer vision library.
+- https://github.com/davidsandberg/facenet - Face Recognition using Tensorflow (Python, not Go)
 
 **[[Back to Metadata|Metadata]]** - see also: [[Sidecar Files]]
