@@ -8,9 +8,11 @@ We do our best to mention everyone who contributes frequently or in a special wa
 
 | Name                 | Location           | GitHub           | Role                            |
 |:---------------------|:-------------------|:-----------------|:--------------------------------| 
-| [Michael Mayer](https://twitter.com/lastzero)        | Berlin, Germany    | @lastzero        | Maintainer, Developer           | 
+| [Michael Mayer](https://twitter.com/lastzero)        | Berlin, Germany    | @lastzero        | Maintainer | 
 | [Theresa Gresch](https://www.linkedin.com/in/theresa-gresch-886924103/)       | Berlin, Germany    | @graciousgrey    | Product Management              |
 | [Andrea Ceroni](https://scholar.google.com/citations?user=JHsQY5YAAAAJ&hl=en)        | Berlin, Germany    |                  | Scientific Adviser              | 
-| Gergely Brautigam    | Hungary            | @Skarlso         | Contributor / Developer         |
-| Philipp Knobel       | Germany            | @philnate        | Contributor / Developer         |
-| Carlos Vazquez       |                    | @ScreamingTaco   | Contributor / Developer         |
+| Gergely Brautigam    | Hungary            | @Skarlso         | Contributor |
+| Philipp Knobel       | Germany            | @philnate        | Contributor |
+| Carlos Vazquez       |                    | @ScreamingTaco   | Contributor |
+| Matthias Loibl       | Berlin, Germany    | @metalmatze      | Contributor |
+| Robert Sprunk        | Berlin, Germany    | @Whisprin       | Contributor |
