@@ -9,11 +9,11 @@ We do our best to mention everyone who contributes frequently or in a special wa
 |:---------------------|:-------------------|:-----------------|:--------------------------------| 
 | [Michael Mayer](https://twitter.com/lastzero)        | Berlin, Germany    | @lastzero        | Maintainer | 
 | [Theresa Gresch](https://www.linkedin.com/in/theresa-gresch-886924103/)       | Berlin, Germany    | @graciousgrey    | Product Management              |
-| [Andrea Ceroni](https://scholar.google.com/citations?user=JHsQY5YAAAAJ&hl=en)        | Berlin, Germany    |                  | Scientific Adviser              | 
+| [Andrea Ceroni](https://scholar.google.com/citations?user=JHsQY5YAAAAJ&hl=en)        | Berlin, Germany    |                  | Matthias Loibl       | Berlin, Germany    | @metalmatze      | Contributor |
+| Robert Sprunk        | Berlin, Germany    | @Whisprin       | Contributor |
+| Scientific Adviser              | 
 | Gergely Brautigam    | Hungary            | @Skarlso         | Contributor |
 | Philipp Knobel       | Germany            | @philnate        | Contributor |
 | Carlos Vazquez       |                    | @ScreamingTaco   | Contributor |
-| Matthias Loibl       | Berlin, Germany    | @metalmatze      | Contributor |
-| Robert Sprunk        | Berlin, Germany    | @Whisprin       | Contributor |
 
 See also [[Meetups]], [[Love]], [[Open Source]] and [Developers Mailing List](https://groups.google.com/a/photoprism.org/forum/#!forum/developers)
