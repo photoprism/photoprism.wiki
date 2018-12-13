@@ -1,5 +1,4 @@
-## Meetups ##
-Our first (micro-)meetup in Berlin took place on November 26, 2018. We would like to organize at least one more meetup this year: https://groups.google.com/a/photoprism.org/forum/#!topic/developers/goDP5yRt7xY
+Want to meet the team? Join one of our [[Meetups]] in Berlin.
 
 ## Contributors ##
 If you plan to contribute or already did so, please write down your name, location, username and what you are doing. It helps to keep track of everyone 👍 
@@ -16,3 +15,5 @@ We do our best to mention everyone who contributes frequently or in a special wa
 | Carlos Vazquez       |                    | @ScreamingTaco   | Contributor |
 | Matthias Loibl       | Berlin, Germany    | @metalmatze      | Contributor |
 | Robert Sprunk        | Berlin, Germany    | @Whisprin       | Contributor |
+
+See also [[Meetups]], [[Love]], [[Open Source]] and [Developers Mailing List](https://groups.google.com/a/photoprism.org/forum/#!forum/developers)
