@@ -15,6 +15,10 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
   + [[Pull Requests]] - how to submit code or documentation
   + [[Code Quality]] - what quality means to us and how we measure it
   + [[Documentation]] - godoc and docs.photoprism.org
++ [[Community]] - the people behind the code
+  + [[Love]] - what users love about this project
+  + [[Open Source]] - why this has to be free software and related links
+  + [[Meetups]] - you're welcome to join our regular meetings in Berlin
 + [[Distribution]] - pre-built binaries for production / end users
   + [[Security]] - finding and avoiding vulnerabilities
   + [[Privacy]] - data protection, privacy and the cloud
@@ -52,12 +56,9 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
 + [[Ideas]] - collection of links, ideas and feedback
   + [[Inbox]] - clipboard for unsorted correspondence
   + [[Related]] - related / similar apps and services
-  + [[Love]] - what users love about this project
   + [[Concerns]] - list of user concerns
   + [[Research]] - list of research papers and projects
-+ [[Open Source]] - why this has to be free software and related links
 + [[Glossary]] - definition of terms and acronyms
-+ [[Community]] - list of contributors 
 + [[FAQ]] - frequently asked questions
 
 ### Mailing List ###
