@@ -8,7 +8,7 @@ We are sure we can do better with only a fraction of the budget. [[Simplicity|De
 Our strategy includes finding a sustainable way of covering our costs e.g. by selling optional services or receiving regular donations. Please visit our new [Patreon](https://www.patreon.com/photoprism) page or [reach out](mailto:hello@photoprism.org) to us if you work for an organization that would like to [sponsor our project](https://github.com/photoprism/photoprism/blob/develop/SPONSORS.md).
 Your support is highly appreciated and will have significant impact on our progress.
 
-Grants and donations will be used for organizing meetups, visiting conferences, buying test devices, offering perks for contributions, and covering our cost of living.
+Grants and donations will be used for organizing [[meetups]], running our servers, visiting conferences, buying test devices, offering perks for contributions, and covering our cost of living.
 
 - [How GitLab makes money](https://about.gitlab.com/2018/11/09/monetizing-and-being-open-source/) and why donations don't work 
 - [GoFundMe](https://www.gofundme.com/) offers free fundraising for the people and causes you care about
