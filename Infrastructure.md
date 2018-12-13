@@ -1,12 +1,18 @@
-## Existing sites & services ##
-- Homepage: https://photoprism.org/ ([source](https://github.com/photoprism/photoprism.github.io))
-- User Guide: https://docs.photoprism.org/en/latest/team/ ([source](https://github.com/photoprism/photoprism-docs))
+## Domains & Services ##
+- [photoprism.org](https://photoprism.org/): Homepage, currently a single landing page ([source](https://github.com/photoprism/photoprism.github.io))
+- [docs.photoprism.org](https://docs.photoprism.org/en/latest/): User Guide  ([source](https://github.com/photoprism/photoprism-docs))
+- [demo.photoprism.org](https://demo.photoprism.org/): A public demo of our software (mostly read-only)
+- [dl.photoprism.org](https://dl.photoprism.org/): Download server for large files and other project related assets like slides
+
+## External Services ##
 - Travis CI: https://travis-ci.org/photoprism/photoprism
+- Codecov: https://codecov.io/gh/photoprism/photoprism
+- Go Report Card: https://goreportcard.com/report/github.com/photoprism/photoprism
+- Codacy: https://app.codacy.com/project/lastzero/photoprism/dashboard
+- Docker: Hub https://hub.docker.com/u/photoprism/
 
 ## Ideas for later ##
 - `chat`: Install Mattermost, an open source Slack-alternative written in Golang and React
-- `demo`: PhotoPrism demo (it should not be possible to change/edit data or the container needs a reset every once in a while)
-- `download`: Download server for large files, like example RAW images
 - `api`: API endpoint for the Web site and other clients
 - `blog`: A blog containing posts about photography, golang and machine learning
 - `album`: Can be used for hosting albums of users (with auto expiration)
