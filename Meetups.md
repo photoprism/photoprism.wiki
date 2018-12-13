@@ -1,7 +1,7 @@
 As many contributors are based in Berlin, we started to organize meetups to meet in person, discuss our ideas, and bring the project forward. Everyone is welcome to join us!
 
 ## Next Meetup ##
-The next meetup will be in January. Watch our developers mailing list for details. We're going to send a link to find a date.
+The next meetup will be in January. Watch our [developers mailing list](https://groups.google.com/a/photoprism.org/forum/#!forum/developers) for details. We're going to send a link to find a date.
 
 ## Past Meetups ##
 
