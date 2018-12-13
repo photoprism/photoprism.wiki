@@ -11,6 +11,9 @@ Our first (micro-)meetup was joined by Robert Sprunk, Theresa Gresch and Michael
 ### December 12, 2018: Meetup #2 ###
 Our 2nd meetup was joined by Andrea Ceroni, Matthias Loibl, Robert Sprunk, Theresa Gresch and Michael Mayer. Andrea Ceroni and Matthias Loibl introduced us to their work, see [invitation](https://groups.google.com/a/photoprism.org/forum/#!topic/developers/ExgZkK8AMwU) and [meeting notes](https://groups.google.com/a/photoprism.org/forum/#!topic/developers/nAVsBPBHj2g) for details.
 
+## Location ##
+We currently meet at our place in Berlin-Steglitz: Michael Mayer, Zimmermannstr. 37, 12163 Berlin ([Google Maps](https://goo.gl/maps/XdLa26LawF72)). The next subway station is U9 Schloßstrasse, just 2 minutes to walk. 
+
 ![](https://pbs.twimg.com/media/DuS6r6eWoAAIvhZ.jpg)
 
 ---
