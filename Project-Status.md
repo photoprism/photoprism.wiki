@@ -15,17 +15,21 @@
 - We've spent a significant amount of time presenting PhotoPrism to potential contributors and sponsors. While we love coding, we felt this is important too. [Feedback](mailto:hello@photoprism.org) on the [slides we created](https://dl.photoprism.org/slides/PhotoPrism.pdf) is welcome!
 - We've set up a public demo at [demo.photoprism.org](https://demo.photoprism.org), see [#69](https://github.com/photoprism/photoprism/issues/69).
 - Samples, slides and fixtures can be downloaded from [dl.photoprism.org](https://dl.photoprism.org/). You are welcome to send RAW and JPEG samples from your favorite camera.
+- Our [[2nd Meetup in Berlin|Meetups]] took take place on 12/12/2018.
 
 ## Current Activities ##
-- Our [2nd Meetup in Berlin](https://groups.google.com/a/photoprism.org/forum/#!topic/developers/ExgZkK8AMwU) will take place on 12/12/2018.
 - Complete test coverage and fast tests are critical before we can add new features. Sometimes life is black and white. Quality matters.
 - While we are doing this, there is time to get a better understanding of [XMP](https://github.com/photoprism/photoprism/issues/68) and [RAW to JPEG converters](https://github.com/photoprism/photoprism/issues/65). Help is welcome!
+- Everyone is invited to contribute sample image files for testing, see https://dl.photoprism.org/samples/
+- We're going to write a blog post for Gopher Academy. What do you like about PhotoPrism? What would be good topics / tech / code for this blog? Maybe we can find more contributors this way. See https://gopheracademy.com/
+- How can we encourage more source code contributions? Ideally also for "boring" tasks like adding tests or larger issues that take more time to complete? How do other projects handle this? Please share your ideas & experience on our [developers mailing list](https://groups.google.com/a/photoprism.org/forum/#!forum/developers).
+- Any help with reaching out to companies and related projects is highly appreciated. You are welcome to use our slides for this: https://dl.photoprism.org/slides/PhotoPrism.pdf 
 
 ## Next Steps ##
+- Matthias Loibl suggested specific refactoring tasks. Let's keep an eye on this! Great input. As already explained in comments to related issues, we should have more test coverage first. Refactoring will be easy then. While a solid package structure is very important, we also don't need beautiful code that doesn't work: https://github.com/photoprism/photoprism/wiki/Code-Quality
 - A read-only mode must be implemented for demo purposes and those who want to manage their files manually / using other photo management tools, see [#56](https://github.com/photoprism/photoprism/issues/56).
-- Publish a public demo, see [#69](https://github.com/photoprism/photoprism/issues/69).
 - We want to replace MySQL with an embedded database like sqlite in order to [[distribute|Distribution]] our app as a single binary, see [#60](https://github.com/photoprism/photoprism/issues/60).
 
-## Links ##
-- [Current list of issues for our MVP milestone](https://github.com/photoprism/photoprism/milestone/1) (first release)
-- [Recently updated issues](https://github.com/photoprism/photoprism/issues?utf8=%E2%9C%93&q=is%3Aissue+sort%3Aupdated-desc+) (open and closed)
+---
+
+See also [MVP Milestone](https://github.com/photoprism/photoprism/milestone/1), [Recently Updated Issues](https://github.com/photoprism/photoprism/issues?utf8=%E2%9C%93&q=is%3Aissue+sort%3Aupdated-desc+), [[Community]], [[Meetups]] and [[Open Source]]
