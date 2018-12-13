@@ -11,6 +11,8 @@ Our first (micro-)meetup was joined by Robert Sprunk, Theresa Gresch and Michael
 ### December 12, 2018: Meetup #2 ###
 Our 2nd meetup was joined by Andrea Ceroni, Matthias Loibl, Robert Sprunk, Theresa Gresch and Michael Mayer. Andrea Ceroni and Matthias Loibl introduced us to their work, see [invitation](https://groups.google.com/a/photoprism.org/forum/#!topic/developers/ExgZkK8AMwU) and [meeting notes](https://groups.google.com/a/photoprism.org/forum/#!topic/developers/nAVsBPBHj2g) for details.
 
+![](https://pbs.twimg.com/media/DuS6r6eWoAAIvhZ.jpg)
+
 ---
 
 See also [[Community]], [[Love]], [[Open Source]] and [Developers Mailing List](https://groups.google.com/a/photoprism.org/forum/#!forum/developers)
