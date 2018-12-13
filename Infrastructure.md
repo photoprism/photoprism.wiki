@@ -11,7 +11,7 @@
 - Codacy: https://app.codacy.com/project/lastzero/photoprism/dashboard
 - Docker Hub: https://hub.docker.com/u/photoprism/
 
-## Ideas for later ##
+## Todo ##
 - `chat`: Install Mattermost, an open source Slack-alternative written in Golang and React
 - `api`: API endpoint for the Web site and other clients
 - `blog`: A blog containing posts about photography, golang and machine learning
