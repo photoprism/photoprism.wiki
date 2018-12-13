@@ -9,7 +9,7 @@
 - Codecov: https://codecov.io/gh/photoprism/photoprism
 - Go Report Card: https://goreportcard.com/report/github.com/photoprism/photoprism
 - Codacy: https://app.codacy.com/project/lastzero/photoprism/dashboard
-- Docker: Hub https://hub.docker.com/u/photoprism/
+- Docker Hub: https://hub.docker.com/u/photoprism/
 
 ## Ideas for later ##
 - `chat`: Install Mattermost, an open source Slack-alternative written in Golang and React
