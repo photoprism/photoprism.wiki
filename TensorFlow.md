@@ -8,6 +8,10 @@ The TensorFlow API for Go is well suited to loading existing models and executin
 
 It is not possible to statically link against the C library, but the [issue is known](https://github.com/tensorflow/tensorflow/issues/15563) and there might be a [fix later this year](https://github.com/bazelbuild/bazel/issues/1920). 
 
+## Vision ##
+
+Our long-term goal is to become an open platform for machine learning research based on real-world photo collections.
+
 ## Links ##
 - http://playground.tensorflow.org/ - Experiment with neural networks in your browser
 - http://jupyter.org/ - open-source web application for creating and sharing documents that contain live code
