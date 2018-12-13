@@ -28,4 +28,4 @@
 
 **Thank you ❤️**
 
-See also **[[Ideas]]**, **[[Inbox]]**, **[[Related]]**, **[[Concerns]]**, **[[Research]]** and **[[Privacy]]**.
+See also **[[Ideas]]**, **[[Community]]**, **[[Meetups]]**, **[[Open Source]]**, **[[Concerns]]**, **[[Research]]** and **[[Privacy]]**.
