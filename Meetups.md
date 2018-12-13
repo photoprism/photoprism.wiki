@@ -51,4 +51,4 @@ Please come back next year :)
 
 ---
 
-See also [[Meetups]], [[Love]], [[Open Source]] and [Developers Mailing List](https://groups.google.com/a/photoprism.org/forum/#!forum/developers)
+See also [[Community]], [[Love]], [[Open Source]] and [Developers Mailing List](https://groups.google.com/a/photoprism.org/forum/#!forum/developers)
