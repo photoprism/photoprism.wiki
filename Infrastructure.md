@@ -2,7 +2,7 @@
 - [photoprism.org](https://photoprism.org/): Homepage, currently a single landing page ([source](https://github.com/photoprism/photoprism.github.io))
 - [docs.photoprism.org](https://docs.photoprism.org/en/latest/): User Guide  ([source](https://github.com/photoprism/photoprism-docs))
 - [demo.photoprism.org](https://demo.photoprism.org/): A public demo of our software (mostly read-only)
-- [dl.photoprism.org](https://dl.photoprism.org/): Download server for large files and other project related assets like slides
+- [dl.photoprism.org](https://dl.photoprism.org/): Download server for image samples and other project related assets
 
 ## External Services ##
 - Travis CI: https://travis-ci.org/photoprism/photoprism
