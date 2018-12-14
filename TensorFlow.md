@@ -13,6 +13,7 @@ It is not possible to statically link against the C library, but the [issue is k
 Our long-term goal is to become an open platform for machine learning research based on real-world photo collections.
 
 ## Links ##
+- http://www.asimovinstitute.org/neural-network-zoo/ - types of neural networks explained
 - http://playground.tensorflow.org/ - Experiment with neural networks in your browser
 - http://jupyter.org/ - open-source web application for creating and sharing documents that contain live code
 - https://developers.google.com/machine-learning/crash-course/ - Machine Learning Crash Course with TensorFlow APIs
@@ -26,4 +27,6 @@ Our long-term goal is to become an open platform for machine learning research b
 - https://github.com/NanoNets/object-detection-sample-golang - NanoNets Object Detection API Example for Golang
 - https://hub.packtpub.com/object-detection-go-tensorflow/ - Implementing Object detection with Go using TensorFlow
 
-See also: **[[Technologies]]**, **[[Golang]]**, **[[Docker]]**, **[[Image Classification]]** and **[[Face Detection]]**
+---
+
+See also [[Technologies]], [[Golang]], [[Docker]], [[Image Classification]] and [[Face Recognition]]
