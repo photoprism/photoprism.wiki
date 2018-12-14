@@ -2,7 +2,7 @@
 <img src="https://farm5.staticflickr.com/4870/30944177807_8f5e131277_z_d.jpg" width="320" height="320" align="right" /> 
 The development of every commercial product is focused on monetization. We've [[built similar apps more than once|Mediencenter]] and every single time the constraints of working in a profit-oriented corporate environment were an impediment. 
 
-We are sure we can do better with only a fraction of the budget. [[Simplicity|Design]] can be very powerful. Go, the programming language we're using, is a great example. It is heavily influenced by the ideas of Niklaus Wirth.
+We are sure we can do better with only a fraction of the budget. [Simplicit can be very powerful.](https://dave.cheney.net/2015/03/08/simplicity-and-collaboration) Go, the programming language we're using, is a great example. It is heavily influenced by the ideas of Niklaus Wirth.
 
 ## Funding ##
 Our strategy includes finding a sustainable way of covering our costs e.g. by selling optional services or receiving regular donations. Please visit our new [Patreon](https://www.patreon.com/photoprism) page or [reach out](mailto:hello@photoprism.org) to us if you work for an organization that would like to [sponsor our project](https://github.com/photoprism/photoprism/blob/develop/SPONSORS.md).
