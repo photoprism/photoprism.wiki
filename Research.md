@@ -30,7 +30,7 @@ Proceedings of the IEEE International Conference on Computer Vision, ICCV'15, 20
 - F. Schroff, D. Kalenichenko, and J. Philbin. **Facenet: A unified embedding for face recognition and clustering**. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition, CVPR'15, 2015. [[LINK](https://arxiv.org/abs/1503.03832)]
 - C. Otto, D. Wang, and A. K. Jain. **Clustering millions of faces by identity**. IEEE Transactions on Pattern Analysis and Machine Intelligence, PAMI, 40(2), 2017. [[LINK](https://ieeexplore.ieee.org/document/7873333)]
 
-## Quality and Aesthetics
+## Image Quality and Aesthetics
 - S. Bosse, D. Maniry, K. Müller, T. Wiegand, and W. Samek. **Deep neural networks for no-reference and full-reference image quality assessment**. IEEE Transactions on Image Processing, 27(1), 206-219, 2018. [[LINK](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8063957)]
 - L. Kang, P. Ye, Y. Li, and D. Doermann. **Convolutional neural networks for no-reference image quality assessment**. In Proceedings of the IEEE conference on computer vision and pattern recognition, CVPR'14, 2014. [[LINK](https://www.cv-foundation.org/openaccess/content_cvpr_2014/papers/Kang_Convolutional_Neural_Networks_2014_CVPR_paper.pdf)]
 - S. Dhar, V. Ordonez, and T. Berg. **High level describable attributes for predicting aesthetics and interestingness**. In Proceedings of the 2011 IEEE Conference on Computer Vision and Pattern Recognition, CVPR '11, pp. 1657-1664, 2011. [[LINK](http://m.tamaraberg.com/papers/aesthetics_cvpr11.pdf)]
