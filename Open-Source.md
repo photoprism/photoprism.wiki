@@ -18,6 +18,7 @@ Grants and donations will be used for [[organizing meetups|meetups]], [[running 
 - [Spice Program](https://spiceprogram.org/) - An open source and social impact program sponsored by [Futurice](https://www.futurice.com/)
 - [A guide for researching ways of funding open source projects](https://github.com/ralphtheninja/open-funding)
 - [Sloan Foundation](https://sloan.org/programs/digital-technology/data-and-computational-research#grants) - Data & Computational Research Grants
+- [We need Sustainable Free and Open Source Communities](https://medium.com/sustainable-free-and-open-source-communities/we-need-sustainable-free-and-open-source-communities-edf92723d619) by Adam Jacob
 
 ## Maintaining, Contributing & Diversity ##
 - https://opensource.guide/best-practices/ - best Practices for Maintainers
