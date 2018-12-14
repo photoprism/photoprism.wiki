@@ -7,6 +7,7 @@ https://github.com/spf13/afero
 - [Postgres support? #47](https://github.com/photoprism/photoprism/issues/47)
 
 ## Links ##
+- [upper.io/db.v3](https://github.com/upper/db) - a productive data access layer for Go
 - [LevelDB](https://github.com/google/leveldb) - fast key-value storage library written at Google (written in Go)
 - [Bleve](http://blevesearch.com/) - full-text search and indexing for Go
 - [TiDB](https://pingcap.com) - a distributed HTAP database compatible with the MySQL protocol (written in Go)
