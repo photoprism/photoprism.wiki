@@ -1,4 +1,4 @@
-> Code quality has a practical impact on both your agility and the cost of development. You can’t change buggy code fast enough to be truly agile. Existing bugs can easily increase dev costs (and time) by 10x. You can't afford not to fix them. — <cite>[Allen Holub](https://twitter.com/allenholub/status/1073738216140791808)</cite>
+> Code quality has a practical impact on both your agility and the cost of development. You can’t change buggy code fast enough to be truly agile. Existing bugs can easily increase dev costs (and time) by 10x. You can't afford not to fix them.<br>— <cite>[Allen Holub](https://twitter.com/allenholub/status/1073738216140791808)</cite>
 
 ## Abstraction ##
 Don't abstract when you don't have to. Only causes pain, results in bloated code and fewer developers understand what is going on. Write tests instead so that you can safely [refactor](https://martinfowler.com/bliki/DefinitionOfRefactoring.html) when really needed.
@@ -11,7 +11,7 @@ While we expect this to be difficult when working with a distributed team and pu
 Remember: Ugly code is not a problem as long as there are tests, there are no security issues and you can easily refactor later. Nobody needs beautiful code that doesn't work.
 
 ## Going Fast ##
-> Feel free to think ahead, just don't code ahead. But also, don't feel the need to decide so many details ahead. Learn enough to get started and build only what you need. — <cite>[J. B. Rainsberger](https://twitter.com/jbrains/status/1064212803542818816)</cite>
+> Feel free to think ahead, just don't code ahead. But also, don't feel the need to decide so many details ahead. Learn enough to get started and build only what you need.<br>— <cite>[J. B. Rainsberger](https://twitter.com/jbrains/status/1064212803542818816)</cite>
 
 Remember: You have to go slow before you can go fast.
 
