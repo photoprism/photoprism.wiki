@@ -82,6 +82,11 @@ $ mv inception_v3.ckpt ${CHECKPOINT_DIR}
 $ rm inception_v3_2016_08_28.tar.gz
 ```
 
+## Types of neural networks ##
+
+![](http://www.asimovinstitute.org/wp-content/uploads/2016/09/neuralnetworks.png)
+Source: http://www.asimovinstitute.org/neural-network-zoo/
+
 ## Links ##
 - https://pjreddie.com/darknet/yolo/ - real time image detection
 - https://pjreddie.com/darknet/imagenet/ - using use Darknet to classify images
