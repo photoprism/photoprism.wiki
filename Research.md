@@ -1,5 +1,10 @@
 Links to related research projects and publications.
 
+## Slides ##
+
+[Personal Photo Management and Preservation](https://dl.photoprism.org/slides/Personal%20Photo%20Management%20and%20Preservation.pdf): An overview by Andrea Ceroni. Research performed at L3S research center for basic and applied Web Science in the context of the
+ForgetIT project.
+
 ## Personal Photo Selection ##
 - A. Ceroni, V. Solachidis, C. Niederée, O. Papadopoulou, N. Kanhabua, and V. Mezaris. **To Keep or not to Keep: An Expectation-oriented Photo Selection Method for Personal Photo Collections**. In Proceedings of the 5th ACM International Conference on Multimedia Retrieval, ICMR'15, 2015. [[LINK](http://l3s.de/~kanhabua/papers/ICMR2015_PersonalPhotoSelection.pdf)]
 - A. Ceroni. (2018) **Personal Photo Management and Preservation**. In: Mezaris V., Niederée C., Logie R. (eds) Personal Multimedia Preservation - Remembering or Forgetting Images and Videos. Springer, Berlin, Heidelberg. [[LINK](https://link.springer.com/chapter/10.1007/978-3-319-73465-1_8)]
