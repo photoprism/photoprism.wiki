@@ -18,9 +18,8 @@ Grants and donations will be used for [[organizing meetups|meetups]], [[running 
 - [Spice Program](https://spiceprogram.org/) - An open source and social impact program sponsored by [Futurice](https://www.futurice.com/)
 - [A guide for researching ways of funding open source projects](https://github.com/ralphtheninja/open-funding)
 - [Sloan Foundation](https://sloan.org/programs/digital-technology/data-and-computational-research#grants) - Data & Computational Research Grants
-- [sfosc.org](https://sfosc.org/) - Sustainable Free and Open Source Community
-- [We need Sustainable Free and Open Source Communities](https://medium.com/sustainable-free-and-open-source-communities/we-need-sustainable-free-and-open-source-communities-edf92723d619) by Adam Jacob
 - [Gradient Ventures](https://gradient.google/) - Investing in the future of AI
+- [OSS Captial](https://oss.capital/) - Open source software eats everything
 
 ## Maintaining, Contributing & Diversity ##
 - https://opensource.guide/best-practices/ - best Practices for Maintainers
@@ -29,6 +28,8 @@ Grants and donations will be used for [[organizing meetups|meetups]], [[running 
 - https://www.firsttimersonly.com/ - resources for first time contributors
 - https://nextcloud.com/include/ - supporting diversity in open source (Nextcloud)
 - https://opensourcediversity.org/ - diversity & inclusion in OSS communities
+- [sfosc.org](https://sfosc.org/) - Sustainable Free and Open Source Community
+- [We need Sustainable Free and Open Source Communities](https://medium.com/sustainable-free-and-open-source-communities/we-need-sustainable-free-and-open-source-communities-edf92723d619) by Adam Jacob
 
 ## Happiness ##
 - https://gopherize.me/ - Create your power animal
