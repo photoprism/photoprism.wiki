@@ -20,6 +20,7 @@ Grants and donations will be used for [[organizing meetups|meetups]], [[running 
 - [Sloan Foundation](https://sloan.org/programs/digital-technology/data-and-computational-research#grants) - Data & Computational Research Grants
 - [sfosc.org](https://sfosc.org/) - Sustainable Free and Open Source Community
 - [We need Sustainable Free and Open Source Communities](https://medium.com/sustainable-free-and-open-source-communities/we-need-sustainable-free-and-open-source-communities-edf92723d619) by Adam Jacob
+- [Gradient Ventures](https://gradient.google/) - Investing in the future of AI
 
 ## Maintaining, Contributing & Diversity ##
 - https://opensource.guide/best-practices/ - best Practices for Maintainers
