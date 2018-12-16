@@ -3,7 +3,7 @@ We use GitHub issues for managing [bugs](https://github.com/photoprism/photopris
 ### User Stories ###
 Start the description of new ideas and todos with a [user story](https://en.wikipedia.org/wiki/User_story) similar to this: 
 
-> As a [type of person] I'd like to be able to [do something] so that I can [get some result].
+<tt>As a [type of person] I'd like to be able to [do something] so that I can [get some result].</tt>
 
 That makes it easier for others to understand who wants what and why. It can take a lot of time to read between the lines otherwise.
 
@@ -14,6 +14,8 @@ Acceptance Criteria:
 - [ ] Button is visible on login page
 - [ ] Works in latest Firefox and Chrome
 ```
+
+> It is fundamentally the confusion between effectiveness and efficiency that stands between doing the right things and doing things right. There is surely nothing quite so useless as doing with great efficiency what should not be done at all.<br>— <cite>Peter Drucker</cite>
 
 ### Mailing List ###
 Please join our [developers mailing list](https://groups.google.com/a/photoprism.org/forum/#!forum/developers) to receive regular project updates, get in contact with other contributors and discuss your ideas. Don't be afraid to ask stupid questions.
