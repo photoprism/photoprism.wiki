@@ -2,7 +2,7 @@ Links to related research projects and publications.
 
 ## Slides ##
 
-[Personal Photo Management and Preservation](https://dl.photoprism.org/slides/Personal%20Photo%20Management%20and%20Preservation.pdf): An overview by Andrea Ceroni. Research performed at L3S research center for basic and applied Web Science in the context of the
+- [Personal Photo Management and Preservation](https://dl.photoprism.org/slides/Personal%20Photo%20Management%20and%20Preservation.pdf): An overview by Andrea Ceroni. Research performed at L3S research center for basic and applied Web Science in the context of the
 ForgetIT project.
 
 ## Personal Photo Selection ##
