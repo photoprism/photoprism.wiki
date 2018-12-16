@@ -2,7 +2,7 @@
 <img src="https://farm5.staticflickr.com/4870/30944177807_8f5e131277_z_d.jpg" width="320" height="320" align="right" /> 
 The development of every commercial product is focused on monetization. We've [[built similar apps more than once|Mediencenter]] and every single time the constraints of working in a profit-oriented corporate environment were an impediment. 
 
-We are sure we can do better with only a fraction of the budget. Simplicit - the art of maximizing the amount of work not done - can be very powerful. Go, the programming language we're using, is a [great example](https://dave.cheney.net/2015/03/08/simplicity-and-collaboration). It is heavily influenced by the ideas of Niklaus Wirth.
+We are sure we can do better with only a fraction of the budget. Simplicity - the art of maximizing the amount of work not done - can be very powerful. Go, the programming language we're using, is a [great example](https://dave.cheney.net/2015/03/08/simplicity-and-collaboration). It is heavily influenced by the ideas of Niklaus Wirth.
 
 > Simple, elegant solutions are more effective, but they are harder to find than complex ones, and they require more time, which we too often believe to be unaffordable.<br>— <cite>Niklaus Wirth, CACM, Feb. 1985</cite>
 
