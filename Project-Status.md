@@ -15,7 +15,8 @@
 - We've spent a significant amount of time presenting PhotoPrism to potential contributors and sponsors. While we love coding, we felt this is important too. [Feedback](mailto:hello@photoprism.org) on the [slides we created](https://dl.photoprism.org/slides/PhotoPrism.pdf) is welcome!
 - We've set up a public demo at [demo.photoprism.org](https://demo.photoprism.org), see [#69](https://github.com/photoprism/photoprism/issues/69).
 - Samples, slides and fixtures can be downloaded from [dl.photoprism.org](https://dl.photoprism.org/). You are welcome to send RAW and JPEG samples from your favorite camera.
-- Our [[2nd Meetup in Berlin|Meetups]] took take place on 12/12/2018.
+- Our [[2nd Meetup in Berlin|Meetups]] took place on 12/12/2018.
+- Published slides by Andrea Ceroni on [Personal Photo Management and Preservation](https://dl.photoprism.org/slides/Personal%20Photo%20Management%20and%20Preservation.pdf).
 
 ## Current Activities ##
 - Complete test coverage and fast tests are critical before we can add new features. Sometimes life is black and white. Quality matters.
