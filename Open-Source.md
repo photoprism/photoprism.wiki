@@ -12,6 +12,7 @@ Your support is highly appreciated and will have significant impact on our progr
 
 Grants and donations will be used for [[organizing meetups|meetups]], [[running our servers|Infrastructure]], visiting conferences, buying test devices, offering perks for contributions, and covering our cost of living.
 
+- [PhotoPrism](https://dl.photoprism.org/slides/PhotoPrism.pdf) pitch deck / executive summary
 - [How GitLab makes money](https://about.gitlab.com/2018/11/09/monetizing-and-being-open-source/) and why donations don't work 
 - [GoFundMe](https://www.gofundme.com/) offers free fundraising for the people and causes you care about
 - [GitHub Open Source Guide](https://opensource.guide/getting-paid/) - Getting paid for open-source work
