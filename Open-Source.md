@@ -25,6 +25,7 @@ Grants and donations will be used for [[organizing meetups|meetups]], [[running 
 - [OSS Captial](https://oss.capital/) - Open source software eats everything
 
 ## Maintaining, Contributing & Diversity ##
+- https://issuehunt.io/ - When your open source needs help from developers, IssueHunt has you covered.
 - https://opensource.guide/best-practices/ - best Practices for Maintainers
 - https://medium.com/@tomsoderlund/how-we-turned-github-issues-into-a-game-76128e24c0d0 - how we turned GitHub Issues into a game
 - https://astralapp.com/ - pulls down all of your starred repositories from GitHub, and allows you to organize them 
