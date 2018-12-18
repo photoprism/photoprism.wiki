@@ -39,6 +39,10 @@ Links to related projects, applications and services.
 - https://shoeboxapp.com/ - Automatically backup your photos with Shoebox and view them from your phone, tablet and computer
 - http://us.leica-camera.com/Photography/Leica-Fotos/Leica-Fotos - Leica Fotos App
 
+## Information Management ##
+- https://worldbrain.io/ - Full-text search for your browsing history & bookmarks. Open Source.
+- https://www.wallabag.it/ - Save web articles. Read them later. Read them anywhere. Starting at €3. Open Source.
+
 ## Tools ##
 - [Perkeep](https://perkeep.org/) - Lets you permanently keep your stuff, for life
 - [Pydio](https://pydio.com/) - a file sharing app powered by Go
