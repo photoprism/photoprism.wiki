@@ -37,6 +37,7 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
   + [[Converting RAW to JPEG]] - how to create jpegs from uncompressed images
   + [[High Efficiency Image File Format]] - HEIF is a new file format for images
   + [[Thumbnails]] - low resolution versions of originals for viewing and sharing
+  + [[Samples]] - we  still need samples for the most common cameras
 + [[Metadata]] - embedded, in sidecar files or computed via machine learning
   + [[Geocoding]] - OpenStreetMap and Google Maps
   + [[Color Extraction]] - what colors are dominant and relevant
