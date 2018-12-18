@@ -1,5 +1,10 @@
 It is our goal to distribute the final application as a pre-compiled single binary for Linux (Intel & ARM 64), Mac OS X (Intel) and Windows (Intel). No microservices. A single distributed binary!
-<img src="https://pbs.twimg.com/media/DsKGC43X4AAQbWr.jpg" width="330" align="right" />
+
+## External Dependencies ##
+
+Key to this endeavour is that we stick with TensorFlow as our only external library dependency. While it is currently [not available](https://github.com/tensorflow/tensorflow/issues/15563) in a statically linkable version, we can build it ourselves or [wait until next year](https://github.com/bazelbuild/bazel/issues/1920).
+
+A built-in [TiDB](https://github.com/pingcap/tidb) server (MySQL compatible) is our default database. Advanced users can run a separate TiDB or MySQL server.
 
 ## Build and test production images for Docker ##
 
@@ -16,10 +21,6 @@ To stop and remove it:
 ```
 docker rm -f photoprism
 ```
-
-## External Dependencies ##
-
-Key to this endeavour is that we stick with TensorFlow as our only external library dependency. While it is currently [not available](https://github.com/tensorflow/tensorflow/issues/15563) in a statically linkable version, we can build it ourselves or [wait until next year](https://github.com/bazelbuild/bazel/issues/1920).
 
 ## PhotoPrism running on a $99 Pinebook ##
 
