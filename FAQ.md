@@ -6,6 +6,10 @@ When it's done in good quality. You can expect a release in the first half of 20
 
 We welcome contributions of any kind including bug reports, pull requests, ideas, testing, writing documentation, tutorials and blog posts. You'll find more information in our [contribution guide](https://docs.photoprism.org/en/latest/contribute/).
 
+Organizations, who would like to support our work, can conveniently [donate via PayPal](https://www.paypal.me/photoprism), [become a sponsor on Patreon](https://www.patreon.com/photoprism) or [get in touch with us](mailto:hello@photoprism.org) to discuss further details.
+See [SPONSORS.md
+](https://github.com/photoprism/photoprism/blob/develop/SPONSORS.md) for details. Thank you very much! <3
+
 ### Why are you doing this? Isn't there enough photo software out there? ###
 
 Actually, we didn't find an app that has good enough quality and that can be hosted at home or on a private server. Also this project is for experimenting with new ways in product development and to dive into machine learning. If you use a commercial product, you usually can't improve it and you have to stick with what you get. See [Team](https://docs.photoprism.org/en/latest/team/).
