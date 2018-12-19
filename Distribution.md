@@ -4,7 +4,11 @@ It is our goal to distribute the final application as a pre-compiled single bina
 
 Key to this endeavour is that we stick with TensorFlow as our only external library dependency. While it is currently [not available](https://github.com/tensorflow/tensorflow/issues/15563) in a statically linkable version, we can build it ourselves or [wait until next year](https://github.com/bazelbuild/bazel/issues/1920).
 
-A built-in [TiDB](https://github.com/pingcap/tidb) server (MySQL compatible) is our default database. Advanced users can run a separate TiDB or MySQL server.
+=> [Link statically against TensorFlow C library #83](https://github.com/photoprism/photoprism/issues/83)
+
+A built-in [TiDB](https://github.com/pingcap/tidb) server (MySQL compatible) is our default database. Advanced users can run a separate TiDB or MySQL server. 
+
+=> [Use TiDB instead of MySQL as default database #60](https://github.com/photoprism/photoprism/issues/60)
 
 ## Build and test production images for Docker ##
 
