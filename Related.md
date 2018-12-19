@@ -42,6 +42,7 @@ Links to related projects, applications and services.
 ## Information Management ##
 - https://worldbrain.io/ - Full-text search for your browsing history & bookmarks. Open Source.
 - https://www.wallabag.it/ - Save web articles. Read them later. Read them anywhere. Starting at €3. Open Source.
+- https://boostnote.io/ - An open-source markdown editor for Mac, Windows and Linux 
 
 ## Tools ##
 - [Perkeep](https://perkeep.org/) - Lets you permanently keep your stuff, for life
