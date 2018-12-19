@@ -17,7 +17,7 @@
 - Samples, slides and fixtures can be downloaded from [dl.photoprism.org](https://dl.photoprism.org/). You are welcome to send RAW and JPEG samples from your favorite camera.
 - Our [[2nd Meetup in Berlin|Meetups]] took place on 12/12/2018.
 - Published slides by Andrea Ceroni on [Personal Photo Management and Preservation](https://dl.photoprism.org/slides/Personal%20Photo%20Management%20and%20Preservation.pdf).
-- [Replaced MySQL with TiDB](https://github.com/photoprism/photoprism/issues/60) as default database. Our updated demo already uses it: https://demo.photoprism.org/
+- [Replaced MySQL with TiDB](https://github.com/photoprism/photoprism/issues/60) as default database. Our [updated demo](https://github.com/photoprism/photoprism/issues/80) already uses it: https://demo.photoprism.org/
 - Some of [our issues](https://github.com/photoprism/photoprism/issues) are now listed at [IssueHunt](https://issuehunt.io/repos/119160553). Get paid for doing open-source work! We received the first $80 as donation, so don't be shy and give it a try.
 
 ## Current Activities ##
