@@ -19,6 +19,8 @@ See [docs](https://golang.org/pkg/testing/#hdr-Subtests_and_Sub_benchmarks) for 
 
 Go comes with a cool testing framework, it allows you to write test code using the same language, without needing to learn any library or test engine. [Go advanced testing tips & tricks](https://medium.com/@povilasve/go-advanced-tips-tricks-a872503ac859) contains a lot of useful information. We only import [testify/assert](https://github.com/stretchr/testify/tree/master/assert) to save a few lines for common assertions.
 
+Todo: Use a SQL mock driver to test database interactions, for example https://github.com/DATA-DOG/go-sqlmock.
+
 ## Slow Tests ##
 Slowly running tests are annoying and a good excuse not to run tests after each change. A nice solution to this problem is to move them to `*_slow_test.go` and add a build tag at the beginning of each file. For example:
 
