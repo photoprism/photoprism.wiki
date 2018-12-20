@@ -14,7 +14,7 @@ Issues should therefore contain a list of acceptance criteria that clearly defin
 ```
 Acceptance Criteria:
 - [ ] "Log In" button MUST be visible on /login page
-- [ ] "Log In" button MAY be disabled, if password field is empty
+- [ ] "Log In" button MAY be disabled if password field is empty
 - [ ] Page SHOULD use existing Vuetify components
 - [ ] Login MUST work in latest Firefox, Safari and Chrome
 ```
