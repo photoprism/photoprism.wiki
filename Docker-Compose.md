@@ -1,5 +1,4 @@
-To simplify running PhotoPrism on servers, you may prefer to use [Docker Compose](https://docs.docker.com/compose/),
-a tool for defining and running multi-container Docker applications.
+To simplify running PhotoPrism on a server, you may prefer to use [Docker Compose](https://docs.docker.com/compose/) - a tool for defining and running multi-container Docker applications.
 
 ### Step 1: Configure ###
 
