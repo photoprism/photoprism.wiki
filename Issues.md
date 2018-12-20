@@ -7,15 +7,16 @@ Start the description of new ideas and todos with a [user story](https://en.wiki
 
 <tt>As a [type of person] I'd like to be able to [do something] so that I can [get some result].</tt>
 
-That makes it easier for others to understand who wants what and why. It can take a lot of time to read between the lines otherwise.
+That makes it easier for others to understand who wants what and why. It can take a lot of time to read between the lines otherwise. It takes even more time if the wrong thing gets implemented.
 
-Issues should also contain a list of acceptance criteria that clearly define when a story is done so that it can be tested and doesn't stay open forever. Use MAY, SHOULD and MUST as keywords to indicate priorities. This [Markdown](https://help.github.com/articles/basic-writing-and-formatting-syntax/) example renders with [clickable checkboxes](https://help.github.com/articles/about-task-lists/):
+Issues must therefore contain a list of acceptance criteria that clearly define when a story is done so that it can be tested and doesn't stay open forever. Use MAY, SHOULD and MUST as keywords to indicate priorities. This [Markdown](https://help.github.com/articles/basic-writing-and-formatting-syntax/) example renders with [clickable checkboxes](https://help.github.com/articles/about-task-lists/):
 
 ```
 Acceptance Criteria:
-- [ ] Button MUST be visible on login page
-- [ ] MUST work in latest Firefox, Safari and Chrome
-- [ ] SHOULD use existing Vuetify component
+- [ ] "Log In" button MUST be visible on /login page
+- [ ] "Log In" button MAY be disabled, if password field is empty
+- [ ] Page SHOULD use existing Vuetify components
+- [ ] Login MUST work in latest Firefox, Safari and Chrome
 ```
 
 > It is fundamentally the confusion between effectiveness and efficiency that stands between doing the right things and doing things right. There is surely nothing quite so useless as doing with great efficiency what should not be done at all.<br>— <cite>Peter Drucker</cite>
