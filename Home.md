@@ -20,6 +20,7 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
   + [[Open Source]] - why this has to be free software and related links
   + [[Meetups]] - you're welcome to join our regular meetings in Berlin
 + [[Distribution]] - pre-built binaries for production / end users
+  + [[Docker Compose]] - for running our container image on servers
   + [[Security]] - finding and avoiding vulnerabilities
   + [[Privacy]] - data protection, privacy and the cloud
 + [[Frontend]] - high-level overview, libraries and frameworks
