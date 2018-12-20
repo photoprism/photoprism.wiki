@@ -7,7 +7,7 @@ Download the config file [docker-compose.yml](https://raw.githubusercontent.com/
 
 By default, a folder named `Photos` in your home directory will be used to store all images. You don't need to create it.
 
-PhotoPrism will also create the following sub-directories in your `Photos` folder: `Import`, `Export` and `Originals`. Copy photos to `Import`, not directly to `Originals`, if you want them to be moved and indexed in order to remove duplicates.
+PhotoPrism will also create the following sub-directories in your `Photos` folder: `Import`, `Export` and `Originals`. Copy photos to `Import` and import them from there, if you want to avoid duplicates.
 Files that can not be imported - like videos - will stay in the `Import` directory, nothing gets lost.
 
 If you prefer to use different directory names, you can change them in `docker-compose.yml`. See inline comments for instructions.
