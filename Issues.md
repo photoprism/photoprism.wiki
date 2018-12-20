@@ -9,7 +9,7 @@ Start the description of new ideas and todos with a [user story](https://en.wiki
 
 That makes it easier for others to understand who wants what and why. It can take a lot of time to read between the lines otherwise. It takes even more time if the wrong thing gets done.
 
-Issues must therefore contain a list of acceptance criteria that clearly define when a story is done so that it can be properly implemented and tested. Use MAY, SHOULD and MUST as keywords to indicate priorities. This [Markdown](https://help.github.com/articles/basic-writing-and-formatting-syntax/) example renders with [clickable checkboxes](https://help.github.com/articles/about-task-lists/):
+Issues should therefore contain a list of acceptance criteria that clearly define when a story is done so that it can be properly implemented and tested. Use MAY, SHOULD and MUST as keywords to indicate priorities. This [Markdown](https://help.github.com/articles/basic-writing-and-formatting-syntax/) example renders with [clickable checkboxes](https://help.github.com/articles/about-task-lists/):
 
 ```
 Acceptance Criteria:
