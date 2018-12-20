@@ -1,5 +1,7 @@
 We use GitHub issues for managing [bugs](https://github.com/photoprism/photoprism/labels/bug), [ideas](https://github.com/photoprism/photoprism/labels/idea), [todos](https://github.com/photoprism/photoprism/labels/todo) and [epics](https://github.com/photoprism/photoprism/labels/epic) (collection of todos). There is no Kanban or Scrum board, simply pick a todo you would like to work on and tell us about it. Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) / [easy](https://github.com/photoprism/photoprism/issues?q=is%3Aissue+is%3Aopen+label%3Aeasy) can be good (first) contributions. We also maintain a couple of pages for collecting more general ideas and feedback: [[Ideas]], [[Inbox]], [[Related]], [[Love]], [[Concerns]], [[Research]] and [[Privacy]].
 
+You'll get a small reward for working on sponsored issues labeled [IssueHunt](https://github.com/photoprism/photoprism/labels/IssueHunt), see [issuehunt.io](https://issuehunt.io/repos/119160553).
+
 ### User Stories ###
 Start the description of new ideas and todos with a [user story](https://en.wikipedia.org/wiki/User_story) similar to this: 
 
@@ -7,12 +9,13 @@ Start the description of new ideas and todos with a [user story](https://en.wiki
 
 That makes it easier for others to understand who wants what and why. It can take a lot of time to read between the lines otherwise.
 
-Issues should also contain a list of acceptance criteria that clearly define when a story is done so that it can be tested and doesn't stay open forever. This [Markdown](https://help.github.com/articles/basic-writing-and-formatting-syntax/) example renders with [clickable checkboxes](https://help.github.com/articles/about-task-lists/):
+Issues should also contain a list of acceptance criteria that clearly define when a story is done so that it can be tested and doesn't stay open forever. Use MAY, SHOULD and MUST as keywords to indicate priorities. This [Markdown](https://help.github.com/articles/basic-writing-and-formatting-syntax/) example renders with [clickable checkboxes](https://help.github.com/articles/about-task-lists/):
 
 ```
 Acceptance Criteria:
-- [ ] Button is visible on login page
-- [ ] Works in latest Firefox and Chrome
+- [ ] Button MUST be visible on login page
+- [ ] MUST work in latest Firefox, Safari and Chrome
+- [ ] SHOULD use existing Vuetify component
 ```
 
 > It is fundamentally the confusion between effectiveness and efficiency that stands between doing the right things and doing things right. There is surely nothing quite so useless as doing with great efficiency what should not be done at all.<br>— <cite>Peter Drucker</cite>
