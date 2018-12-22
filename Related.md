@@ -28,6 +28,7 @@ Links to related projects, applications and services.
 - https://www.pixxio-bildverwaltung.de/ - professional media asset management
 
 ## Public Cloud ##
+- [[Mediencenter]] - cloud service provided by the largest telecommunications provider in Europe
 - https://www.flickr.com/ - Flickr
 - https://photos.google.com/ - Google Photos
 - https://www.magentacloud.de/ - Deutsche Telekom (for Germany)
