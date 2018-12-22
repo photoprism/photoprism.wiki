@@ -24,5 +24,7 @@ The full list of dependencies can be found in `frontend/package.json`. You need 
 - https://seregpie.github.io/VueWordCloud/ - Word cloud for VueJS
 - https://github.com/snorpey/jpg-glitch - JPEG Glitch lib for JS
 - https://stylable.io/ - scopes styles to components so they don’t “leak” and clash with other styles (not sure if this is of any use for us)
+- [Building the Google Photos Web UI](https://medium.com/google-design/google-photos-45b714dfbed1) - Antin Harasymiv on Medium
+- [Progressive Image Grid](https://github.com/schlosser/pig.js) - arrange images in a responsive, progressive-loading grid managed in JavaScript, see [#85](https://github.com/photoprism/photoprism/issues/85)
 
 Next: **[[Screenshots]]**
