@@ -12,6 +12,8 @@ A built-in [TiDB](https://github.com/pingcap/tidb) server (MySQL compatible) is 
 
 We also need to compile static assets like JS and CSS files into our binary. This should be easy as there are existing libraries for that.
 
+⇨ https://github.com/gin-gonic/gin#build-a-single-binary-with-templates
+
 ## Build and test production images for Docker ##
 
 ```
