@@ -10,6 +10,8 @@ A built-in [TiDB](https://github.com/pingcap/tidb) server (MySQL compatible) is 
 
 ⇨ [Use TiDB instead of MySQL as default database #60](https://github.com/photoprism/photoprism/issues/60)
 
+We also need to compile static assets like JS and CSS files into our binary. This should be easy as there are existing libraries for that.
+
 ## Build and test production images for Docker ##
 
 ```
