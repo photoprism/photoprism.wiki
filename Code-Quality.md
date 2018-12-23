@@ -1,6 +1,9 @@
 > Code quality has a practical impact on both your agility and the cost of development. You can’t change buggy code fast enough to be truly agile. Existing bugs can easily increase dev costs (and time) by 10x. You can't afford not to fix them.<br>— <cite>[Allen Holub](https://twitter.com/allenholub/status/1073738216140791808)</cite>
 
 ## Abstraction ##
+
+> Premature optimization is the root of all evil.<br>— <cite>DonaldKnuth</cite>
+
 Don't abstract when you don't have to. Often causes pain, results in bloated code and fewer developers understand what is going on. Write tests instead so that you can safely [refactor](https://martinfowler.com/bliki/DefinitionOfRefactoring.html) when really needed.
 
 Remember: Duplication is far cheaper than the wrong abstraction.
