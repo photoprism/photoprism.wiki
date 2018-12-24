@@ -27,6 +27,8 @@ Our long-term strategy includes finding a sustainable way of covering our costs 
 - [OSS Captial](https://oss.capital/) - Open source software eats everything
 
 ## Maintaining, Contributing & Diversity ##
+> In any process, obsessing about the wait times will yield greater improvements than practically anything else, for longer than you might think. Automation, simplification, etc. are implementation details of that obsession.<br>— <cite>Dan North</cite>
+
 - https://issuehunt.io/ - When your open source needs help from developers, IssueHunt has you covered.
 - https://opensource.guide/best-practices/ - best Practices for Maintainers
 - https://medium.com/@tomsoderlund/how-we-turned-github-issues-into-a-game-76128e24c0d0 - how we turned GitHub Issues into a game
