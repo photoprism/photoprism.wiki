@@ -1,3 +1,5 @@
+### We strive to build an application that embraces simplicity and avoids unexpected behavior. It must be able to run on a wide range of devices. Its user interface must be easy to use for everyone. ###
+
 > Design is a funny word. Some people think design means how it looks. But of course, if you dig deeper, it's really how it works.<br />
 > — Steve Jobs
 
@@ -6,8 +8,6 @@
 
 > Any fool can make something complicated. It takes a genius to make it simple.<br />
 > — Woody Guthrie
-
-We strive to build an application that can be used and understood by everyone. We want it to be pleasant to the eye and powerful enough for (semi-)professional users. Every component embraces [simplicity](https://dave.cheney.net/2015/03/08/simplicity-and-collaboration) and avoids unexpected behavior.
 
 ## Links ##
 - [[Screenshots]] - development of our user interface in time lapse ⏱
