@@ -1,13 +1,10 @@
 ### We strive to build an application that embraces simplicity and avoids unexpected behavior. It must be able to run on a wide range of devices. Its user interface must be easy to use for everyone. ###
 
-> Design is a funny word. Some people think design means how it looks. But of course, if you dig deeper, it's really how it works.<br />
-> — Steve Jobs
+> Design is a funny word. Some people think design means how it looks. But of course, if you dig deeper, it's really how it works.<br />— <cite>Steve Jobs</cite>
 
-> Choice is the enemy of productivity. Put another way, if your solution does everything, and has no opinions about anything, then it solves nothing.<br />
-> — Asim Aslam
+> Choice is the enemy of productivity. Put another way, if your solution does everything, and has no opinions about anything, then it solves nothing.<br />— <cite>Asim Aslam</cite>
 
-> Any fool can make something complicated. It takes a genius to make it simple.<br />
-> — Woody Guthrie
+> Any fool can make something complicated. It takes a genius to make it simple.<br />— <cite>Woody Guthrie</cite>
 
 ## Links ##
 - [[Screenshots]] - development of our user interface in time lapse ⏱
