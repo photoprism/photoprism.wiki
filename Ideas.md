@@ -1,5 +1,7 @@
 Collection of general links, ideas and feedback. Only keep what is relevant. 
 
+> In any process, obsessing about the wait times will yield greater improvements than practically anything else, for longer than you might think. Automation, simplification, etc. are implementation details of that obsession.<br>— <cite>Dan North</cite>
+
 ## Categories ##
 + [[Inbox]] - clipboard for unsorted correspondence
 + [[Related]] - related / similar apps and services
