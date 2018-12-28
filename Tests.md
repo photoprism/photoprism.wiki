@@ -39,6 +39,23 @@ go test -tags=slow
 
 While unit tests should always be fast in general, our code needs to be tested with real image data. That makes it slow, especially when testing the same function with different file formats like JPEG and RAW.
 
+Slow tests and benchmarks can also be skipped using the `-short` flag:
+
+```go
+func TestTimeConsuming(t *testing.T) {
+    if testing.Short() {
+        t.Skip("skipping test in short mode.")
+    }
+    ...
+}
+```
+
+To execute:
+
+```
+go test -short
+```
+
 ## Acceptance Tests ##
 
 User interface tests should be implemented using JavaScript (or whatever it is built with), so that frontend developers are able to run and write them without learning Go, see [#59](https://github.com/photoprism/photoprism/issues/59). Potential test libraries: 
