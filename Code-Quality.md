@@ -16,7 +16,7 @@ Remember: Ugly code is not a problem as long as there are tests, there are no se
 ## Going Fast ##
 > Feel free to think ahead, just don't code ahead. But also, don't feel the need to decide so many details ahead. Learn enough to get started and build only what you need.<br>— <cite>[J. B. Rainsberger](https://twitter.com/jbrains/status/1064212803542818816)</cite>
 
-Remember: You have to go slow before you can go fast.
+Remember: You have to go slow before you can go fast. Keep it simple. Done is better than perfect. Be pragmatic. Stay focused.
 
 ## Test Coverage [![Test Coverage](https://codecov.io/gh/photoprism/photoprism/branch/develop/graph/badge.svg)][codecov] ##
 [Test coverage](https://martinfowler.com/bliki/TestCoverage.html) is a useful tool for finding untested parts of our codebase. Test coverage is of little use as a numeric statement of how good our tests are.
