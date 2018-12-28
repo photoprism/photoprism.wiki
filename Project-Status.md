@@ -30,9 +30,9 @@
 - Any help with reaching out to companies and related projects is highly appreciated. You are welcome to use our slides for this: https://dl.photoprism.org/slides/PhotoPrism.pdf 
 
 ## Next Steps ##
-- Matthias Loibl suggested specific refactoring tasks. Let's keep an eye on this! Great input. As already explained in comments to related issues, we should have more test coverage first. Refactoring will be easy then. While a solid package structure is very important, we also don't need beautiful code that doesn't work: https://github.com/photoprism/photoprism/wiki/Code-Quality
+- Our user interface obviously needs a lot of attention. Most of the functionality is simple to implement, like adding photos to an album. We will focus on this when the foundations are laid and everything risky is done (bottom-up development).
+- Matthias Loibl suggested specific refactoring tasks. Let's keep an eye on this! Great input. As explained in comments to related issues, we should have more test coverage first. Refactoring will be easy then. While a solid package structure is very important, we also don't need beautiful code that doesn't work: https://github.com/photoprism/photoprism/wiki/Code-Quality
 - A read-only mode must be implemented for demo purposes and those who want to manage their files manually / using other photo management tools, see [#56](https://github.com/photoprism/photoprism/issues/56).
-- We want to replace MySQL with an embedded database like sqlite in order to [[distribute|Distribution]] our app as a single binary, see [#60](https://github.com/photoprism/photoprism/issues/60).
 
 ---
 
