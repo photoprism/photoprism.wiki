@@ -27,6 +27,8 @@ Please join our [developers mailing list](https://groups.google.com/a/photoprism
 ### Developer Chat ###
 You are welcome to join our `#photoprism` channel on [gophers.slack.com](https://gophers.slack.com). If you don't have an account yet, you can create one on [invite.slack.golangbridge.org](https://invite.slack.golangbridge.org/).
 
+We also maintain a group on [Telegram](https://t.me/joinchat/B8AmeBAUEugGszzuklsj5w). It's more responsive on mobile than Slack and you can create polls there. Feel free to contact us however you prefer. Important information should be added to our Wiki or related GitHub issues in any case.
+
 ### Feedback ###
 Part of this project is to find better ways of organizing product development, in particular by embracing simplicity and consistently leveraging community feedback. Please [share your experience](https://goo.gl/forms/mwDqrqhN9TY50c2Z2) with us, especially if you haven't actively contributed yet.
 
