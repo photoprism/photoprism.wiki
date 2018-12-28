@@ -16,6 +16,7 @@ Our long-term strategy includes finding a sustainable way of covering our costs 
 
 - [PhotoPrism](https://dl.photoprism.org/slides/PhotoPrism.pdf) pitch deck / executive summary
 - [How GitLab makes money](https://about.gitlab.com/2018/11/09/monetizing-and-being-open-source/) and why donations don't work 
+- [Nomadlist](https://nomadlist.com/) is a crowdsourced database that analyzes the cost of living for 1,203+ cities
 - [GoFundMe](https://www.gofundme.com/) offers free fundraising for the people and causes you care about
 - [GitHub Open Source Guide](https://opensource.guide/getting-paid/) - Getting paid for open-source work
 - [Silicon Valley Product Group](https://svpg.com/missionaries-vs-mercenaries/) - Missionaries vs. Mercenaries
