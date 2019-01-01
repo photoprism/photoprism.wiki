@@ -2,7 +2,7 @@
 
 ## Abstraction ##
 
-> Premature optimization is the root of all evil.<br>— <cite>DonaldKnuth</cite>
+> Premature optimization is the root of all evil.<br>— <cite>Donald Knuth</cite>
 
 Don't abstract when you don't have to. Often causes pain, results in bloated code and fewer developers understand what is going on. Write tests instead so that you can safely [refactor](https://martinfowler.com/bliki/DefinitionOfRefactoring.html) when really needed.
 
