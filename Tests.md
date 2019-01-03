@@ -1,3 +1,5 @@
+> In any process, obsessing about the wait times will yield greater improvements than practically anything else, for longer than you might think. Automation, simplification, etc. are implementation details of that obsession.<br>— <cite>Dan North</cite>
+
 To run all unit tests, type `make test` or `go test ./internal/...` in a terminal.
 
 These `make` targets are currently defined for tests:
