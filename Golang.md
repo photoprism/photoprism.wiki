@@ -19,6 +19,7 @@ We have chosen Go because of its simplicity and performance. On top, it enables 
 - https://github.com/appleboy/gorush - a push notification micro server for Gin
 - https://github.com/cavaliercoder/grab - a download manager package
 - https://github.com/russross/blackfriday - a library for rendering Markdown
+- https://github.com/sirupsen/logrus - structured, pluggable logging for Go
 
 ## Jobs ##
 - [SoundCloud](https://soundcloud.com/jobs) is looking for backend developers (Berlin, permanent, full-time)
