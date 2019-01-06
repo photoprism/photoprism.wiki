@@ -11,7 +11,8 @@ Links to related projects, applications and services.
 
 ## Personal Cloud (Home) ##
 - [MediaGoblin](https://mediagoblin.org/) - a free software media publishing platform that anyone can run
-- https://www.synology.com/en-global/dsm/feature/photo_station - Synology Photo Station
+- [Synology Photo Station](https://www.synology.com/en-global/dsm/feature/photo_station)
+- [Synology Moments](https://www.synology.com/en-global/dsm/feature/moments) - [Review](https://www.neowin.net/news/review-of-three-new-synology-applications-drive-moments-and-office)
 - https://www.kwiltshoebox.com/ - Save your Photos & Videos to the Privacy of your Home and Access & Share them from Anywhere (appliance)
 - https://getmonument.com/ - Automatic backup and organization for your photos (appliance like Kwilt Shoebox)
 - [Monument on Kickstarter: The world's smartest photo storage and management device](https://www.kickstarter.com/projects/monument/the-worlds-smartest-photo-storage-and-management-d) (not free / open-source)
