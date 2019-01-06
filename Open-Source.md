@@ -26,6 +26,7 @@ Our long-term strategy includes finding a sustainable way of covering our costs 
 - [Sloan Foundation](https://sloan.org/programs/digital-technology/data-and-computational-research#grants) - Data & Computational Research Grants
 - [Gradient Ventures](https://gradient.google/) - Investing in the future of AI
 - [OSS Captial](https://oss.capital/) - Open source software eats everything
+- [15 bekannte Pitch Decks](https://www.deutsche-startups.de/2016/01/04/15-bekannte-pitch-decks/) - von deutsche-startups.de
 
 ## Maintaining, Contributing & Diversity ##
 
