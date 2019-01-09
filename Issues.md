@@ -26,7 +26,7 @@ Please join our [developers mailing list](https://groups.google.com/a/photoprism
 
 ### Developer Chat ###
 
-[![Community Chat](https://img.shields.io/badge/community%20chat-on%20gitter-5ac1a3.svg)](https://gitter.im/browseyourlife/community)
+[![Community Chat](https://img.shields.io/badge/community%20chat-on%20gitter-4aa087.svg)](https://gitter.im/browseyourlife/community)
 [![Gophers Chat](https://img.shields.io/badge/gophers.slack.com-%23photoprism-a5679c.svg)](https://gophers.slack.com/messages/CDCJ7AA2E/details/)
 
 You are welcome to join our `#photoprism` channel on [gophers.slack.com](https://gophers.slack.com). If you don't have an account yet, you can create one on [invite.slack.golangbridge.org](https://invite.slack.golangbridge.org/). 
