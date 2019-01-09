@@ -67,9 +67,13 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
 Please join our [developers mailing list](https://groups.google.com/a/photoprism.org/forum/#!forum/developers) to receive regular project updates, get in contact with other contributors and discuss your ideas. Don't be afraid to ask stupid questions.
 
 ### Developer Chat ###
-You are welcome to join our `#photoprism` channel on [gophers.slack.com](https://gophers.slack.com). If you don't have an account yet, you can create one on [invite.slack.golangbridge.org](https://invite.slack.golangbridge.org/).
 
-We also maintain a group on [Telegram](https://t.me/joinchat/B8AmeBAUEugGszzuklsj5w). It's more responsive on mobile than Slack and you can create polls there. Feel free to contact us however you prefer. Important information should be added to our Wiki or related GitHub issues in any case.
+[![Community Chat](https://img.shields.io/badge/community%20chat-on%20gitter-5ac1a3.svg)](https://gitter.im/browseyourlife/community)
+[![Gophers Chat](https://img.shields.io/badge/gophers.slack.com-%23photoprism-a5679c.svg)](https://gophers.slack.com/messages/CDCJ7AA2E/details/)
+
+You are welcome to join our `#photoprism` channel on [gophers.slack.com](https://gophers.slack.com). If you don't have an account yet, you can create one on [invite.slack.golangbridge.org](https://invite.slack.golangbridge.org/). 
+
+Please add important information from chat sessions to our Wiki or related GitHub issues.
 
 ### Feedback ###
 Part of this project is to find better ways of organizing product development, in particular by embracing simplicity and consistently leveraging community feedback. Please [share your experience](https://goo.gl/forms/mwDqrqhN9TY50c2Z2) with us, especially if you haven't actively contributed yet.
