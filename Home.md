@@ -1,6 +1,6 @@
 [![Test Coverage](https://codecov.io/gh/photoprism/photoprism/branch/develop/graph/badge.svg)](https://codecov.io/gh/photoprism/photoprism)
 [![Funded Issues](https://img.shields.io/badge/issuehunt-funded%20issues-13ba6f.svg)](https://issuehunt.io/repos/119160553)
-[![Community Chat](https://img.shields.io/badge/community%20chat-on%20gitter-5ac1a3.svg)](https://gitter.im/browseyourlife/community)
+[![Community Chat](https://img.shields.io/badge/community%20chat-on%20gitter-4aa087.svg)](https://gitter.im/browseyourlife/community)
 [![Gophers Chat](https://img.shields.io/badge/gophers.slack.com-%23photoprism-a5679c.svg)](#developer-chat)
 
 This Wiki contains information targeted to developers. Our user guide can be found on [docs.photoprism.org](https://docs.photoprism.org/en/latest/). 
