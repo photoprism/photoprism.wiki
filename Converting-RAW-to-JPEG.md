@@ -22,10 +22,10 @@ Photiva | ? | MacOSx, Linux, Windows | - | - | - | - | - |
 
 `*` Compared to JPG/EXIF converted from photoshop
 
-### JPG Diff ###
-The following table shows the difference between the JPG files converted by the tools compared to JPG files converted by photoshop. 5 Images have been compared. The diff was calculated using https://github.com/ewanmellor/git-diff-image.
+### Image Diff ###
+The following table shows the difference between the JPEG files converted by Darktable, Sips, Rawtherapee, UFraw and ImageMagick compared to Adobe Photoshop. In total 5 Images have been compared ([full results](https://dl.photoprism.org/assets/img/raw-converter/)). The diff was created using https://github.com/ewanmellor/git-diff-image.
 
-Tool         | Image Diff                                      |
+Tool         | Diff (left is Photoshop)                        |
 ------------ | ----------------------------------------------- |
 Darktable    |  <img src="https://dl.photoprism.org/assets/img/raw-converter/ps_vs_darktable.jpg" width="512"> | 
 [Sips](https://ss64.com/osx/sips.html) | <img src="https://dl.photoprism.org/assets/img/raw-converter/ps_vs_sips.jpg" width="512"> |
