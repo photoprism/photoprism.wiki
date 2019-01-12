@@ -27,9 +27,9 @@ The following table shows the difference between the JPEG files converted by Dar
 
 Tool         | Diff (left is Photoshop)                        |
 ------------ | ----------------------------------------------- |
-Darktable    |  <img src="https://dl.photoprism.org/assets/img/raw-converter/ps_vs_darktable.jpg" width="512"> | 
-[Sips](https://ss64.com/osx/sips.html) | <img src="https://dl.photoprism.org/assets/img/raw-converter/ps_vs_sips.jpg" width="512"> |
-[Rawtherapee](https://rawpedia.rawtherapee.com/Command-Line_Options) | <img src="https://dl.photoprism.org/assets/img/raw-converter/ps_vs_rawtherapee.jpg" width="512"> |
+Darktable    |  <img src="https://dl.photoprism.org/assets/img/raw-converter/ps_vs_darktable.jpg" width="512"><br><img src="https://dl.photoprism.org/assets/img/raw-converter/ps_vs_darktable_2.jpg" width="512"> | 
+[Sips](https://ss64.com/osx/sips.html) | <img src="https://dl.photoprism.org/assets/img/raw-converter/ps_vs_sips.jpg" width="512"><br><img src="https://dl.photoprism.org/assets/img/raw-converter/ps_vs_sips_2.jpg" width="512"> |
+[Rawtherapee](https://rawpedia.rawtherapee.com/Command-Line_Options) | <img src="https://dl.photoprism.org/assets/img/raw-converter/ps_vs_rawtherapee.jpg" width="512"><br><img src="https://dl.photoprism.org/assets/img/raw-converter/ps_vs_rawtherapee_2.jpg" width="512"> |
 [UFraw](https://www.systutorials.com/docs/linux/man/1-ufraw/) | <img src="https://dl.photoprism.org/assets/img/raw-converter/ps_vs_ufraw.jpg" width="512"> |
 [ImageMagick](https://www.imagemagick.org/script/command-line-processing.php) | <img src="https://dl.photoprism.org/assets/img/raw-converter/ps_vs_imagemagick.jpg" width="512"> |
 
