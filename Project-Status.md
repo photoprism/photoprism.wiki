@@ -20,11 +20,12 @@
 - [Replaced MySQL with TiDB](https://github.com/photoprism/photoprism/issues/60) as default database. Our [updated demo](https://github.com/photoprism/photoprism/issues/80) already uses it: https://demo.photoprism.org/
 - Some of [our issues](https://github.com/photoprism/photoprism/labels/IssueHunt) are now listed at [IssueHunt](https://issuehunt.io/repos/119160553). Get paid for doing open-source work! We received the first ~~$80~~ $200 as donation, so don't be shy and give it a try.
 - Wrote a blog post for Gopher Academy: https://blog.gopheracademy.com/advent-2018/personal-photo-management/ - also published with a different screenshot on [blog.liquidbytes.net](https://blog.liquidbytes.net/2018/12/personal-photo-management/)
+- We've been comparing various tools for RAW to JPEG conversion with Adobe Photoshop. Sips is our clear winner in terms of similarity and file size. On the downside, location data had rounding errors. See [[Converting RAW to JPEG]].
 
 ## Current Activities ##
 - We're replacing urfave/cli with [Cobra and Viper](https://github.com/photoprism/photoprism/issues/87)
 - Complete test coverage and fast tests are critical before we can add new features. Sometimes life is black and white. Quality matters.
-- While we are doing this, there is time to get a better understanding of [XMP](https://github.com/photoprism/photoprism/issues/68) and [RAW to JPEG converters](https://github.com/photoprism/photoprism/issues/65). Help is welcome!
+- While we are doing this, there is time to get a better understanding of [XMP](https://github.com/photoprism/photoprism/issues/68). Help is welcome!
 - Everyone is invited to contribute sample image files for testing, see https://dl.photoprism.org/samples/
 - How can we encourage more source code contributions? Ideally also for "boring" tasks like adding tests or larger issues that take more time to complete? How do other projects handle this? Please share your ideas & experience on our [developers mailing list](https://groups.google.com/a/photoprism.org/forum/#!forum/developers).
 - Any help with reaching out to companies and related projects is highly appreciated. You are welcome to use our slides for this: https://dl.photoprism.org/slides/PhotoPrism.pdf 
