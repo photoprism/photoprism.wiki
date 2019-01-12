@@ -12,31 +12,31 @@ Since we need JPEGs to create smaller [[thumbnails]] and browsers only support J
 ### Raw-Converter Comparison ###
 Tool | Command line options| Compatible OS | JPG Diff* | XMP support | Possible settings | Example image | EXIF Diff*
 ------------ | ------------- | ------------ | ------------- | ------------ | ------------- | ------------ | ------------
-[Darktable-cli](https://www.darktable.org/usermanual/en/overview_chapter.html) | 1) `darktable-cli IMG_0310.CR2  IMG_0310_darktable1.jpg` 2) `darktable-cli IMG_0310_EDITED.CR2 IMG_0310_EDITED.xmp IMG_0310_EDITED_darktable2.jpg` | MacOSx, Linux, Windows | **** | yes (but seems to be not compatible with adobe xmps) | ? | ![](https://files.photoprism.org/files/downloads/assets/img/raw-converter/darktable/IMG_9909_EDITED_darktable1.jpg) |****
+[Darktable](https://www.darktable.org/usermanual/en/overview_chapter.html) | 1) `darktable-cli IMG_0310.CR2  IMG_0310_darktable1.jpg` 2) `darktable-cli IMG_0310_EDITED.CR2 IMG_0310_EDITED.xmp IMG_0310_EDITED_darktable2.jpg` | MacOSx, Linux, Windows | **** | yes (but seems to be not compatible with adobe xmps) | ? | ![](https://files.photoprism.org/files/downloads/assets/img/raw-converter/darktable/IMG_9909_EDITED_darktable1.jpg) |****
 [Sips](https://ss64.com/osx/sips.html) |`sips -s format jpeg IMG_0310.CR2 --out IMG_0310_sips.jpg` | MacOSx | ***** | no | ? | ![](https://files.photoprism.org/files/downloads/assets/img/raw-converter/sips/IMG_9909_sips.jpg) | ****
-[Rawtherapee-cli](https://rawpedia.rawtherapee.com/Command-Line_Options) | `rawtherapee-cli -o IMG_0310_rawtherapee.jpg -c IMG_0310.CR2` | MacOSx, Linux, Windows | *** | no | ? | ![](https://files.photoprism.org/files/downloads/assets/img/raw-converter/rawtherapee/IMG_9909_rawtherapee.jpg) | ****
-[UFraw-batch](https://www.systutorials.com/docs/linux/man/1-ufraw/) | `ufraw-batch --out-type=jpg --output=IMG_0310_ufraw.jpg IMG_0310.CR2` | MacOSx, Linux, Windows| * | no | ? | ![](https://files.photoprism.org/files/downloads/assets/img/raw-converter/ufraw/IMG_9909_ufraw.jpg) | **
-[Imagick](https://www.imagemagick.org/script/command-line-processing.php) | `magick IMG_0310.CR2 IMG_0310_magick.jpg` | MacOSx, Linux, Windows | * | no | ? | ![](https://files.photoprism.org/files/downloads/assets/img/raw-converter/magick/IMG_9909_magick.jpg) | **
+[Rawtherapee](https://rawpedia.rawtherapee.com/Command-Line_Options) | `rawtherapee-cli -o IMG_0310_rawtherapee.jpg -c IMG_0310.CR2` | MacOSx, Linux, Windows | *** | no | ? | ![](https://files.photoprism.org/files/downloads/assets/img/raw-converter/rawtherapee/IMG_9909_rawtherapee.jpg) | ****
+[UFraw](https://www.systutorials.com/docs/linux/man/1-ufraw/) | `ufraw-batch --out-type=jpg --output=IMG_0310_ufraw.jpg IMG_0310.CR2` | MacOSx, Linux, Windows| * | no | ? | ![](https://files.photoprism.org/files/downloads/assets/img/raw-converter/ufraw/IMG_9909_ufraw.jpg) | **
+[ImageMagick](https://www.imagemagick.org/script/command-line-processing.php) | `magick IMG_0310.CR2 IMG_0310_magick.jpg` | MacOSx, Linux, Windows | * | no | ? | ![](https://files.photoprism.org/files/downloads/assets/img/raw-converter/magick/IMG_9909_magick.jpg) | **
 Digikam | ? | MacOSx, Linux, Windows | - | - | - | - | - |
 Photiva | ? | MacOSx, Linux, Windows | - | - | - | - | - |
-* Compared to JPG/EXIF converted from photoshop
+
+`*` Compared to JPG/EXIF converted from photoshop
 
 ### JPG Diff ###
 The following table shows the difference between the JPG files converted by the tools compared to JPG files converted by photoshop. 5 Images have been compared. The diff was calculated using https://github.com/ewanmellor/git-diff-image.
 
-Tool | Image 1 | Image 2 | Image 3 | Image 4 
------------- | ------------- | ------------ | ------------- | ------------ 
-Photoshop | | | | 
-Darktable-cli|  |  |  | 
-[Sips](https://ss64.com/osx/sips.html) |  |  |  | 
-[Rawtherapee-cli](https://rawpedia.rawtherapee.com/Command-Line_Options) |  |  |  | 
-[UFraw-batch](https://www.systutorials.com/docs/linux/man/1-ufraw/) |  |  |  | 
-[Imagick](https://www.imagemagick.org/script/command-line-processing.php) |  |  |  | 
+Tool         | Image Diff                                      |
+------------ | ----------------------------------------------- |
+Darktable    |  <img src="https://dl.photoprism.org/assets/img/raw-converter/ps_vs_darktable.jpg" width="512"> | 
+[Sips](https://ss64.com/osx/sips.html) | <img src="https://dl.photoprism.org/assets/img/raw-converter/ps_vs_sips.jpg" width="512"> |
+[Rawtherapee](https://rawpedia.rawtherapee.com/Command-Line_Options) | <img src="https://dl.photoprism.org/assets/img/raw-converter/ps_vs_rawtherapee.jpg" width="512"> |
+[UFraw](https://www.systutorials.com/docs/linux/man/1-ufraw/) | <img src="https://dl.photoprism.org/assets/img/raw-converter/ps_vs_ufraw.jpg" width="512"> |
+[ImageMagick](https://www.imagemagick.org/script/command-line-processing.php) | <img src="https://dl.photoprism.org/assets/img/raw-converter/ps_vs_imagemagick.jpg" width="512"> |
 
 ### EXIF Diff ###
 The following table shows the difference between the JPG files converted by the tools compared to JPG files converted by photoshop.5 Images have been compared.
 
-Info | Photoshop | Sips | Darktable-cli | Rawtherapee-cli | Imagick | UFraw 
+Info | Photoshop | Sips | Darktable | Raw-therapee | Image Magick | UFraw 
 ------------ | ------------- | ------------ | ------------- | ------------ | ------------ | ------------ 
 Kind | identical |identical |identical | identical|identical | identical
 Size | 2.881.969 bytes (EXIF)/ 2.7M (ls -alh)| 2.673.777 bytes / 2.5M |  5.446.710 bytes / 5.2M always bigger | 3.467.998 bytes / 3.3M |  3.467.998 bytes / 3.3M | 1.558.587 bytes / 1.5M always smaller
