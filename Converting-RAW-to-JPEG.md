@@ -11,7 +11,7 @@ Since we need JPEGs to create smaller [[thumbnails]] and browsers only support J
 
 ### Raw-Converter Comparison ###
 Tool | Command line options| Compatible OS | JPG Diff* | XMP support | Possible settings | EXIF Diff*
------------- | ------------- | ------------ | ------------- | ------------ | ------------- | ------------ | ------------
+------------ | ------------- | ------------ | ------------- | ------------ | ------------ | ------------
 [Darktable](https://www.darktable.org/usermanual/en/overview_chapter.html) | 1) `darktable-cli IMG_0310.CR2  IMG_0310_darktable1.jpg` 2) `darktable-cli IMG_0310_EDITED.CR2 IMG_0310_EDITED.xmp IMG_0310_EDITED_darktable2.jpg` | MacOSx, Linux, Windows | **** | yes (but seems to be not compatible with adobe xmps) | ? | ****
 [Sips](https://ss64.com/osx/sips.html) |`sips -s format jpeg IMG_0310.CR2 --out IMG_0310_sips.jpg` | MacOSx | ***** | no | ? | ****
 [Rawtherapee](https://rawpedia.rawtherapee.com/Command-Line_Options) | `rawtherapee-cli -o IMG_0310_rawtherapee.jpg -c IMG_0310.CR2` | MacOSx, Linux, Windows | *** | no | ? | ****
