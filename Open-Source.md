@@ -15,6 +15,7 @@ Grants and donations will be used for [[organizing meetups|meetups]], [[running 
 Our long-term strategy includes finding a sustainable way of covering our costs e.g. by selling optional services or receiving regular donations.
 
 - [PhotoPrism](https://dl.photoprism.org/slides/PhotoPrism.pdf) pitch deck / executive summary
+- [Pitching your product will kill your fundraising](https://techcrunch.com/2019/04/12/why-pitching-your-product-will-kill-your-fundraising/) - TechCrunch
 - [How GitLab makes money](https://about.gitlab.com/2018/11/09/monetizing-and-being-open-source/) and why donations don't work 
 - How [Homebrew](https://github.com/homebrew/brew#donations) asks for donations
 - [Nomadlist](https://nomadlist.com/) is a crowdsourced database that analyzes the cost of living for 1,203+ cities
