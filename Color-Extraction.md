@@ -12,6 +12,7 @@ TODO: Complete table with ID, Color Name, HTML Code and Sample
 | -- | -------- | -------- | ------------------------------------------------------------ |
 | 0  | Black    | #000000  | <img src="https://dummyimage.com/50x12/000000/000000.png" /> |
 | 1  | Brown    | #795548  | <img src="https://dummyimage.com/50x12/795548/795548.png" /> |
+| F  | Pink     | #E91E63  | <img src="https://dummyimage.com/50x12/E91E63/E91E63.png" /> |
 
 ```
         Black:  "black",  // 0
