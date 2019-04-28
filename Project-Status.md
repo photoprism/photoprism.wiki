@@ -1,5 +1,4 @@
 ## Little by little, we build our nest 🐣 ##
-<img src="https://scontent-frx5-1.cdninstagram.com/vp/9f85f05b9e1636f05072f896bf2527b6/5C71CDAF/t51.2885-15/sh0.08/e35/s750x750/44485536_296341627756387_6548483329787109648_n.jpg" width="350" align="right" />
 
 - Released working proof-of-concept for core [[technologies]] and [[user interface|Screenshots]].
 - Published Developer Guide containing all information necessary to [[get you started|Getting Started]] as contributor.
@@ -21,6 +20,7 @@
 - Some of [our issues](https://github.com/photoprism/photoprism/labels/IssueHunt) are now listed at [IssueHunt](https://issuehunt.io/repos/119160553). Get paid for doing open-source work! We received the first ~~$80~~ $200 as donation, so don't be shy and give it a try.
 - Wrote a blog post for Gopher Academy: https://blog.gopheracademy.com/advent-2018/personal-photo-management/ - also published with a different screenshot on [blog.liquidbytes.net](https://blog.liquidbytes.net/2018/12/personal-photo-management/)
 - We've been comparing various tools for RAW to JPEG conversion with Adobe Photoshop. Sips is our clear winner in terms of similarity and file size. On the downside, location data had rounding errors. See [[Converting RAW to JPEG]].
+- Reimplemented color indexing using a 3x3 thumbnail. It enables us to search specific parts of an image. Our previous algorithm was not deterministic, so search would have returned different results every time.<br>Demo: https://demo.photoprism.org/photos?q=green
 
 ## Current Activities ##
 - We're replacing urfave/cli with [Cobra and Viper](https://github.com/photoprism/photoprism/issues/87)
