@@ -24,24 +24,8 @@ Go comes with a cool testing framework, it allows you to write test code using t
 Todo: Use a SQL mock driver to test database interactions, for example https://github.com/DATA-DOG/go-sqlmock.
 
 ## Slow Tests ##
-Slowly running tests are annoying and a good excuse not to run tests after each change. A nice solution to this problem is to move them to `*_slow_test.go` and add a build tag at the beginning of each file. For example:
 
-```Go
-// +build slow
-
-package photoprism
-```
-
-This way `go test` won’t include tests which have build tags by default.
-In order to run those tests, you have to specify their build tag(s) as a parameter:
-
-```Bash
-go test -tags=slow
-```
-
-While unit tests should always be fast in general, our code needs to be tested with real image data. That makes it slow, especially when testing the same function with different file formats like JPEG and RAW.
-
-Slow tests and benchmarks can also be skipped using the `-short` flag:
+Slow tests and benchmarks can be skipped using the `-short` flag:
 
 ```go
 func TestTimeConsuming(t *testing.T) {
