@@ -96,5 +96,8 @@ Source: http://www.asimovinstitute.org/neural-network-zoo/
 - https://github.com/chewxy/lingo - provides the data structures and algorithms required for natural language processing
 - https://modelzoo.co/ - Discover open source deep learning code and pretrained models
 - https://polarr.ai/ - Efficient and Immersive C.V. experiences on the edge
+- https://github.com/gildasch/gildas-ai
+- https://www.tensorflow.org/lite/guide/hosted_models
+- https://github.com/tensorflow/models/tree/master/research/slim/nets/nasnet
 
 **[[Back to Metadata|Metadata]]** - see also: [[Color Extraction]], [[Face Recognition]], [[Geocoding]]
