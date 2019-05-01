@@ -52,7 +52,6 @@ TODO: Complete table with ID, Color Name, HTML Code and Sample
 |    |          | #311B92  | <img src="https://dummyimage.com/50x12/311B92/311B92.png" /> |
 |    |          | #B388FF  | <img src="https://dummyimage.com/50x12/B388FF/B388FF.png" /> |
 |    |          | #7C4DFF  | <img src="https://dummyimage.com/50x12/7C4DFF/7C4DFF.png" /> |
-|    |          | #6200EA  | <img src="https://dummyimage.com/50x12/6200EA/6200EA.png" /> |
 | 5  | Gold     | #FFDF00  | <img src="https://dummyimage.com/50x12/FFDF00/FFDF00.png" /> |
 |    |          | #D4AF37  | <img src="https://dummyimage.com/50x12/D4AF37/D4AF37.png" /> |
 |    |          | #CFB53B  | <img src="https://dummyimage.com/50x12/CFB53B/CFB53B.png" /> |
