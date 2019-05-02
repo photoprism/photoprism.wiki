@@ -107,6 +107,10 @@ TODO: Complete table with ID, Color Name, HTML Code and Sample
 |    |          | #546E7A  | <img src="https://dummyimage.com/50x12/546E7A/546E7A.png" /> |
 |    |          | #455A64  | <img src="https://dummyimage.com/50x12/455A64/455A64.png" /> |
 |    |          | #37474F  | <img src="https://dummyimage.com/50x12/37474F/37474F.png" /> |
+| 7  | Cyan     | #00BCD4  | <img src="https://dummyimage.com/50x12/E91E63/E91E63.png" /> |
+|    |          | #37474F  | <img src="https://dummyimage.com/50x12/37474F/37474F.png" /> |
+|    |          | #37474F  | <img src="https://dummyimage.com/50x12/37474F/37474F.png" /> |
+|    |          | #37474F  | <img src="https://dummyimage.com/50x12/37474F/37474F.png" /> |
 | F  | Pink     | #E91E63  | <img src="https://dummyimage.com/50x12/E91E63/E91E63.png" /> |
 
 ```
