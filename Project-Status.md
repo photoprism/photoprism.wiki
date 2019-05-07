@@ -20,20 +20,19 @@
 - Some of [our issues](https://github.com/photoprism/photoprism/labels/IssueHunt) are now listed at [IssueHunt](https://issuehunt.io/repos/119160553). Get paid for doing open-source work! We received the first ~~$80~~ $200 as donation, so don't be shy and give it a try.
 - Wrote a blog post for Gopher Academy: https://blog.gopheracademy.com/advent-2018/personal-photo-management/ - also published with a different screenshot on [blog.liquidbytes.net](https://blog.liquidbytes.net/2018/12/personal-photo-management/)
 - We've been comparing various tools for RAW to JPEG conversion with Adobe Photoshop. Sips is our clear winner in terms of similarity and file size. On the downside, location data had rounding errors. See [[Converting RAW to JPEG]].
-- Reimplemented color indexing using a 3x3 thumbnail. It enables us to search specific parts of an image. Our previous algorithm was not deterministic, so search would have returned different results every time.<br>Demo: https://demo.photoprism.org/photos?q=green
+- Apr 29, 2019: Reimplemented color indexing using a 3x3 thumbnail. It enables us to search specific parts of an image. Our previous algorithm was not deterministic, so search would have returned different results every time.<br>Demo: https://demo.photoprism.org/photos?q=green
+- May 4, 2019: Improved image classification (now based on NASNet Mobile). Added auth to our built-in TiDB server.
+- May 7, 2019: Improved configuration and logging. Upgraded all JS dependencies such as VueJS, Webpack and Vuetify. Created example pages for "Calendar" and "Places". Added "make test-js" target to Makefile for running JS unit test suite.
 
 ## Current Activities ##
-- We're replacing urfave/cli with [Cobra and Viper](https://github.com/photoprism/photoprism/issues/87)
-- Complete test coverage and fast tests are critical before we can add new features. Sometimes life is black and white. Quality matters.
-- While we are doing this, there is time to get a better understanding of [XMP](https://github.com/photoprism/photoprism/issues/68). Help is welcome!
-- Everyone is invited to contribute sample image files for testing, see https://dl.photoprism.org/samples/
-- How can we encourage more source code contributions? Ideally also for "boring" tasks like adding tests or larger issues that take more time to complete? How do other projects handle this? Please share your ideas & experience on our [developers mailing list](https://groups.google.com/a/photoprism.org/forum/#!forum/developers).
-- Any help with reaching out to companies and related projects is highly appreciated. You are welcome to use our slides for this: https://dl.photoprism.org/slides/PhotoPrism.pdf 
-
-## Next Steps ##
-- Our user interface obviously needs a lot of attention. Most of the functionality is simple to implement, like adding photos to an album. We will focus on this when the foundations are laid and everything risky is done (bottom-up development).
-- Matthias Loibl suggested specific refactoring tasks. Let's keep an eye on this! Great input. As explained in comments to related issues, we should have more test coverage first. Refactoring will be easy then. While a solid package structure is very important, we also don't need beautiful code that doesn't work: https://github.com/photoprism/photoprism/wiki/Code-Quality
+- [XMP](https://github.com/photoprism/photoprism/issues/68) sidecar files will be supported as one of the next steps.
+- Our user interface obviously needs a lot of attention. We'll focus on the difficult parts and reusable components first.
 - A read-only mode must be implemented for demo purposes and those who want to manage their files manually / using other photo management tools, see [#56](https://github.com/photoprism/photoprism/issues/56).
+- Good test coverage and fast tests are critical while we add new features. Quality matters.
+
+## What can you do? ##
+- Everyone is invited to contribute sample image files for testing, see https://dl.photoprism.org/samples/
+- Any help with reaching out to potential sponsors and related OSS projects is highly appreciated.
 
 ---
 
