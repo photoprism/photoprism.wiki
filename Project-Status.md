@@ -23,6 +23,7 @@
 - Apr 29, 2019: Reimplemented color indexing using a 3x3 thumbnail. It enables us to search specific parts of an image. Our previous algorithm was not deterministic, so search would have returned different results every time.<br>Demo: https://demo.photoprism.org/photos?q=green
 - May 4, 2019: Improved image classification (now based on NASNet Mobile). Added auth to our built-in TiDB server.
 - May 7, 2019: Improved configuration and logging. Upgraded all JS dependencies such as VueJS, Webpack and Vuetify. Created example pages for "Calendar" and "Places". Added "make test-js" target to Makefile for running JS unit test suite.
+- May 8, 2019: PhotoPrism is making big progress! Today, we've implemented a working map search based on Leaflet / OpenStreetMap. Try for yourself: https://demo.photoprism.org/places?q=San%20Diego
 
 ## Current Activities ##
 - [XMP](https://github.com/photoprism/photoprism/issues/68) sidecar files will be supported as one of the next steps.
