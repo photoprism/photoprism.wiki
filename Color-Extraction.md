@@ -13,7 +13,7 @@ TODO: Complete table with ID, Color Name, HTML Code and Sample
 | 0  | Black    | #000000  | <img src="https://dummyimage.com/50x12/000000/000000.png" /> |
 | 1  | Brown    | #795548  | <img src="https://dl.photoprism.org/assets/img/brown.png" width="512">|
 | 2  |  Grey    | #9E9E9E  | <img src="https://dl.photoprism.org/assets/img/grey.png" width="512">|
-| 3  |  White   | #FFFFFF  | <img src="https://dummyimage.com/50x12/FFFFFF/FFFFFF.png" /> |
+| 3  |  White   | #FFFFFF #E4E4E4 #E7E7E7  | <img src="https://dummyimage.com/50x12/FFFFFF/FFFFFF.png" /> <img src="https://dummyimage.com/50x12/E4E4E4/E4E4E4.png" /> <img src="https://dummyimage.com/50x12/E7E7E7/E7E7E7.png" /> |
 | 4  |  Purple  | #9C27B0  | <img src="https://dl.photoprism.org/assets/img/purple.png" width="512"> |
 | 5  | Gold     | #FFDF00  | <img src="https://dl.photoprism.org/assets/img/gold.png" width="512">|
 | 6  | Blue     | #3F51B5  | <img src="https://dl.photoprism.org/assets/img/blue.png" width="512"> |
