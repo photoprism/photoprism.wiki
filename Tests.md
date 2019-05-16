@@ -50,6 +50,7 @@ User interface tests should be implemented using JavaScript (or whatever it is b
 - https://funcunit.com/
 - https://www.browserstack.com/
 - http://nightwatchjs.org/ (used by [Mozilla's Coral Project](https://github.com/coralproject/talk))
+- https://developers.google.com/web/updates/2017/04/headless-chrome
 
 *Todo: We need to compare those options before starting to work on a test suite.*
 
