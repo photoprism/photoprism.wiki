@@ -17,4 +17,7 @@ Code: https://github.com/photoprism/photoprism/blob/develop/internal/photoprism/
 - https://developers.google.com/maps/documentation/
 - https://www.mapbox.com/maps/
 
+## Tutorials ##
+- https://developers.google.com/maps/solutions/store-locator/clothing-store-locator#findnearsql
+
 **[[Back to Metadata|Metadata]]** - see also: [[Color Extraction]], [[Face Recognition]], [[Image Classification]]
