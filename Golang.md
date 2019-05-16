@@ -26,6 +26,7 @@ We have chosen Go because of its simplicity and performance. On top, it enables 
 - https://github.com/melihmucuk/geocache - an in-memory cache that is suitable for geolocation based applications
 - https://github.com/aaronland/go-slippy-tiles - a proxy for map tiles
 - https://github.com/paulmach/osm - a general purpose library for reading, writing and working with OpenStreetMap data
+- https://github.com/minio - Object Storage for AI
 
 ## Jobs ##
 - [SoundCloud](https://soundcloud.com/jobs) is looking for backend developers (Berlin, permanent, full-time)
