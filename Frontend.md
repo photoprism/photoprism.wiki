@@ -23,6 +23,7 @@ The full list of dependencies can be found in `frontend/package.json`. You need 
 ## Links ##
 - https://developers.google.com/web/fundamentals/native-hardware/fullscreen/
 - https://webpack.js.org/configuration/optimization/
+- https://photoswipe.com/documentation/responsive-images.html
 - https://seregpie.github.io/VueWordCloud/ - Word cloud for VueJS
 - https://github.com/snorpey/jpg-glitch - JPEG Glitch lib for JS
 - https://stylable.io/ - scopes styles to components so they don’t “leak” and clash with other styles (not sure if this is of any use for us)
