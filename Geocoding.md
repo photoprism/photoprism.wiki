@@ -1,6 +1,6 @@
 TODO: Add infos on how we use the OpenStreetMap and Google Maps API plus everything that is helpful 👍 
 
-## Free / Open-Source Libraries ##
+## Open Source Libraries ##
 - https://github.com/Leaflet/Leaflet - JavaScript library for mobile-friendly interactive maps
 - https://github.com/tidwall/tile38 - a geospatial database and realtime geofencing server
 - https://github.com/melihmucuk/geocache - an in-memory cache that is suitable for geolocation based applications
