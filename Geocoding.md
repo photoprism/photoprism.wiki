@@ -1,7 +1,7 @@
 TODO: Add infos on how we use the OpenStreetMap and Google Maps API plus everything that is helpful 👍 
 
 ## Free / Open-Source Libraries ##
-- https://github.com/Leaflet/Leaflet
+- https://github.com/Leaflet/Leaflet - JavaScript library for mobile-friendly interactive maps
 - https://github.com/tidwall/tile38 - a geospatial database and realtime geofencing server
 - https://github.com/melihmucuk/geocache - an in-memory cache that is suitable for geolocation based applications
 - https://github.com/aaronland/go-slippy-tiles - a proxy for map tiles
@@ -9,11 +9,12 @@ TODO: Add infos on how we use the OpenStreetMap and Google Maps API plus everyth
 - https://github.com/maguro/pbf - a Go-based OpenStreetMap PBF encoder/ decoder
 
 ## OpenStreetMap ##
-At the moment, we only use the reverse lookup API of OpenStreetMap, see https://wiki.openstreetmap.org/wiki/Nominatim#Reverse_Geocoding
+At the moment, we use the [reverse lookup API](https://wiki.openstreetmap.org/wiki/Nominatim#Reverse_Geocoding) of OpenStreetMap as well as the their tiles for our Leaflet-based Places page.
 
 Code: https://github.com/photoprism/photoprism/blob/develop/internal/photoprism/openstreetmap.go
 
-## Google Maps ##
-Support for Google Maps in planned, see https://github.com/photoprism/photoprism/issues/10
+## Commercial Maps ##
+- https://developers.google.com/maps/documentation/
+- https://www.mapbox.com/maps/
 
 **[[Back to Metadata|Metadata]]** - see also: [[Color Extraction]], [[Face Recognition]], [[Image Classification]]
