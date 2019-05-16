@@ -26,6 +26,6 @@
 - https://gohugo.io/ - Hugo CMS (netlify and forestry use it)
 - https://github.com/git-chglog/git-chglog - CHANGELOG generator implemented in Go 
 - https://github.com/filebrowser/filebrowser - Web filebrowser developed in Go
-- https://portainer.io/ - Docker Web UI
+- https://www.portainer.io/ - Docker Web UI
 - [Pydio](https://pydio.com/) - a file sharing app powered by Go
 - [Gogs](https://gogs.io/) - a self-hosted Git service powered by Go
