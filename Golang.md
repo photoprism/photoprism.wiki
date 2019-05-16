@@ -4,6 +4,7 @@ We have chosen Go because of its simplicity and performance. On top, it enables 
 - https://golang.org/doc/code.html - how to write Go code
 - https://golang.org/doc/effective_go.html -  gives tips for writing clear, idiomatic Go code
 - https://golangbridge.org/ - Go workshops for underrepresented communities
+- https://www.sohamkamani.com/blog/golang/2018-06-20-golang-factory-patterns/ - there are many different ways in which you can use the factory pattern to make your code cleaner and more concise
 
 ## Testing ##
 - https://medium.com/@povilasve/go-advanced-tips-tricks-a872503ac859 - Go advanced testing tips & tricks
@@ -20,6 +21,11 @@ We have chosen Go because of its simplicity and performance. On top, it enables 
 - https://github.com/cavaliercoder/grab - a download manager package
 - https://github.com/russross/blackfriday - a library for rendering Markdown
 - https://github.com/sirupsen/logrus - structured, pluggable logging for Go
+- https://github.com/alecthomas/participle - a dead simple parser package for Go
+- https://github.com/tidwall/tile38 - a geospatial database and realtime geofencing server
+- https://github.com/melihmucuk/geocache - an in-memory cache that is suitable for geolocation based applications
+- https://github.com/aaronland/go-slippy-tiles - a proxy for map tiles
+- https://github.com/paulmach/osm - a general purpose library for reading, writing and working with OpenStreetMap data
 
 ## Jobs ##
 - [SoundCloud](https://soundcloud.com/jobs) is looking for backend developers (Berlin, permanent, full-time)
