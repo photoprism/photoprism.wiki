@@ -47,12 +47,12 @@ We compared the following Test-Frameworks: TestCafe, Cypress and Nightwatch.js
 
 |Feature | TestCafe | Cypress | Nightwatch.js|
 |------- | -------- | ------- |------------- |
-|Supported Browsers Local | Chrome, Firefox, Opera, Safari, Internet Explorer, Microsoft Edge, Google Chrome Canary, Chromium  |Chrome, Chromium, Chrome Canary, Electron | Geckodriver, Chromedriver, Microsoft Webdriver, Safaridriver|
-|Supported Browsers Headless | Chrome, Firefox | Electron | Problems running headless |
+|Supported Browsers Local | Chrome,<br> Firefox,<br> Opera,<br> Safari,<br> Internet Explorer,<br> Microsoft Edge,<br> Google Chrome Canary,<br> Chromium  |Chrome,<br> Chromium,<br> Chrome Canary,<br> Electron | Geckodriver,<br> Chromedriver,<br> Microsoft Webdriver,<br> Safaridriver|
+|Supported Browsers Headless | Chrome,<br> Firefox | Electron | Problems running headless |
 |Continuous Integration Support | yes | yes | yes|
 |Setup | easy via npm | easy via npm | easy via npm |
 |Usability | +++ |+++ | ++ |
-|Speed (3 tests) |2 min (headless chrome and firefox) 1 min (only chrome headless) 1 min (chrome headed)|5 min (headless electron) 2,5 min (chrome headed)|7 min (chrome headed), headless not working |
+|Speed (3 tests) |2 min (headless chrome and firefox)<br> 1 min (only chrome headless)<br> 1 min (chrome headed)|5 min (headless electron)<br> 2,5 min (chrome headed)|7 min (chrome headed)<br> headless not working |
 |Stability | nice | unstable --> waiting times needed | unstable --> waiting times needed|
 |Documentation | +++ | ++ | ++|
 |Parallel Execution | | | |
