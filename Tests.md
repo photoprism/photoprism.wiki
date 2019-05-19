@@ -43,6 +43,21 @@ go test -short
 ```
 
 ## Acceptance Tests ##
+We compared the following Test-Frameworks: TestCafe, Cypress and Nightwatch.js
+
+|Feature | TestCafe | Cypress | Nightwatch.js|
+|------- | -------- | ------- |------------- |
+|Supported Browsers Local | Chrome, Firefox, Opera, Safari, Internet Explorer, Microsoft Edge, Google Chrome Canary, Chromium  |Chrome, Chromium, Chrome Canary, Electron | Geckodriver, Chromedriver, Microsoft Webdriver, Safaridriver|
+|Supported Browsers Headless | Chrome, Firefox | Electron | Problems running headless |
+|Continuous Integration Support | yes | yes | yes|
+|Setup | easy via npm | easy via npm | easy via npm |
+|Usability | +++ |+++ | ++ |
+|Speed (3 tests) |2 min (headless chrome and firefox) 1 min (only chrome headless) 1 min (chrome headed)|5 min (headless electron) 2,5 min (chrome headed)|7 min (chrome headed), headless not working |
+|Stability | nice | unstable --> waiting times needed | unstable --> waiting times needed|
+|Documentation | +++ | ++ | ++|
+|Parallel Execution | | | |
+|Notes |easy to find elements |easy to find elements |additional library needed to find selectors by text|
+
 
 User interface tests should be implemented using JavaScript (or whatever it is built with), so that frontend developers are able to run and write them without learning Go, see [#59](https://github.com/photoprism/photoprism/issues/59). Potential test libraries: 
 - https://devexpress.github.io/testcafe/
