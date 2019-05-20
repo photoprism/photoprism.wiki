@@ -43,7 +43,24 @@ go test -short
 ```
 
 ## Acceptance Tests ##
-We compared the following Test-Frameworks: TestCafe, Cypress and Nightwatch.js
+#### Run tests within the docker container
+You can run the tests from within the photoprism container in firefox or chromium.<br>
+* ```make test-acceptance```: This executes all tests in headless chromium <br>
+* ```testcafe firefox:headless -S -s frontend/tests/acceptance/screenshots  frontend/tests/acceptance/ ```: This executes all tests in headless firefox
+#### Run tests locally
+Locally you can run the tests in all supported browsers (see table below). <br>
+To run tests locally you need to install testcafe on your machine <br> <br> 
+```
+npm install -g testcafe
+``` 
+Then you can execute tests with
+```
+testcafe  firefox,chrome,safari,opera -S -s frontend/tests/acceptance/screenshots frontend/tests/acceptance/
+```
+#### Test Frameworks
+User interface tests should be implemented using JavaScript (or whatever it is built with), so that frontend developers are able to run and write them without learning Go.<br>
+We compared the following Test-Frameworks: [TestCafe](https://devexpress.github.io/testcafe/), [Cypress](https://www.cypress.io/) and [Nightwatch.js](https://nightwatchjs.org/).<br> 
+We decided to use TestCafe as tests are most stable and fast (because no waiting times are needed).
 
 |Feature | TestCafe | Cypress | Nightwatch.js|
 |------- | -------- | ------- |------------- |
@@ -57,16 +74,13 @@ We compared the following Test-Frameworks: TestCafe, Cypress and Nightwatch.js
 |Documentation | +++ | ++ | ++|
 |Notes |easy to find elements |easy to find elements |additional library needed to find selectors by text|
 
-
-User interface tests should be implemented using JavaScript (or whatever it is built with), so that frontend developers are able to run and write them without learning Go, see [#59](https://github.com/photoprism/photoprism/issues/59). Potential test libraries: 
+ Potential test libraries: 
 - https://devexpress.github.io/testcafe/
 - https://codecept.io/
 - https://funcunit.com/
 - https://www.browserstack.com/
 - http://nightwatchjs.org/ (used by [Mozilla's Coral Project](https://github.com/coralproject/talk))
 - https://developers.google.com/web/updates/2017/04/headless-chrome
-
-*Todo: We need to compare those options before starting to work on a test suite.*
 
 Next: **[[Issues]]**
 
