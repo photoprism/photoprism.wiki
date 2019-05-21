@@ -43,6 +43,33 @@ The detail view.
 
 ![](https://github.com/photoprism/photoprism/raw/50bec9c866c2abb46175d6207a2be0db38f9ee26/assets/docs/img/screenshot-detailview.jpg)
 
+## May 21, 2019 ##
+The mosaic view.
+
+<img src="https://dl.photoprism.org/assets/img/mosaicView.png">
+
+The list view.
+
+<img src="https://dl.photoprism.org/assets/img/listView.png">
+
+Color search.
+
+<img src="https://dl.photoprism.org/assets/img/colorSearchPurple.png">
+
+Label search.
+
+<img src="https://dl.photoprism.org/assets/img/labelSearch.png">
+
+Photo Selection.
+
+<img src="https://dl.photoprism.org/assets/img/Selects.png">
+
+Places.
+
+<img src="https://dl.photoprism.org/assets/img/places2.png">
+
+<img src="https://dl.photoprism.org/assets/img/places1.png">
+
 Next: **[[UI-Components]]**
 
 Back to: **[[Frontend]]**
