@@ -7,6 +7,7 @@ TODO: Add infos on how we use the OpenStreetMap and Google Maps API plus everyth
 - https://github.com/aaronland/go-slippy-tiles - a proxy for map tiles
 - https://github.com/paulmach/osm - a general purpose library for reading, writing and working with OpenStreetMap data
 - https://github.com/maguro/pbf - a Go-based OpenStreetMap PBF encoder/ decoder
+- https://github.com/golang/geo - S2 geometry library in Go
 
 ## OpenStreetMap ##
 At the moment, we use the [reverse lookup API](https://wiki.openstreetmap.org/wiki/Nominatim#Reverse_Geocoding) of OpenStreetMap as well as the their tiles for our Leaflet-based Places page.
