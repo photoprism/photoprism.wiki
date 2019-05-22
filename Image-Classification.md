@@ -3,6 +3,8 @@ Image classification is performed using a pre-trained model (Inception V1). To g
 We might want to use Inception-ResNet-v2 instead of Inception V1, see [Google AI Blog: Improving Inception and Image Classification in TensorFlow](https://ai.googleblog.com/2016/08/improving-inception-and-image.html) and 
 [CNN Architectures: LeNet, AlexNet, VGG, GoogLeNet, ResNet and more](https://medium.com/@sidereal/cnns-architectures-lenet-alexnet-vgg-googlenet-resnet-and-more-666091488df5).
 
+See also: [Gildas Chabot - AI image search with Go & Tensorflow](https://dl.photoprism.org/slides/Image%20Search%20with%20Go%20and%20TensorFlow.pdf) (slides)
+
 ## Natural Language Processing
 As an addition step search should also use natural language processing to match search terms with similar tags/labels from the model. This is not implemented. We could use [chewxy/lingo](https://github.com/chewxy/lingo) for this.
 
