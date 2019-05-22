@@ -8,6 +8,8 @@ See also: [Gildas Chabot - AI image search with Go & Tensorflow](https://dl.phot
 ## Natural Language Processing
 As an addition step search should also use natural language processing to match search terms with similar tags/labels from the model. This is not implemented. We could use [chewxy/lingo](https://github.com/chewxy/lingo) for this.
 
+See also https://github.com/shful/gofp/issues/1
+
 ## Pre-trained Models ##
 Source: https://github.com/tensorflow/models/blob/master/research/slim/README.md
 
