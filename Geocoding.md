@@ -8,6 +8,7 @@ TODO: Add infos on how we use the OpenStreetMap and Google Maps API plus everyth
 - https://github.com/paulmach/osm - a general purpose library for reading, writing and working with OpenStreetMap data
 - https://github.com/maguro/pbf - a Go-based OpenStreetMap PBF encoder/ decoder
 - https://github.com/golang/geo - S2 geometry library in Go
+- https://gist.github.com/antoniomo/3371e44cbe2f0cc75a525aac0d188cfb - example for S2 geometry library
 
 ## OpenStreetMap ##
 At the moment, we use the [reverse lookup API](https://wiki.openstreetmap.org/wiki/Nominatim#Reverse_Geocoding) of OpenStreetMap as well as the their tiles for our Leaflet-based Places page.
