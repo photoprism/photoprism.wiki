@@ -66,6 +66,12 @@ TODO: Complete table with ID, Color Name, HTML Code and Sample
 	Pink:   "pink",   // F
 ```
 
+## HCL vs HSL ##
+
+![](https://dl.photoprism.org/assets/img/color-hsl-hcl.jpg)
+
+See also https://github.com/lucasb-eyer/go-colorful#so-which-colorspace-should-i-use
+
 ## Issues ##
 - ~~[Improved color indexing #7](https://github.com/photoprism/photoprism/issues/7)~~
 
