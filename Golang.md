@@ -5,6 +5,7 @@ We have chosen Go because of its simplicity and performance. On top, it enables 
 - https://golang.org/doc/effective_go.html -  gives tips for writing clear, idiomatic Go code
 - https://golangbridge.org/ - Go workshops for underrepresented communities
 - https://www.sohamkamani.com/blog/golang/2018-06-20-golang-factory-patterns/ - there are many different ways in which you can use the factory pattern to make your code cleaner and more concise
+- https://www.alexedwards.net/blog/form-validation-and-processing - Form Validation and Processing in Go
 
 ## Testing ##
 - https://medium.com/@povilasve/go-advanced-tips-tricks-a872503ac859 - Go advanced testing tips & tricks
