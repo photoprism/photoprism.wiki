@@ -28,6 +28,7 @@ We have chosen Go because of its simplicity and performance. On top, it enables 
 - https://github.com/aaronland/go-slippy-tiles - a proxy for map tiles
 - https://github.com/paulmach/osm - a general purpose library for reading, writing and working with OpenStreetMap data
 - https://github.com/minio - Object Storage for AI
+- http://www.gorillatoolkit.org/pkg/schema - fills a struct with form values
 
 ## Jobs ##
 - [SoundCloud](https://soundcloud.com/jobs) is looking for backend developers (Berlin, permanent, full-time)
