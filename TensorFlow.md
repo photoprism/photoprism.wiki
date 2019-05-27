@@ -27,6 +27,7 @@ Our long-term goal is to become an open platform for machine learning research b
 - https://ai.googleblog.com/2018/07/accelerated-training-and-inference-with.html - Accelerated Training and Inference with the Tensorflow Object Detection API
 - https://github.com/NanoNets/object-detection-sample-golang - NanoNets Object Detection API Example for Golang
 - https://hub.packtpub.com/object-detection-go-tensorflow/ - Implementing Object detection with Go using TensorFlow
+- https://github.com/tensorflow/tensorflow/tree/master/tensorflow/contrib/makefile - Build TensorFlow C lib statically
 
 ---
 
