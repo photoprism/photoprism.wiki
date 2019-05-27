@@ -46,29 +46,29 @@ The detail view.
 ## May 21, 2019 ##
 The mosaic view.
 
-<img src="https://dl.photoprism.org/assets/img/mosaicView.png">
+<img src="https://dl.photoprism.org/assets/img/screenshots/mosaicView.jpg">
 
 The list view.
 
-<img src="https://dl.photoprism.org/assets/img/listView.png">
+<img src="https://dl.photoprism.org/assets/img/screenshots/listView.jpg">
 
 Color search.
 
-<img src="https://dl.photoprism.org/assets/img/colorSearchPurple.png">
+<img src="https://dl.photoprism.org/assets/img/screenshots/colorSearchPurple.jpg">
 
 Label search.
 
-<img src="https://dl.photoprism.org/assets/img/labelSearch.png">
+<img src="https://dl.photoprism.org/assets/img/screenshots/labelSearch.jpg">
 
 Photo Selection.
 
-<img src="https://dl.photoprism.org/assets/img/Selects.png">
+<img src="https://dl.photoprism.org/assets/img/screenshots/Selects.jpg">
 
 Places.
 
-<img src="https://dl.photoprism.org/assets/img/places2.png">
+<img src="https://dl.photoprism.org/assets/img/screenshots/places2.jpg">
 
-<img src="https://dl.photoprism.org/assets/img/places1.png">
+<img src="https://dl.photoprism.org/assets/img/screenshots/places1.jpg">
 
 Next: **[[UI-Components]]**
 
