@@ -14,13 +14,13 @@ For our docs and landing pages, we may use https://materializecss.com/ as a ligh
 
 Components are reusable user-interface widgets. [[UI Components]] contains a list of custom components. Standard components like [buttons](https://vuetifyjs.com/en/components/buttons) or [forms](https://vuetifyjs.com/en/components/forms) are well documented on [vuetifyjs.com](https://vuetifyjs.com/en/getting-started/quick-start).
 
-## Building ##
-
-A build can be triggered by running `npm run dev` (watches for changes and re-builds when needed) or `npm run build` (single build) in the **frontend directory**. [NPM](https://www.npmjs.com/) is the default package manager that comes with [NodeJS](https://nodejs.org/en/docs/guides/), a JavaScript run-time environment that executes JavaScript code outside of a browser. We only use it as a task runner in this project. Dependencies should be installed and updated using [Yarn](https://yarnpkg.com/en/docs/getting-started). It is compatible with NPM, but faster and better suited for front-end development.
-
 ## Dependencies ##
 
-The full list of dependencies can be found in `frontend/package.json`. You need to run `yarn install` in the **frontend directory** to install them (automatically happens during installation, see `Makefile`). Run `yarn add [package name]` to add a new package (library or framework).
+The full list of dependencies can be found in `frontend/package.json`. You need to run `npm install` in the **frontend directory** to install them (automatically happens during installation, see `Makefile`). Run `npm install -P [package name]` to add a new package (library or framework).
+
+## Building ##
+
+A build can be triggered by running `npm run dev` (watches for changes and re-builds when needed) or `npm run build` (single build) in the **frontend directory**. [NPM](https://www.npmjs.com/) is the default package manager that comes with [NodeJS](https://nodejs.org/en/docs/guides/), a JavaScript run-time environment that executes JavaScript code outside of a browser.
 
 ## Links ##
 - https://developers.google.com/web/progressive-web-apps/
