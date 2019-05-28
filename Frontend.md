@@ -8,6 +8,8 @@ It is based on [VueJS](https://vuejs.org/v2/guide/), a JavaScript library that c
 
 Vuetify and VueJS are initialized in [frontend/src/app.js](https://github.com/photoprism/photoprism/blob/develop/frontend/src/app.js). [Webpack](https://webpack.js.org/concepts/) is used as a module loader / bundler. It creates single, optimized JS and CSS files in the server assets public build directory from the original source code. You can find the build configuration in `frontend/webpack.config.js`.
 
+For our docs and landing pages, we may use https://materializecss.com/ as a lightweight alternative to Vuetify.
+
 ## Components ##
 
 Components are reusable user-interface widgets. [[UI Components]] contains a list of custom components. Standard components like [buttons](https://vuetifyjs.com/en/components/buttons) or [forms](https://vuetifyjs.com/en/components/forms) are well documented on [vuetifyjs.com](https://vuetifyjs.com/en/getting-started/quick-start).
