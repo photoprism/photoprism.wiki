@@ -103,5 +103,7 @@ Source: http://www.asimovinstitute.org/neural-network-zoo/
 - https://github.com/gildasch/gildas-ai
 - https://www.tensorflow.org/lite/guide/hosted_models
 - https://github.com/tensorflow/models/tree/master/research/slim/nets/nasnet
+- https://www.wikidata.org/wiki/Wikidata:Database_download
+- https://github.com/ropensci/wikitaxa
 
 **[[Back to Metadata|Metadata]]** - see also: [[Color Extraction]], [[Face Recognition]], [[Geocoding]]
