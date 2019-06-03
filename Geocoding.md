@@ -11,6 +11,7 @@ TODO: Add infos on how we use the OpenStreetMap and Google Maps API plus everyth
 - https://gist.github.com/antoniomo/3371e44cbe2f0cc75a525aac0d188cfb - example for S2 geometry library
 - https://github.com/tidwall/redcon - Redis compatible server framework (Go)
 - https://github.com/siddontang/ledisdb - a high performance NoSQL DB powered by Go ([homepage](http://ledisdb.com/))
+- https://github.com/blevesearch/bleve/tree/master/geo - geo support in bleve
 
 ## OpenStreetMap ##
 At the moment, we use the [reverse lookup API](https://wiki.openstreetmap.org/wiki/Nominatim#Reverse_Geocoding) of OpenStreetMap as well as the their tiles for our Leaflet-based Places page.
