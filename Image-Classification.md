@@ -105,5 +105,6 @@ Source: http://www.asimovinstitute.org/neural-network-zoo/
 - https://github.com/tensorflow/models/tree/master/research/slim/nets/nasnet
 - https://www.wikidata.org/wiki/Wikidata:Database_download
 - https://github.com/ropensci/wikitaxa
+- https://datahub.io/collections/yago - YAGO3 is a huge semantic knowledge base, derived from Wikipedia WordNet and GeoNames
 
 **[[Back to Metadata|Metadata]]** - see also: [[Color Extraction]], [[Face Recognition]], [[Geocoding]]
