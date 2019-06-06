@@ -74,6 +74,7 @@ We had the idea to use [cgo](https://golang.org/cmd/cgo/) and link directly agai
 - Collect example RAW files of common camera brands and models
 - Figure out how we can implement "auto-enhance" (automatically fix exposure and write XMP file while converting to JPEG)
 - https://howtogimp.com/raw-photos-in-gimp/ - RAW converters to use with GIMP
+- https://github.com/mdouchement/hdr - HDR is a library that handles RAW image format written with Golang
 
 Next: **[[High-Efficiency-Image-File-Format]]**
 
