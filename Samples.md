@@ -5,6 +5,10 @@ In the tables below you see for which camera models we still need images. In cas
 * You can also send us images per mail
 
 
+### Most Popular Brands according to Flickr
+
+https://www.flickr.com/cameras
+
 ### Market Share by Brand (2016):
 
 **DSLR cameras:**
