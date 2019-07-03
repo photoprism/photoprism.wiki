@@ -43,32 +43,13 @@ The detail view.
 
 ![](https://github.com/photoprism/photoprism/raw/50bec9c866c2abb46175d6207a2be0db38f9ee26/assets/docs/img/screenshot-detailview.jpg)
 
-## May 21, 2019 ##
-The mosaic view.
+## July 3, 2019 ##
 
-<img src="https://dl.photoprism.org/assets/img/screenshots/mosaicView.jpg">
+Improved UI with flat look, photo upload and powerful filters as well as new pages for searching places and labels.
 
-The list view.
+![](https://dl.photoprism.org/assets/wiki/screenshots/20190703-photoprism-search.jpg)
 
-<img src="https://dl.photoprism.org/assets/img/screenshots/listView.jpg">
-
-Color search.
-
-<img src="https://dl.photoprism.org/assets/img/screenshots/colorSearchPurple.jpg">
-
-Label search.
-
-<img src="https://dl.photoprism.org/assets/img/screenshots/labelSearch.jpg">
-
-Photo Selection.
-
-<img src="https://dl.photoprism.org/assets/img/screenshots/Selects.jpg">
-
-Places.
-
-<img src="https://dl.photoprism.org/assets/img/screenshots/places2.jpg">
-
-<img src="https://dl.photoprism.org/assets/img/screenshots/places1.jpg">
+![](https://dl.photoprism.org/assets/wiki/screenshots/20190703-photoprism-map.jpg)
 
 Next: **[[UI-Components]]**
 
