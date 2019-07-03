@@ -24,11 +24,13 @@
 - May 4, 2019: Improved image classification (now based on NASNet Mobile). Added auth to our built-in TiDB server.
 - May 7, 2019: Improved configuration and logging. Upgraded all JS dependencies such as VueJS, Webpack and Vuetify. Created example pages for "Calendar" and "Places". Added "make test-js" target to Makefile for running JS unit test suite.
 - May 8, 2019: PhotoPrism is making big progress! Today, we've implemented a working map search based on Leaflet / OpenStreetMap. Try for yourself: https://demo.photoprism.org/places?q=San%20Diego
+- June 2019: Lots of UI and label / image classification related improvements. New flat design and clipboard. Improved map, navigation and search filters. Runs as progressive web app on all modern smartphones. Added UI for upload to library, import and index.
+- July 2, 2019: A read-only mode has been implemented for demo purposes and those who want to manage their files manually / using other photo management tools, see [#56](https://github.com/photoprism/photoprism/issues/56). Feedback welcome.
+- July 3, 2019: Demo and Docker images now contain our latest improvements for performance and stability under the hood. No major UI changes. Note that the container port changed from 80 to 2342 if you update. Also you need a processor that supports AVX.
 
 ## Current Activities ##
 - [XMP](https://github.com/photoprism/photoprism/issues/68) sidecar files will be supported as one of the next steps.
-- Our user interface obviously needs a lot of attention. We'll focus on the difficult parts and reusable components first.
-- A read-only mode must be implemented for demo purposes and those who want to manage their files manually / using other photo management tools, see [#56](https://github.com/photoprism/photoprism/issues/56).
+- UI for Albums, Settings, People and Events is under development and will be released ASAP.
 - Good test coverage and fast tests are critical while we add new features. Quality matters.
 
 ## What can you do? ##
