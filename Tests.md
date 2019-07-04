@@ -45,6 +45,7 @@ go test -short
 ## Acceptance Tests ##
 #### Run tests within the docker container
 You can run the tests from within the photoprism container in firefox or chromium.<br>
+* ```make acceptance```: executes all tests in headless chromium and firefox<br>
 * ```make test-chromium```: This executes all tests in headless chromium <br>
 * ```make test-firefox ```: This executes all tests in headless firefox
 #### Run tests locally
