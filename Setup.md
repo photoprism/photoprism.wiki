@@ -31,9 +31,9 @@ make test
 ./photoprism start
 ```
 
-You can see a list of all `make` targets in our [Makefile](https://github.com/photoprism/photoprism/blob/develop/Makefile). For example, `make install` will build a `photoprism` binary without debug information in `/usr/local/bin` and copy required assets to `/srv/photoprism`.
+You can see a list of all `make` targets in our [Makefile](https://github.com/photoprism/photoprism/blob/develop/Makefile). For example, `make install` will build a `photoprism` production binary without debug information and install it in the user's directory including all assets.
 
-`./photoprism start` starts the built-in Web server. It will listen on [localhost:2342](http://localhost:2342/) by default, see [docker-compose.yml](https://github.com/photoprism/photoprism/blob/develop/docker-compose.yml) (port 80 inside the container or without Docker). If you skip the `./` prefix, the `photoprism` binary in `/usr/local/bin` will be executed or you'll get an error if not found.
+`./photoprism start` starts the built-in Web server. It will listen on [localhost:2342](http://localhost:2342/) by default, see [docker-compose.yml](https://github.com/photoprism/photoprism/blob/develop/docker-compose.yml).
 
 Questions?
 
