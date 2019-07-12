@@ -34,7 +34,3 @@ docker rm -f photoprism
 
 ![](https://pbs.twimg.com/media/DsKBIYDWkAckRSc.jpg)
 
-## PhotoPrism on Kubernetes ##
-
-PhotoPrism is easy to run on a Kubernetes cluster. 
-Check out [PhotoPrism on Kubernetes](https://github.com/photoprism/photoprism/wiki/PhotoPrism-on-Kubernetes) for details and sample YAML configuration.
