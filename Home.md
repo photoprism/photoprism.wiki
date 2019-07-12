@@ -26,6 +26,7 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
   + [[Meetups]] - you're welcome to join our regular meetings in Berlin
 + [[Distribution]] - pre-built binaries for production / end users
   + [[Docker Compose]] - for running our container image on servers
+  + [[Kubernetes]] - for running in a Kubernetes cluster 
   + [[Security]] - finding and avoiding vulnerabilities
   + [[Privacy]] - data protection, privacy and the cloud
 + [[Frontend]] - high-level overview, libraries and frameworks
