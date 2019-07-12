@@ -6,6 +6,8 @@ and possibly some `Ingress` rules for exposing PhotoPrism outside your cluster.
 
 For those familiar with [Helm](https://helm.sh), a PhotoPrism Helm chart [is available](https://github.com/p80n/photoprism-helm).
 
+Once you've got PhotoPrism deployed, you can `exec` into the running container and `photoprism import` your photos.
+
 Here's an example YAML file that creates a Kubernetes:
 - `Namespace`
 - `Service` exposing PhotoPrism on port 80
