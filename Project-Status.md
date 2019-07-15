@@ -27,6 +27,7 @@
 - June 2019: Lots of UI and label / image classification related improvements. New flat design and clipboard. Improved map, navigation and search filters. Runs as progressive web app on all modern smartphones. Added UI for upload to library, import and index.
 - July 2, 2019: A read-only mode has been implemented for demo purposes and those who want to manage their files manually / using other photo management tools, see [#56](https://github.com/photoprism/photoprism/issues/56). Feedback welcome.
 - July 3, 2019: Demo and Docker images now contain our latest improvements for performance and stability under the hood. No major UI changes. Note that the container port changed from 80 to 2342 if you update. Also you need a processor that supports AVX.
+- July 16, 2019: The Jetson Nano indexed 80760 files / 471 GB in ~252.5h. That's ~11s per file. We're going to optimize that along with search performance. Our TensorFlow build config and binaries can be downloaded here: https://dl.photoprism.org/tensorflow/
 
 ## Current Activities ##
 - [XMP](https://github.com/photoprism/photoprism/issues/68) sidecar files will be supported as one of the next steps.
