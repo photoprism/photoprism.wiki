@@ -30,9 +30,8 @@
 - July 16, 2019: The Jetson Nano indexed 80760 files / 471 GB in ~252.5h. That's ~11s per file. We're going to optimize that along with search performance. Our TensorFlow build config and binaries can be downloaded here: https://dl.photoprism.org/tensorflow/
 
 ## Current Activities ##
-- [XMP](https://github.com/photoprism/photoprism/issues/68) sidecar files will be supported as one of the next steps.
 - UI for Albums, Settings, People and Events is under development and will be released ASAP.
-- Good test coverage and fast tests are critical while we add new features. Quality matters.
+- [@graciousgrey](https://github.com/photoprism/photoprism/commits?author=graciousgrey) is improving test performance and coverage.
 
 ## What can you do? ##
 - Everyone is invited to contribute sample image files for testing, see https://dl.photoprism.org/samples/
