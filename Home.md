@@ -61,6 +61,7 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
 + [[Infrastructure]] - infrastructure overview and domains
   + [[Hosting]] - pricing, comparison, recommendations
   + [[Homepage]] - things related to our public homepage
+  + [[Hardware]] - for deep learning and development
 + [[Ideas]] - collection of links, ideas and feedback
   + [[Inbox]] - clipboard for unsorted correspondence
   + [[Related]] - related / similar apps and services
