@@ -1,9 +1,11 @@
 > In any process, obsessing about the wait times will yield greater improvements than practically anything else, for longer than you might think. Automation, simplification, etc. are implementation details of that obsession.<br>— <cite>Dan North</cite>
 
+# Unit Tests #
+## Go ##
 To run all unit tests, type `make test` or `go test ./internal/...` in a terminal.
 
 These `make` targets are currently defined for tests:
-- `test`: Executes all tests found in */internal* with a timeout of 20 min and verbose output
+- `test`: Executes all tests found in a) */internal* with a timeout of 20 min and verbose output and b) *frontend/tests/unit*
 - `test-short`: Executes only fast tests found in */internal* with a timeout of 5 min and verbose output
 - `test-race`: Same as `test` but with race condition detector (much slower) and higher timeout of 60 min
 - `test-codecov`: Same as `test` but creates a coverage log in *coverage.txt* and sends it to [Codecov](https://codecov.io/gh/photoprism/photoprism) (don't use it locally)
@@ -17,13 +19,13 @@ $ go test -run NameOfTest
 
 See [docs](https://golang.org/pkg/testing/#hdr-Subtests_and_Sub_benchmarks) for more info.
 
-## Test Frameworks ##
+### Test Frameworks ###
 
 Go comes with a cool testing framework, it allows you to write test code using the same language, without needing to learn any library or test engine. [Go advanced testing tips & tricks](https://medium.com/@povilasve/go-advanced-tips-tricks-a872503ac859) contains a lot of useful information. We only import [testify/assert](https://github.com/stretchr/testify/tree/master/assert) to save a few lines for common assertions.
 
 Todo: Use a SQL mock driver to test database interactions, for example https://github.com/DATA-DOG/go-sqlmock.
 
-## Slow Tests ##
+### Slow Tests ##
 
 Slow tests and benchmarks can be skipped using the `-short` flag:
 
@@ -41,14 +43,34 @@ To execute:
 ```
 go test -short
 ```
+## Javascript ##
+To run all javascript unit tests, type `make test-js` in a terminal.
 
-## Acceptance Tests ##
-#### Run tests within the docker container
+
+In case you want to run a single test add .only to the test you want to run e.g.:
+
+```javascript
+ it.only("should get album id",  () => {
+        const values = {id: 5, AlbumName: "Christmas 2019", AlbumSlug: "christmas-2019", AlbumUUID: 66};
+        const album = new Album(values);
+        const result = album.getId();
+        assert.equal(result, "66");
+    });
+```
+
+
+Test coverage output is saved to *frontend/coverage/html*
+
+### Test Frameworks
+To test javascript code we use [mocha](https://mochajs.org/) in combination with [karma](https://karma-runner.github.io/4.0/intro/installation.html), [chai](https://www.chaijs.com/), [sinon](https://sinonjs.org/) and the [karma-istanbul-coverage-reporter](https://github.com/mattlewis92/karma-coverage-istanbul-reporter).
+
+# Acceptance Tests #
+### Run tests within the docker container
 You can run the tests from within the photoprism container in firefox or chromium.<br>
 * ```make acceptance```: executes all tests in headless chromium and firefox<br>
 * ```make test-chromium```: This executes all tests in headless chromium <br>
 * ```make test-firefox ```: This executes all tests in headless firefox
-#### Run tests locally
+### Run tests locally
 Locally you can run the tests in all supported browsers (see table below). <br>
 To run tests locally you need to install testcafe on your machine <br> <br> 
 ```
@@ -58,7 +80,7 @@ Then you can execute tests with
 ```
 testcafe  firefox,chrome,safari,opera -S -s frontend/tests/acceptance/screenshots frontend/tests/acceptance/
 ```
-#### Test Frameworks
+### Test Frameworks
 User interface tests should be implemented using JavaScript (or whatever it is built with), so that frontend developers are able to run and write them without learning Go.<br>
 We compared the following Test-Frameworks: [TestCafe](https://devexpress.github.io/testcafe/), [Cypress](https://www.cypress.io/) and [Nightwatch.js](https://nightwatchjs.org/).<br> 
 We decided to use TestCafe as tests are most stable and fast (because no waiting times are needed).
