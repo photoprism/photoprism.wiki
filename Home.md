@@ -78,6 +78,8 @@ Please join our [developers mailing list](https://groups.google.com/a/photoprism
 
 You are welcome to join our `#photoprism` channel on [gophers.slack.com](https://gophers.slack.com). If you don't have an account yet, you can create one on [invite.slack.golangbridge.org](https://invite.slack.golangbridge.org/). 
 
+There is also a [Gitter Chat](https://gitter.im/browseyourlife/community) available. 
+
 Please add important information from chat sessions to our Wiki or related GitHub issues.
 
 ### Feedback ###
