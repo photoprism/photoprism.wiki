@@ -1,5 +1,13 @@
 ## Little by little, we build our nest 🐣 ##
 
+### When will PhotoPrism be done? ###
+
+It's clear many users are waiting for a stable release while only very few donate or help with development. So basically we are asked to work faster, do the work ourselves and also pay for everyone. This project is about freedom but not necessarily about free beer. We are not Google and don't have billions of dollars on our bank accounts to give away to our fans in exchange for their data. Keep this in mind when you ask how fast we can work for free. It's also somewhat disappointing how little support we get by companies and especially public organizations. Not a single dollar. Everyone wants to support open source and find alternatives to Facebook and other social media corporations, but only very few are willing to spend time & money. This is kind of sad without wanting to blame anyone in particular.
+
+If progress is slower than you expect, it's probably because we have to work hard to finance this. Thank you very much to our few sponsors! <3
+
+### Milestones ###
+
 - Released working proof-of-concept for core [[technologies]] and [[user interface|Screenshots]].
 - Published Developer Guide containing all information necessary to [[get you started|Getting Started]] as contributor.
 - Merged [pull requests](https://github.com/photoprism/photoprism/pulls?q=is%3Apr+is%3Aclosed).
@@ -28,10 +36,19 @@
 - July 2, 2019: A read-only mode has been implemented for demo purposes and those who want to manage their files manually / using other photo management tools, see [#56](https://github.com/photoprism/photoprism/issues/56). Feedback welcome.
 - July 3, 2019: Demo and Docker images now contain our latest improvements for performance and stability under the hood. No major UI changes. Note that the container port changed from 80 to 2342 if you update. Also you need a processor that supports AVX.
 - July 16, 2019: The Jetson Nano indexed 80760 files / 471 GB in ~252.5h. That's ~11s per file. We're going to optimize that along with search performance. Our TensorFlow build config and binaries can be downloaded here: https://dl.photoprism.org/tensorflow/
+- August-December, 2019: Implementation of remaining features continued after taking a break for commercial projects (and traveling to San Francisco and Crete). We now have location indexing based on S2 cell IDs, which are better to search / index than latitude and longitude. We even started to provide our own, fast [Reverse Geocoding API](https://github.com/photoprism/photoprism-places). In addition,...
+  - you can create albums and add / remove photos
+  - labels and photo titles became much better
+  - there is a simple login
+  - our search form contains additional fields for color, year, lens & category
+  - settings page for selecting language and theme was implemented
+  - you can index, upload and import directly from our Web UI
+  - multiple files and albums can be downloaded as zip file
+  - the server can send updates to the client via websockets (e.g. server logs and photo count)
+  - we can find and reject potentially offensive content with our NSFW detector (also based on TensorFlow)
 
 ## Current Activities ##
-- UI for Albums, Settings, People and Events is under development and will be released ASAP.
-- [@graciousgrey](https://github.com/photoprism/photoprism/commits?author=graciousgrey) is improving test performance and coverage.
+- Next, we'll finish Places and do performance tests & optimizations so that large photo collections can be indexed and searched without issues. We also need to further improve our Geocoding API for good results and performance.
 
 ## What can you do? ##
 - Everyone is invited to contribute sample image files for testing, see https://dl.photoprism.org/samples/
