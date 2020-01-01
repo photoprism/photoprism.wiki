@@ -2,11 +2,9 @@
 
 ### When will PhotoPrism be done? ###
 
-It's clear many users are waiting for a stable release while only very few donate or help with development. This project is about freedom but not necessarily about free beer. We are not Google and don't have billions of dollars on our bank accounts to give away to our fans in exchange for their data. Keep this in mind when you ask how fast we can work for free. It's also somewhat disappointing how little support we get by companies and especially public organizations. Not a single dollar. Everyone wants to support open source and find alternatives to Facebook and other social media corporations, but only very few are willing to spend time & money.
+It's clear many users are waiting for a stable release while only very few donate or help with development. This project is about freedom but not necessarily about free beer. We are not Google and don't have billions of dollars on our bank accounts to give away to our fans in exchange for their data. It's also somewhat disappointing how little support we get by companies and especially public organizations. Not a single dollar. Every politician wants to support Open Source and warns social media is bad for your privacy, but only very few are willing to help those that actually do something.
 
-This is not about blaming anyone or working too much. However, the consequence is that we are forced to think about monetization. We honestly didn't expect this will be an issue and didn't ask for anything the first year. Thank you very much to our few sponsors! <3
-
-Now enough with the negativity and onwards. We're getting closer and we love each and everyone of you! Even those that send multiple pages of written requirements and then ask every week when it is done ;)
+The consequence is that we are forced to think about monetization. We honestly didn't expect this will be an issue and didn't ask for anything the first year. Thank you very much to our few sponsors! We still love each and everyone of you, even those that send multiple pages of written requirements and then ask every week when it is done ;)
 
 ### Milestones ###
 
