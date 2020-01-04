@@ -52,6 +52,7 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
   + [[Face Recognition]] - how to detect and recognise human faces 
   + [[XMP]] is the only [[Sidecar File|Sidecar Files]] format we currently support
   + [[EXIF]] - exchangeable image file format (embedded)
+  + [Edit EXIF](https://github.com/photoprism/photoprism/wiki/Edit-EXIF-metadata-for-testing) - edit EXIF metadata for testing 
 + [[Technologies]]
   + [[Golang]] - helpful hints and resources for developers
   + [[TensorFlow]] - information concerning the use of TensorFlow
