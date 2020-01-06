@@ -1,4 +1,27 @@
-TODO: Add infos on how we use the OpenStreetMap and Google Maps API plus everything that is helpful 👍 
+We've recently started working on [PhotoPrism Places: Reverse Geocoding API](https://github.com/photoprism/photoprism-places) to replace / wrap OpenStreetMap for better performance, more privacy and added value by enriching it with additional information like a list of public events that have taken place at a location. This can be used to automatically create albums of popular music festivals or large sports events like Olympia.
+
+## Example Request ## 
+
+https://places.photoprism.org/v1/location/149ce78563
+
+```json
+{
+  "id":"149ce78563",
+  "name":"Pink Beach",
+  "category":"nature",
+  "suburb":"",
+  "timezone":"Europe/Athens",
+  "lat":35.26963621850717,
+  "lng":23.53695076231683,
+  "place": {
+    "id":"149ce78563",
+    "label":"Chrisoskalitissa, Crete, Greece",
+    "city":"Chrisoskalitissa",
+    "state":"Crete",
+    "country":"gr"
+  }
+}
+```
 
 ## Open Source Libraries ##
 - https://github.com/Leaflet/Leaflet - JavaScript library for mobile-friendly interactive maps
