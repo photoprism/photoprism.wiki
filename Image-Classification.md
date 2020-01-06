@@ -1,14 +1,6 @@
-Image classification is performed using a pre-trained model (Inception V1). To get a basic understanding, you can read [Image Classification using Deep Neural Networks — A beginner friendly approach using TensorFlow](https://medium.com/@tifa2up/image-classification-using-deep-neural-networks-a-beginner-friendly-approach-using-tensorflow-94b0a090ccd4).
+Image classification is performed using a [pre-trained model](https://dl.photoprism.org/tensorflow/), *NASNet Mobile 224*, that we have chosen because if it's size, performance and accuracy. To get a basic understanding of how this works, you can read [Image Classification using Deep Neural Networks](https://medium.com/@tifa2up/image-classification-using-deep-neural-networks-a-beginner-friendly-approach-using-tensorflow-94b0a090ccd4).
 
-We might want to use Inception-ResNet-v2 instead of Inception V1, see [Google AI Blog: Improving Inception and Image Classification in TensorFlow](https://ai.googleblog.com/2016/08/improving-inception-and-image.html) and 
-[CNN Architectures: LeNet, AlexNet, VGG, GoogLeNet, ResNet and more](https://medium.com/@sidereal/cnns-architectures-lenet-alexnet-vgg-googlenet-resnet-and-more-666091488df5).
-
-See also: [Gildas Chabot - AI image search with Go & Tensorflow](https://dl.photoprism.org/slides/Image%20Search%20with%20Go%20and%20TensorFlow.pdf) (slides)
-
-## Natural Language Processing
-As an addition step search should also use natural language processing to match search terms with similar tags/labels from the model. This is not implemented. We could use [chewxy/lingo](https://github.com/chewxy/lingo) for this.
-
-See also https://github.com/shful/gofp/issues/1
+In addition, we had to manually match the classification with the [labels](https://github.com/photoprism/photoprism/blob/develop/assets/config/labels.yml) you see in our UI. This was necessary because we didn't find a taxonomy suitable for consumers (mainly just scientific ones) and needed a lot of control to fine tune terms and their probability thresholds. The raw results would not be useful to the average user. Indexing too many words, categories and alternatives also negatively affects performance and leads to noise.
 
 ## Pre-trained Models ##
 Source: https://github.com/tensorflow/models/blob/master/research/slim/README.md
@@ -113,5 +105,9 @@ Source: http://www.asimovinstitute.org/neural-network-zoo/
 - https://www.wikidata.org/wiki/Wikidata:Database_download
 - https://github.com/ropensci/wikitaxa
 - https://datahub.io/collections/yago - YAGO3 is a huge semantic knowledge base, derived from Wikipedia WordNet and GeoNames
+- [Google AI Blog: Improving Inception and Image Classification in TensorFlow](https://ai.googleblog.com/2016/08/improving-inception-and-image.html)
+- [CNN Architectures: LeNet, AlexNet, VGG, GoogLeNet, ResNet and more](https://medium.com/@sidereal/cnns-architectures-lenet-alexnet-vgg-googlenet-resnet-and-more-666091488df5)
+- [Gildas Chabot - AI image search with Go & Tensorflow](https://dl.photoprism.org/slides/Image%20Search%20with%20Go%20and%20TensorFlow.pdf) (slides)
+
 
 **[[Back to Metadata|Metadata]]** - see also: [[Color Extraction]], [[Face Recognition]], [[Geocoding]]
