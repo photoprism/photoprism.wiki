@@ -1,6 +1,20 @@
 Image classification is performed using a [pre-trained model](https://dl.photoprism.org/tensorflow/), *NASNet Mobile 224*, that we have chosen because of its size, performance and accuracy. To get a basic understanding of how this works, you can read [Image Classification using Deep Neural Networks](https://medium.com/@tifa2up/image-classification-using-deep-neural-networks-a-beginner-friendly-approach-using-tensorflow-94b0a090ccd4).
 
-In addition, we had to manually match the classification with the [labels](https://github.com/photoprism/photoprism/blob/develop/assets/config/labels.yml) you see in our UI. This was necessary because we didn't find a taxonomy suitable for consumers (mainly just scientific ones) and needed a lot of control to fine tune terms and their probability thresholds. The raw results would not be useful to the average user. Indexing too many words, categories and alternatives also negatively affects performance and leads to noise.
+In addition, we had to manually match the classification with the [labels](https://github.com/photoprism/photoprism/blob/develop/internal/classify/rules.yml) you see in our UI:
+
+```
+cat:
+  label: cat
+  threshold: 0.3
+  priority: 5
+  categories:
+    - animal
+
+tabby cat:
+  see: cat
+```
+
+This was necessary because we didn't find a [taxonomy](https://wordnet.princeton.edu/) suitable for consumers (mainly just scientific ones) and needed a lot of control to fine tune terms and their probability thresholds. The raw results would not be useful to the average user. Indexing too many words, categories and alternatives also negatively affects performance and [leads to noise](https://github.com/photoprism/photoprism/issues/160).
 
 ## Pre-trained Models ##
 Source: https://github.com/tensorflow/models/blob/master/research/slim/README.md
