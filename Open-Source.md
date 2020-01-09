@@ -13,7 +13,7 @@ This project is about freedom but not necessarily about free beer. We feel like 
 our side to state there will be no costs, because clearly we have huge expenses, your server hardware
 is not for free and then maybe you'd like to have some extra features that need to be developed.
 
-It's fair to say that users with basic needs will have no monthly costs. We are also way more productive and effective per dollar (or euro) than commercial projects. If you include development time, hardware and travel expenses, we'll have spent $100k+ when this is done.
+It's fair to say that users with basic needs will have no additional monthly costs. We are also way more productive and effective per dollar (or euro) than commercial projects. If you include development time, hardware and travel expenses, we'll have spent $100k+ when this is done.
 
 You're invited to come to our place and work for free if you think time and travel expenses should not be counted. Please also bring some free test devices and use the internet on your mobile phone while working 16 to 20 hours per day. Just to give you an idea, please don't feel sorry for us! We're adults and are fully aware what we have gotten ourselves into.
 
