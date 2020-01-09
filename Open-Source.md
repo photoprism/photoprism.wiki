@@ -23,7 +23,7 @@ Basically all established OSS companies make 90% of their revenue with enterpris
 
 <img src="https://dl.photoprism.org/assets/screenshots/nuance-and-tone.jpg" width="320" align="right" />
 
-Having done mostly commercial projects in the last 10+ years, it is important for us to explore various forms of funding and communication for independent Open Source projects. Note that most of today's popular projects are backed by corporations like Microsoft, Facebook or Google.
+Having done mostly commercial projects in the last 10+ years, it is important for us to explore various forms of funding and communication for independent Open Source projects. Note that many of today's popular projects are backed by corporations like Microsoft, Facebook or Google.
 
 That's great but doesn't mean independent developers should not do this full-time or pay everything themselves without asking the community for support. In fact, crowdfunding is a common way to cover development expenses and it's strange to criticize us for not delivering a complete product before we ask.
 
