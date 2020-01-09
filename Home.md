@@ -87,6 +87,10 @@ Please add important information from chat sessions to our Wiki or related GitHu
 
 Part of this project is to find better ways of organizing product development, in particular by embracing simplicity and consistently leveraging community feedback. Please [share your experience](https://goo.gl/forms/mwDqrqhN9TY50c2Z2) with us, especially if you haven't actively contributed yet.
 
+### Disclaimer ###
+
+We'd like to remind everyone that we are no full-time marketing specialists but developers that work a lot and enjoy a bit of sarcasm from time to time. Please let us know when there is an issue with our "nuance and tone" and we'll find a solution.
+
 ***
 
 #### Little by little, we build our nest 🐣 ####
