@@ -14,7 +14,7 @@ The minimum size is 720px. This will render the following images:
 
 500px is used for tiles in search results, the others are mostly needed for classification.
 
-Size is still ~550kb with high quality. With lower JPEG quality (80), you'll get it down to ~100kb:
+Size is still ~550kb with high quality (95). With lower JPEG quality (80), you'll get it down to ~100kb:
 
 ```
 photoprism -s 720 -q 80 start
