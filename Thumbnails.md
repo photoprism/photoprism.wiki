@@ -1,6 +1,30 @@
 We use the [disintegration/imaging](https://github.com/disintegration/imaging) package to create thumbnails using a high-quality resampling filter (Lanczos).
 
-## Resampling filters comparison ##
+## JPEG Compression and Size ##
+
+You can limit the size of JPEG thumbnails using the `-s` parameter when you run commands:
+
+```
+photoprism -s 720 start
+```
+
+The minimum size is 720px. This will render the following images:
+
+![Screenshot 2020-01-08 at 22 10 30](https://user-images.githubusercontent.com/301686/72016344-e5fdfb80-3263-11ea-95b3-00564156140f.png)
+
+500px is used for tiles in search results, the others are mostly needed for classification.
+
+Size is still ~550kb with high quality. With lower JPEG quality (80), you'll get it down to ~100kb:
+
+```
+photoprism -s 720 -q 80 start
+```
+
+This page demonstrates and discusses the effects of JPEG compression: http://fotoforensics.com/tutorial-estq.php
+
+Image classification obviously works better with sharp images, so it's possible you'll get less accurate labels with higher compression. Please share your experience.
+
+## Resampling Filters ##
 
 Original image:
 
