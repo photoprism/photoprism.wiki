@@ -6,12 +6,12 @@ We are sure we can do better with only a fraction of the budget. Simplicity - th
 
 > Simple, elegant solutions are more effective, but they are harder to find than complex ones, and they require more time, which we too often believe to be unaffordable.<br>— <cite>Niklaus Wirth, CACM, Feb. 1985</cite>
 
-## How it feels for us ##
+## Free beer ##
 
 This project is about freedom but not necessarily about free beer. We feel like it was a mistake on 
 our side to state there will be no costs, because clearly we have huge expenses, your server hardware
 is not for free and then maybe you'd like to have some extra features that need to be developed.
-
+ 
 Many users probably don't understand this as most of today's popular projects are backed by corporations like Microsoft, Facebook or Google.
 
 It's fair to say that users with basic needs will have no monthly costs. We are also way more productive and effective per dollar (or euro) than commercial projects. If you include development time, hardware and travel expenses, we'll have spent $100k+ when this is done.
@@ -22,6 +22,7 @@ Basically all established OSS companies make 90% of their revenue with enterpris
 
 ## Lessons learned ##
 
+<img src="https://dl.photoprism.org/assets/screenshots/nuance-and-tone.jpg" width="320" align="right" />
 Having done mostly commercial projects in the last 10+ years, it is important for us to explore various forms of funding and communication for independent Open Source projects. As mentioned above, many of today's popular projects are backed by corporations.
 
 That's a good thing and we profit from it, but doesn't mean independent developers should not do this full-time or pay everything themselves without asking the community for support. In fact, crowdfunding is a common way to cover development expenses and it's strange to criticize us for not delivering a complete product before we ask.
