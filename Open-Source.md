@@ -9,15 +9,13 @@ We are sure we can do better with only a fraction of the budget. Simplicity - th
 
 ## Free beer ##
 
-This project is about freedom but not necessarily about free beer. We feel like it was a mistake on 
-our side to state there will be no costs, because clearly we have huge expenses, your server hardware
-is not for free and then maybe you'd like to have some extra features that need to be developed.
+This project is about freedom and privacy but not necessarily about free beer. We feel like it was a mistake on 
+our side to state there will be no costs, because clearly we have huge expenses, your server hardware will have a price tag and then maybe you'd like to have some extra features that need to be developed.
 
-It's fair to say that users with basic needs will have no additional monthly costs. We are also way more productive and effective per dollar (or euro) than commercial projects. If you include development time, hardware and travel expenses, we'll have spent $100k+ when this is done.
+It's fair to say that users with basic needs will have no monthly costs. We were also way more productive and effective per dollar (or euro) than commercial projects and learned a lot on top of it.
+An earlier version of this document contained a rough number, but at the end of the day it doesn't matter.
 
-You're invited to come to our place and work for free if you think time and travel expenses should not be counted. Please also bring some free test devices and use the internet on your mobile phone while working 16 to 20 hours per day. Just to give you an idea, please don't feel sorry for us! We're adults and are fully aware what we have gotten ourselves into.
-
-Basically all established OSS companies make 90% of their revenue with enterprise customers, that's why private users and single developers typically get everything for free. Obviously that doesn't work if you have only private users. In our opinion it makes the most sense to finance this like all public infrastructure, our expenses are peanuts compared to building a road. 
+Basically all established OSS companies make 90% of their revenue with enterprise customers, that's why private users and single developers typically get everything for free. Obviously that doesn't work if you have only private users that refuse to share their data on top of it. In our opinion it would have made sense to finance this like all public infrastructure, our expenses are peanuts compared to building a road.
 
 ## Lessons learned ##
 
@@ -27,9 +25,9 @@ Having done mostly commercial projects in the last 10+ years, it is important fo
 
 That's great but doesn't mean independent developers should not do this full-time or pay everything themselves without asking the community for support. In fact, crowdfunding is a common way to cover development expenses and it's strange to criticize us for not delivering a complete product before we ask.
 
-In no way do we spurn other OSS projects like [OpenStreetMap](https://www.openstreetmap.org/), as a [Twitter](https://dl.photoprism.org/assets/screenshots/nuance-and-tone.png) user suggested. We just stated the fact that even a non-commercial app can't use their API for production, which is perfectly fine. On the other hand, that doesn't mean we have to provide this service for free to our users. 
+In no way do we spurn other OSS projects like OpenStreetMap, as a Twitter user suggested. We just stated the fact that even a non-commercial app can't use their API for production, which is perfectly fine. On the other hand, that doesn't mean we have to provide this service for free to our users. 
 
-We understand money is a very sensitive topic most of our users don't engage with. For this reason, we'll exclude this topic from our social media communication from now on.
+**We understand money is a very sensitive topic most of our users don't engage with. For this reason, we'll exclude this topic from our social media communication from now on.**
 
 ## Related ##
 
