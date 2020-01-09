@@ -1,5 +1,4 @@
 ## Why this has to be free software ##
-
 <img src="https://farm5.staticflickr.com/4870/30944177807_8f5e131277_z_d.jpg" width="320" height="320" align="right" /> 
 
 The development of every commercial product is focused on monetization. We've [[built similar apps more than once|Mediencenter]] and every single time the constraints of working in a profit-oriented corporate environment were an impediment. 
