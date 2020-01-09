@@ -23,6 +23,12 @@ https://places.photoprism.org/v1/location/149ce78563
 }
 ```
 
+## Pricing ##
+
+Here's an [example](https://opencagedata.com/pricing) for the pricing of commercial reverse lookup APIs:
+
+![opencagedata.com](https://dl.photoprism.org/assets/screenshots/opencagedata-pricing.png)
+
 ## Open Source Libraries ##
 - https://github.com/Leaflet/Leaflet - JavaScript library for mobile-friendly interactive maps
 - https://github.com/tidwall/tile38 - a geospatial database and realtime geofencing server
