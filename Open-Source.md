@@ -6,13 +6,21 @@ We are sure we can do better with only a fraction of the budget. Simplicity - th
 
 > Simple, elegant solutions are more effective, but they are harder to find than complex ones, and they require more time, which we too often believe to be unaffordable.<br>— <cite>Niklaus Wirth, CACM, Feb. 1985</cite>
 
-## Funding ##
+## How it feels for us ##
 
-Please [reach out to us](mailto:hello@photoprism.org) if you work for an organization that can [support our project](https://dl.photoprism.org/slides/PhotoPrism.pdf) as we are looking for a way to continue doing this full-time. See [SPONSORS.md](https://github.com/photoprism/photoprism/blob/develop/SPONSORS.md).
+This project is about freedom but not necessarily about free beer. We feel like it was a mistake on 
+our side to state there will be no costs, because clearly we have huge expenses, your server hardware
+is not for free and then maybe you'd like to have some extra features that need to be developed.
 
-Grants and donations will be used for [[organizing meetups|meetups]], [[running our servers|Infrastructure]], visiting conferences, buying test devices, offering rewards for contributions, and covering our cost of living.
+Many users probably don't understand this as most of today's popular projects are backed by corporations like Microsoft, Facebook or Google.
 
-Our long-term strategy includes finding a sustainable way of covering our costs e.g. by selling optional services or receiving regular donations.
+It's fair to say that users with basic needs will have no monthly costs. We are also way more productive and effective per dollar (or euro) than commercial projects. If you include development time, hardware and travel expenses, we'll have spent $100k+ when this is done.
+
+You're invited to come to our place and work for free if you think time and travel expenses should not be counted. Please also bring some free test devices and use the internet on your mobile phone while working 16 to 20 hours per day. Just to give you an idea, please don't feel sorry for us! We're adults and are fully aware what we have gotten ourselves into.
+
+Basically all established OSS companies make 90% of their revenue with enterprise customers, that's why private users and single developers typically get everything for free. Obviously that doesn't work if you have only private users. In our opinion it makes the most sense to finance this like all public infrastructure, our expenses are peanuts compared to building a road. 
+
+## Related ##
 
 - [PhotoPrism](https://dl.photoprism.org/slides/PhotoPrism.pdf) pitch deck / executive summary
 - [Pitching your product will kill your fundraising](https://techcrunch.com/2019/04/12/why-pitching-your-product-will-kill-your-fundraising/) - TechCrunch
