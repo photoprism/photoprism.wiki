@@ -1,12 +1,6 @@
 ## Little by little, we build our nest 🐣 ##
 
-### When will PhotoPrism be done? ###
-
-It's clear many users are waiting for a stable release while only very few donate or help with development. This project is about freedom but not necessarily about free beer. We are not Google and don't have billions of dollars on our bank accounts to give away to our fans in exchange for their data. It's also somewhat disappointing how little support we get by companies and especially public organizations. Not a single dollar. Every politician wants to support Open Source and warns social media is bad for your privacy, but only very few are willing to help those that actually do something.
-
-The consequence is that we are forced to think about monetization. We honestly didn't expect this will be an issue and didn't ask for anything the first year. Thank you very much to our few sponsors! We still love each and everyone of you, even those that send multiple pages of written requirements and then ask every week when it is done ;)
-
-### Milestones ###
+### Milestones ####
 
 - Released working proof-of-concept for core [[technologies]] and [[user interface|Screenshots]].
 - Published Developer Guide containing all information necessary to [[get you started|Getting Started]] as contributor.
@@ -48,11 +42,13 @@ The consequence is that we are forced to think about monetization. We honestly d
   - we can find and reject potentially offensive content with our NSFW detector (also based on TensorFlow)
 
 ## Current Activities ##
-- Next, we'll finish Places and do performance tests & optimizations so that large photo collections can be indexed and searched without issues. We also need to further improve our Geocoding API for good results and performance.
+- Next, we'll finish Places and do performance tests & optimizations so that large photo collections can be indexed and searched without issues. We also need to further improve our Geocoding API for good results and performance. 
+- Some contributors work on improved metadata extraction and additional TensorFlow models.
 
 ## What can you do? ##
 - Everyone is invited to contribute sample image files for testing, see https://dl.photoprism.org/samples/
 - Any help with reaching out to potential sponsors and related OSS projects is highly appreciated.
+- Please report bugs and test with uncommon or broken files at home.
 
 ---
 
