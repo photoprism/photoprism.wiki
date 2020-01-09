@@ -24,6 +24,8 @@ This page demonstrates and discusses the effects of JPEG compression: http://fot
 
 Image classification obviously works better with sharp images, so it's possible you'll get less accurate labels with higher compression. Please share your experience.
 
+If size limit is exceeded, for example because you use a large screen, originals will be used for displaying images in the frontend.
+
 ## Resampling Filters ##
 
 Original image:
