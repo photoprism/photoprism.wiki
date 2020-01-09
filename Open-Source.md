@@ -20,6 +20,16 @@ You're invited to come to our place and work for free if you think time and trav
 
 Basically all established OSS companies make 90% of their revenue with enterprise customers, that's why private users and single developers typically get everything for free. Obviously that doesn't work if you have only private users. In our opinion it makes the most sense to finance this like all public infrastructure, our expenses are peanuts compared to building a road. 
 
+## Lessons learned ##
+
+Having done mostly commercial projects in the last 10+ years, it is important for us to explore various forms of funding and communication for independent Open Source projects. As mentioned above, many of today's popular projects are backed by corporations.
+
+That's a good thing and we profit from it, but doesn't mean independent developers should not do this full-time or pay everything themselves without asking the community for support. In fact, crowdfunding is a common way to cover development expenses and it's strange to criticize us for not delivering a complete product before we ask.
+
+In no way do we spurn other OSS projects like [OpenStreetMap](https://www.openstreetmap.org/), as a Twitter user suggested. We just state the fact that even a non-commercial app can't use their API for production, which is perfectly fine. On the other hand, that doesn't mean we have to provide this service for free to our users. 
+
+We understand money is a very sensitive topic most of our users don't engage with. For this reason, we'll exclude this topic from our social media communication from now on.
+
 ## Related ##
 
 - [PhotoPrism](https://dl.photoprism.org/slides/PhotoPrism.pdf) pitch deck / executive summary
