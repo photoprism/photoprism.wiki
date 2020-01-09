@@ -27,7 +27,7 @@ Having done mostly commercial projects in the last 10+ years, it is important fo
 
 That's great but doesn't mean independent developers should not do this full-time or pay everything themselves without asking the community for support. In fact, crowdfunding is a common way to cover development expenses and it's strange to criticize us for not delivering a complete product before we ask.
 
-In no way do we spurn other OSS projects like [OpenStreetMap](https://www.openstreetmap.org/), as a Twitter user suggested. We just stated the fact that even a non-commercial app can't use their API for production, which is perfectly fine. On the other hand, that doesn't mean we have to provide this service for free to our users. 
+In no way do we spurn other OSS projects like [OpenStreetMap](https://www.openstreetmap.org/), as a [Twitter](https://dl.photoprism.org/assets/screenshots/nuance-and-tone.png) user suggested. We just stated the fact that even a non-commercial app can't use their API for production, which is perfectly fine. On the other hand, that doesn't mean we have to provide this service for free to our users. 
 
 We understand money is a very sensitive topic most of our users don't engage with. For this reason, we'll exclude this topic from our social media communication from now on.
 
