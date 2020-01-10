@@ -30,9 +30,15 @@ https://places.photoprism.org/v1/location/149ce78563
 
 Geocoding requests are NOT logged, but we can of course see cached items in MariaDB without personal information. That's the point of a cache. Will most likely be randomly distributed with some hot spots around tourist attractions. We don't have time to visit more than 1000 locations daily, just to see if one of our users is currently there. While doing research for this, we've learned that other providers may log IPs and use the data however they like though.
 
+Because of HTTPS, your internet provider can't see the exact request, just that you contacted our server.
+
 Our API approximates coordinates, encodes them with S2 and doesn't care about street or house number:
 
 ![](https://pbs.twimg.com/media/EN9AoYdWkAIqVDD?format=jpg&name=medium)
+
+[Benchmarks](https://github.com/tsliwowicz/go-wrk) show that we can handle up to 2500 req/s. Compare this with the pricing of commercial providers and you'll see the value.
+
+If you still don't trust us or simply love to build this on your own: We use a 6-core Intel Xeon processor, 320 GB of SSD and 16 GB of memory for the start. Due to the properties of S2 cell IDs, scaling and sharding should be easy if needed.
 
 ## Open Source Libraries ##
 - https://github.com/Leaflet/Leaflet - JavaScript library for mobile-friendly interactive maps
