@@ -1,4 +1,6 @@
-We've recently started working on [PhotoPrism Places: Reverse Geocoding API](https://github.com/photoprism/photoprism-places) to replace / wrap OpenStreetMap for better performance, more privacy and added value by enriching it with additional information like a list of public events that have taken place at a location. This can be used to automatically create albums of popular music festivals or large sports events like Olympia.
+We've recently launched [PhotoPrism Places](https://github.com/photoprism/photoprism-places), a Geocoding API that replaces OpenStreetMap development infrastructure. Our users now enjoy much better performance, higher availability and more privacy. In addition, we're going to add information about public events that have taken place at a location. This can be used to automatically create albums of popular music festivals or sports events.
+
+We are happy to assist other OSS projects that don't have the time or expertise to run their own infrastructure.
 
 ## Example Request ## 
 
@@ -9,7 +11,6 @@ https://places.photoprism.org/v1/location/149ce78563
   "id":"149ce78563",
   "name":"Pink Beach",
   "category":"nature",
-  "suburb":"",
   "timezone":"Europe/Athens",
   "lat":35.26963621850717,
   "lng":23.53695076231683,
@@ -19,15 +20,19 @@ https://places.photoprism.org/v1/location/149ce78563
     "city":"Chrisoskalitissa",
     "state":"Crete",
     "country":"gr"
-  }
+  },
+  "events":[],
+  "licence":"Data © OpenStreetMap contributors, ODbL 1.0, see https://osm.org/copyright"
 }
 ```
 
-## Pricing ##
+## Privacy ##
 
-Here's an [example](https://opencagedata.com/pricing) for the pricing of commercial reverse lookup APIs:
+Geocoding requests are NOT logged, but we can of course see cached items in MariaDB without personal information. That's the point of a cache. Will most likely be randomly distributed with some hot spots around tourist attractions. We don't have time to visit more than 1000 locations daily, just to see if one of our users is currently there. While doing research for this, we've learned that other providers may log IPs and use the data however they like though.
 
-![opencagedata.com](https://dl.photoprism.org/assets/screenshots/opencagedata-pricing.png)
+Our API approximates coordinates, encodes them with S2 and doesn't care about street or house number:
+
+![](https://pbs.twimg.com/media/EN9AoYdWkAIqVDD?format=jpg&name=medium)
 
 ## Open Source Libraries ##
 - https://github.com/Leaflet/Leaflet - JavaScript library for mobile-friendly interactive maps
