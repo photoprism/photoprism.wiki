@@ -38,7 +38,7 @@ Our API approximates coordinates, encodes them with S2 and doesn't care about st
 
 [Benchmarks](https://github.com/tsliwowicz/go-wrk) show that we can handle up to 2500 req/s. Compare this with the pricing of commercial providers and you'll see the value.
 
-If you still don't trust us or simply love to build this on your own: We use a 6-core Intel Xeon processor, 320 GB of SSD and 16 GB of memory. Due to the properties of S2 cell IDs, scaling and sharding should be easy if needed.
+If you still don't trust us or enjoy building this on your own: We use a 6-core Intel Xeon processor, 320 GB of SSD and 16 GB of memory. Due to the properties of S2 cell IDs, scaling and sharding should be easy if needed. Source code is public, in addition you'll have to download at ~100 GB of data.
 
 ## Open Source Libraries ##
 - https://github.com/Leaflet/Leaflet - JavaScript library for mobile-friendly interactive maps
