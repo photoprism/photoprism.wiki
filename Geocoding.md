@@ -22,7 +22,7 @@ https://places.photoprism.org/v1/location/149ce78563
     "country":"gr"
   },
   "events":[],
-  "licence":"Data © OpenStreetMap contributors, ODbL 1.0, see https://osm.org/copyright"
+  "licence":"Data © OpenStreetMap contributors"
 }
 ```
 
