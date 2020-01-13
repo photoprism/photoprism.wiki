@@ -32,7 +32,7 @@ Geocoding requests are NOT logged, but developers can of course see cached items
 
 Because of HTTPS, your internet provider can't see the exact request, just that you contacted a server.
 
-The API approximates coordinates, encodes them with S2 and doesn't care about street or house number:
+The API approximates coordinates, encodes them with [S2](https://s2geometry.io/resources/s2cell_statistics.html) and doesn't care about street or house number:
 
 ![](https://pbs.twimg.com/media/EN9AoYdWkAIqVDD?format=jpg&name=medium)
 
