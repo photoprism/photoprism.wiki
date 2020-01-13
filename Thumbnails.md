@@ -46,6 +46,25 @@ Image classification obviously works better with sharp images, so it's possible 
 
 If size limit is exceeded, for example because you use a large screen, originals will be used for displaying images in the frontend. This might result in the image displayed with wrong rotation if the browser doesn't rotate it automatically.
 
+## Sizes ##
+
+
+Name      | Source    | Width  | Height  | Use               |
+:---------|:----------|:------:|:-------:|:------------------|
+colors    | fit_720   | 3      | 3       | colors            |
+tile_50   | tile_500  | 50     | 50      | maps              |
+tile_100  | tile_500  | 100    | 100     | maps              |
+tile_224  | tile_500  | 224    | 224     | tensorflow        |
+left_224  | fit_720   | 224    | 224     | tensorflow        |
+right_224 | fit_720   | 224    | 224     | tensorflow        |
+tile_500  |           | 500    | 500     | preview           |
+fit_720   |           | 720    | 720     | lightbox          |
+fit_1280  | fit_2048  | 1280   | 1024    | lightbox          |
+fit_1920  | fit_2048  | 1920   | 1200    | lightbox          |
+fit_2048  |           | 2048   | 2048    | lightbox          |
+fit_2560  |           | 2560   | 1600    | lightbox / retina |
+fit_3840  |           | 3840   | 2400    | lightbox / retina |
+
 ## Filters ##
 
 Source: https://ijarcce.com/wp-content/uploads/2016/02/IJARCCE-7.pdf
