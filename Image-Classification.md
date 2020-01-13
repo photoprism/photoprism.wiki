@@ -16,6 +16,10 @@ tabby cat:
 
 This was necessary because we didn't find a [taxonomy](https://wordnet.princeton.edu/) suitable for consumers (mainly just scientific ones) and needed a lot of control to fine tune terms and their probability thresholds. The raw results would not be useful to the average user. Indexing too many words, categories and alternatives also negatively affects performance and [leads to noise](https://github.com/photoprism/photoprism/issues/160).
 
+## Updating labels ##
+
+After editing or adding labels in [rules.yml](https://github.com/photoprism/photoprism/blob/develop/internal/classify/rules.yml), you now have to run `make generate` in the main project directory to generate native Go source from this file.
+
 ## Pre-trained Models ##
 Source: https://github.com/tensorflow/models/blob/master/research/slim/README.md
 
