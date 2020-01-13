@@ -1,6 +1,26 @@
-We use the [disintegration/imaging](https://github.com/disintegration/imaging) package to create thumbnails using a high-quality resampling filter (Lanczos).
+We use the [disintegration/imaging](https://github.com/disintegration/imaging) package to create thumbnails.
 
-## JPEG Compression and Size ##
+For best results, you should (at least) set jpeg quality to 95 and use the "lanczos" filter. Obviously this will require significantly more storage and CPU time.
+
+## Config Options ##
+
+`--thumb-quality value, -q value`
+
+jpeg quality of thumbnails (25-100) (default: 90) [$PHOTOPRISM_THUMB_QUALITY]
+
+`--thumb-size value, -s value`
+
+pre-render size limit in pixels (720-3840) (default: 2048) [$PHOTOPRISM_THUMB_SIZE]
+
+`--thumb-limit value, -x value`
+
+on-demand size limit in pixels (720-3840) (default: 3840) [$PHOTOPRISM_THUMB_LIMIT]
+
+`--thumb-filter value, -f value`
+
+resample filter (blackman, lanczos, cubic or linear) (default: "cubic") [$PHOTOPRISM_THUMB_FILTER]
+
+## Example ##
 
 You can limit the size of JPEG thumbnails using the `-s` parameter when you run commands:
 
