@@ -60,7 +60,7 @@ interpolated value is simply their sum divided by four.
 This technique performs interpolation in both directions,
 horizontal and vertical. This technique gives better result
 than nearest neighbor interpolation and take less
-computation time compare to bicubic interpolation.
+computation time compared to bicubic interpolation.
 
 ### Cubic ###
 
@@ -77,24 +77,20 @@ superior in smooth signal region.
 
 ### Lanczos ###
 
-Lanczos interpolation function is a mathematical formula
+The Lanczos interpolation function is a mathematical formula
 used to smoothly interpolate the value of a digital
 image between its samples. It maps each sample of the
 given image to a translated and scaled copy of the Lanczos
 kernel, which is a sinc function windowed by the central
 hump of a dilated sinc function. The sum of these
 translated and scaled kernels is then evaluated at the
-desired pixel [16]. Lanczos interpolation has the best
+desired pixel. Lanczos interpolation has the **best
 properties in terms of detail preservation and minimal
-generation of aliasing artifacts for geometric
-transformations not involving strong down sampling. The
-number of neighboring pixels for consideration varies as
-the order of the kernel. If the order is chosen to be 2, 16
-pixels are considered while if the order is 3, 36
-neighboring pixels are utilized for interpolation. However
-the higher order Lanczos interpolation require high
-computational time, which make them not suitable for
-many commercial software.
+generation of aliasing artifacts** for geometric
+transformations not involving strong down sampling. 
+However higher order Lanczos interpolation requires high
+computational time, which makes it unsuitable for
+most commercial software.
 
 ### Blackman ###
 
