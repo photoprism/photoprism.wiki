@@ -14,6 +14,12 @@ We also need to compile static assets like JS and CSS files into our binary. Thi
 
 ⇨ https://github.com/gin-gonic/gin#build-a-single-binary-with-templates
 
+## Podman ##
+
+Here's a great blog post on how to run PhotoPrism with Podman on CentOS:
+
+https://lukas.zapletalovi.com/2020/01/deploy-photoprism-in-centos-80.html
+
 ## Build and test production images for Docker ##
 
 ```
