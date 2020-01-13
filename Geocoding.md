@@ -38,7 +38,7 @@ The API approximates coordinates, encodes them with [S2](https://s2geometry.io/r
 
 ## Performance ##
 
-First [benchmarks](https://github.com/tsliwowicz/go-wrk) show that up to 2500 req/s can be handled. Compare this with the pricing of commercial providers and you'll see the value.
+First [benchmarks](https://github.com/tsliwowicz/go-wrk) show that up to 2500 req/s can be handled. Compare this with the pricing of commercial providers and you'll see the value. Response times range from 10ms to 7μs, depending on the query and cache.
 
 If you prefer running this on-site: We use a 6-core Intel Xeon processor, 320 GB of SSD and 16 GB of memory. 
 In addition you'll have to download ~100 GB of data.
