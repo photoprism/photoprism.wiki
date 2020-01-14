@@ -46,6 +46,7 @@ Due to the properties of S2 cell IDs, scaling and sharding should be easy if nee
 
 ## Event Discovery ##
 - https://schedjoules.github.io/event-discovery-api/#introduction
+- https://www.gdeltproject.org/data.html#rawdatafiles
 
 ## Open Source Libraries ##
 - https://github.com/Leaflet/Leaflet - JavaScript library for mobile-friendly interactive maps
