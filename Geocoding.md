@@ -44,6 +44,9 @@ If you prefer running this on-site: We use a 6-core Intel Xeon processor, 320 GB
 In addition you'll have to download ~100 GB of data.
 Due to the properties of S2 cell IDs, scaling and sharding should be easy if needed.
 
+## Event Discovery ##
+- https://schedjoules.github.io/event-discovery-api/#introduction
+
 ## Open Source Libraries ##
 - https://github.com/Leaflet/Leaflet - JavaScript library for mobile-friendly interactive maps
 - https://github.com/tidwall/tile38 - a geospatial database and realtime geofencing server
