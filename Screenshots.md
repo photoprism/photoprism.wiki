@@ -51,6 +51,13 @@ Improved UI with flat look, photo upload and powerful filters as well as new pag
 
 ![](https://dl.photoprism.org/assets/wiki/screenshots/20190703-photoprism-map.jpg)
 
+![](https://dl.photoprism.org/assets/wiki/screenshots/20190703-photoprism-map.jpg)
+
+## January 14, 2020 ##
+
+![](https://dl.photoprism.org/assets/wiki/screenshots/20200114-photoprism-map-clustering.jpg)
+
+
 Next: **[[UI-Components]]**
 
 Back to: **[[Frontend]]**
