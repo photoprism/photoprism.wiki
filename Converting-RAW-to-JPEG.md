@@ -1,6 +1,18 @@
-PhotoPrism aims at providing excellent support for [RAW images](https://en.wikipedia.org/wiki/Raw_image_format) of all camera brands and models. Most photographers don't use JPEG as the primary file format when shooting with a DSLR, sometimes there's not even a JPEG version of a photo yet. 
+Many photographers store their originals in some sort of lossless RAW format instead of compressed JPEG, especially when shooting with a Digital SLR. Some [mobile phones](https://www.fredericpaulussen.be/how-to-raw-photos-huawei-p30-pro/) also support RAW or use HEIC/HEIF for a similar purpose. PhotoPrism aims at providing excellent support for all [RAW](https://en.wikipedia.org/wiki/Raw_image_format) formats, independent of camera brand and model. Please let us know when there is an issue with your specific device.
 
-Since we need JPEGs to create smaller [[thumbnails]] and browsers only support JPEG, a JPEG version should be created for every RAW during import (keep both files and avoid showing duplicates in the UI). While there are many tools for that, not all of them provide the same image quality and support [XMP sidecar](https://en.wikipedia.org/wiki/Extensible_Metadata_Platform) files:
+Web browsers in general can not display RAW image files. They need to be converted, which is what our import and convert commands do. You'll find a checkbox for this step in our Web UI.
+
+In addition, PhotoPrism now also supports TIFF, PNG, BMP and GIF files. Be aware that files in those formats often don't contain useful metadata and are typically used for screenshots, charts, graphs and icons only.
+
+### Read-only mode ###
+
+Conversion is disabled in read-only mode because creating JPEGs from RAW is a pretty expensive operation and it makes sense to put the JPEG next to the RAW so that it can be found and used again in the future. Otherwise it might not be possible to match the files again and you don't want to put the expensively created JPEG file in a temporary directory or do all this on the fly in memory, unless you have a really fast computer. Most users want to make a backup of their files, so files that belong together should not be randomly distributed across the file system.
+
+However, we see the point of [users who want to use PhotoPrism as a read-only photo viewer](https://github.com/photoprism/photoprism/issues/189) that should not create any files in their originals directory. The easiest solution is to create JPEGs manually or use another tool you trust to do this automatically.
+
+With some effort, it would be possible to extract preview images in hopefully acceptable quality from many RAW formats and use those in read-only mode. Alternatively, JPEGs could be created in the cache directory. Note that JPEGs in full-resolution are relatively large and you won't be able to find or reuse them as files there have a different naming scheme.
+
+## Comparison of RAW to JPEG converters ##
 
 - [darktable](https://www.darktable.org/) - popular open-source photography app and raw developer; available for Mac, Linux and Windows; supports XMP (compatible with photoshop/lightroom?)
 - Mac OS X ships with [sips](https://coderwall.com/p/nhp7mq/convert-raw-photos-to-jpg-in-the-mac-os-terminal): `sips -s format jpeg IMAGE.RAW --out IMAGE.JPG`
@@ -9,7 +21,6 @@ Since we need JPEGs to create smaller [[thumbnails]] and browsers only support J
 - [digiKam](https://www.digikam.org/about/) - open-source digital photo management application based on Qt (KDE); available for Mac, Linux and Windows; supports XMP (compatible with photoshop/lightroom?)
 - [UFRaw](http://ufraw.sourceforge.net/) - Unidentified Flying Raw is a utility to read and manipulate raw images from digital cameras
 
-### Raw-Converter Comparison ###
 Tool | Command line options| Compatible OS | JPG Diff* | XMP support | Possible settings | EXIF Diff* | Compatible with Raspberry (ARM64)
 ------------ | ------------- | ------------ | ------------- | ------------ | ------------ | ------------| ------------
 [Darktable](https://www.darktable.org/usermanual/en/overview_chapter.html) | 1) `darktable-cli IMG_0310.CR2  IMG_0310_darktable1.jpg` 2) `darktable-cli IMG_0310_EDITED.CR2 IMG_0310_EDITED.xmp IMG_0310_EDITED_darktable2.jpg` | MacOSx, Linux, Windows | **** | yes (but seems to be not compatible with adobe xmps) | ? | **** | [yes](https://launchpad.net/ubuntu/artful/arm64/darktable)
