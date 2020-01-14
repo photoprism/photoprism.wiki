@@ -1,4 +1,4 @@
-We are using the [rwcarlsen/goexif](https://github.com/rwcarlsen/goexif) package to extract EXIF information from RAW and JPEG files.
+We are using the [dsoprea/go-exif](https://github.com/dsoprea/go-exif) package to extract EXIF information.
 
 ## PhotoPrism Supported ##
 
