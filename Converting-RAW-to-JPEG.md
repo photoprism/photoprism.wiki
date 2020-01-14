@@ -6,11 +6,13 @@ In addition, PhotoPrism now also supports TIFF, PNG, BMP and GIF files. Be aware
 
 ### Read-only mode ###
 
-Conversion is disabled in read-only mode because creating JPEGs from RAW is a pretty expensive operation and it makes sense to put the JPEG next to the RAW so that it can be found and used again in the future. Otherwise it might not be possible to match the files again and you don't want to put the expensively created JPEG file in a temporary directory or do all this on the fly in memory, unless you have a really fast computer. Most users want to make a backup of their files, so files that belong together should not be randomly distributed across the file system.
+Conversion is currently disabled in read-only mode because creating JPEGs from RAW is a pretty expensive operation and it makes sense to put the JPEG next to the RAW so that it can be found and used again in the future. Otherwise it might not be possible to match the files again and you don't want to put the expensively created JPEG file in a temporary directory or do all this on the fly in memory, unless you have a really fast computer. Most users want to make a backup of their files, so files that belong together should not be randomly distributed across the file system. 20 years from now, it's probably easier to open a JPEG than render a proprietary RAW file again in good quality.
 
 However, we see the point of [users who want to use PhotoPrism as a read-only photo viewer](https://github.com/photoprism/photoprism/issues/189) that should not create any files in their originals directory. The easiest solution is to create JPEGs manually or use another tool you trust to do this automatically.
 
-With some effort, it would be possible to extract preview images in hopefully acceptable quality from many RAW formats and use those in read-only mode. Alternatively, JPEGs could be created in the cache directory. Note that JPEGs in full-resolution are relatively large and you won't be able to find or reuse them as files there have a different naming scheme.
+With some effort, it might be possible to extract preview images in acceptable quality from many RAW formats and use those in read-only mode. Alternatively, JPEGs could be created in the cache directory with all the disadvantages mentioned above, the storage will be gone one way or the other. Note that JPEGs in full-resolution are relatively large and you won't be able to find or reuse them as files there have a different naming scheme.
+
+If you have a good idea how to solve this and make our users happy, let us know!
 
 ## Comparison of RAW to JPEG converters ##
 
