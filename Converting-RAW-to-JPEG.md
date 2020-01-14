@@ -10,7 +10,7 @@ Conversion is currently disabled in read-only mode because creating JPEGs from R
 
 However, we see the point of [users who want to use PhotoPrism as a read-only photo viewer](https://github.com/photoprism/photoprism/issues/189) that should not create any files in their originals directory. The easiest solution is to create JPEGs manually or use another tool you trust to do this automatically.
 
-With some effort, it might be possible to extract preview images in acceptable quality from many RAW formats and use those in read-only mode. Alternatively, JPEGs could be created in the cache directory with all the disadvantages mentioned above, the storage will be gone one way or the other. Note that JPEGs in full-resolution are relatively large and you won't be able to find or reuse them as files there have a different naming scheme based on the hash of the original file.
+With some effort, it might be possible to extract embedded JPEGs in acceptable quality from many RAW formats and use those in read-only mode. Alternatively, JPEGs could be created in the cache directory with all the disadvantages mentioned above, the storage will be gone one way or the other. Note that JPEGs in full-resolution are relatively large and you won't be able to find or reuse them as files there have a different naming scheme based on the hash of the original file.
 
 If you have a good idea how to solve this and make our users happy, let us know!
 
