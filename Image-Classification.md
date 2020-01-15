@@ -16,7 +16,7 @@ tabby cat:
 
 This was necessary because we didn't find a [taxonomy](https://wordnet.princeton.edu/) suitable for consumers (mainly just scientific ones) and needed a lot of control to fine tune terms and their probability thresholds. The raw results were [not useful](https://github.com/photoprism/photoprism/issues/160) to a typical user. Indexing too many words, categories and alternatives also negatively affects performance and [leads to noise](https://github.com/photoprism/photoprism/issues/160). 
 
-It tooks us several months of testing until we were happy with the results and there are still labels to improve.
+It took us several months of testing until we were happy with the results and there are still labels to improve.
 
 ## Updating labels ##
 
