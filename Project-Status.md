@@ -40,10 +40,16 @@
   - multiple files and albums can be downloaded as zip file
   - the server can send updates to the client via websockets (e.g. server logs and photo count)
   - we can find and reject potentially offensive content with our NSFW detector (also based on TensorFlow)
+- January 2020:
+  - Many performance improvements and reduced [thumbnail quality defaults](https://github.com/photoprism/photoprism/issues/157) to make PhotoPrism work on every computer.
+  - Continued working on our [Geocoding API](https://github.com/photoprism/photoprism-places), now doesn't use any OpenStreetMap services in the background anymore.
+  - Released a new UI for Places, based on [Mapbox GL](https://docs.mapbox.com/mapbox-gl-js/overview/) and [MapTiler Cloud](https://cloud.maptiler.com/maps/streets/): https://demo.photoprism.org/places
+  - [Guy Sheffer](https://github.com/guysoft) made progress working on a [Docker image for the Raspberry Pi](https://github.com/photoprism/photoprism/issues/109).
 
 ## Current Activities ##
 - Next, we'll finish Places and do performance tests & optimizations so that large photo collections can be indexed and searched without issues. We also need to further improve our Geocoding API for good results and performance. 
 - Some contributors work on improved metadata extraction and additional TensorFlow models.
+- File Browser (https://github.com/filebrowser/filebrowser) was archived by its maintainer last week. Maybe we can make this part of our project somehow. Added an [issue](https://github.com/photoprism/photoprism/issues/201) for this.
 
 ## What can you do? ##
 - Everyone is invited to contribute sample image files for testing, see https://dl.photoprism.org/samples/
