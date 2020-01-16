@@ -23,6 +23,9 @@ It took us several months of testing until we were happy with the results and th
 After editing or adding labels in [rules.yml](https://github.com/photoprism/photoprism/blob/develop/internal/classify/rules.yml), you now have to run `make generate` in the main project directory to generate native Go source from this file.
 
 ## Pre-trained Models ##
+
+See also: [TensorFlow Hub](https://tfhub.dev/)
+
 Source: https://github.com/tensorflow/models/blob/master/research/slim/README.md
 
 Neural nets work best when they have many parameters, making them powerful
