@@ -45,6 +45,7 @@
   - Continued working on our [Geocoding API](https://github.com/photoprism/photoprism-places), now doesn't use any OpenStreetMap services in the background anymore.
   - Released a new UI for Places, based on [Mapbox GL](https://docs.mapbox.com/mapbox-gl-js/overview/) and [MapTiler Cloud](https://cloud.maptiler.com/maps/streets/): https://demo.photoprism.org/places
   - [Guy Sheffer](https://github.com/guysoft) made progress working on a [Docker image for the Raspberry Pi](https://github.com/photoprism/photoprism/issues/109).
+  - [Dustin Oprea](https://github.com/dsoprea) refactored [Exif data extraction from images](https://github.com/photoprism/photoprism/issues/172) for additional performance.
 
 ## Current Activities ##
 - Next, we'll finish Places and do performance tests & optimizations so that large photo collections can be indexed and searched without issues. We also need to further improve our Geocoding API for good results and performance. 
