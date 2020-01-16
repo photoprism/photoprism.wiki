@@ -12,7 +12,7 @@ However, we see the point of [users who want to use PhotoPrism as a read-only ph
 
 With some effort, it might be possible to extract embedded JPEGs in acceptable quality from many RAW formats and use those in read-only mode. Alternatively, JPEGs could be created in the cache directory with all the disadvantages mentioned above, the storage will be gone one way or the other. Note that JPEGs in full-resolution are relatively large and you won't be able to find or reuse them as files there have a different naming scheme based on the hash of the original file.
 
-If you have a good idea how to solve this and make our users happy, let us know!
+Idea: Put converted images in `cache/converted` by default with an option to automatically move / copy them to the `originals` directory. Feedback welcome.
 
 ## Comparison of RAW to JPEG converters ##
 
