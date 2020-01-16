@@ -46,11 +46,13 @@
   - Released a new UI for Places, based on [Mapbox GL](https://docs.mapbox.com/mapbox-gl-js/overview/) and [MapTiler Cloud](https://cloud.maptiler.com/maps/streets/): https://demo.photoprism.org/places
   - [Guy Sheffer](https://github.com/guysoft) made progress working on a [Docker image for the Raspberry Pi](https://github.com/photoprism/photoprism/issues/109).
   - [Dustin Oprea](https://github.com/dsoprea) refactored [Exif data extraction from images](https://github.com/photoprism/photoprism/issues/172) for additional performance.
+  - [XMP support](https://github.com/photoprism/photoprism/wiki/XMP) now working as a proof-of-concept (read-only).
 
 ## Current Activities ##
-- Next, we'll finish Places and do performance tests & optimizations so that large photo collections can be indexed and searched without issues. We also need to further improve our Geocoding API for good results and performance. 
-- Some contributors work on improved metadata extraction and additional TensorFlow models.
+- We'll continue to improve Places and do performance tests & optimizations so that large photo collections can be indexed and searched without issues.
+- [Nicola](https://github.com/nic25) is having a look at TensorFlow models for [scene category classification](https://github.com/photoprism/photoprism/issues/175).
 - File Browser (https://github.com/filebrowser/filebrowser) was archived by its maintainer last week. Maybe we can make this part of our project somehow. Added an [issue](https://github.com/photoprism/photoprism/issues/201) for this.
+- Also on our [todo list](https://github.com/photoprism/photoprism/issues): Improved authentication & authorization, View / Edit Metadata,...
 
 ## What can you do? ##
 - Everyone is invited to contribute sample image files for testing, see https://dl.photoprism.org/samples/
