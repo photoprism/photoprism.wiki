@@ -14,6 +14,18 @@ With some effort, it might be possible to extract embedded JPEGs in acceptable q
 
 Idea: Put converted images in `cache/converted` by default with an option to automatically move / copy them to the `originals` directory. Feedback welcome.
 
+## Darktable ##
+
+We've recently upgraded Darktable from 2.6.2 to 3.1.0. Since the old PPA is not maintained anymore, we switched to this repository that is hosted by SuSE:
+
+https://software.opensuse.org/download.html?project=graphics:darktable:master&package=darktable
+
+Note that you can only run one instance of `darktable-cli` because it uses a lock file. If you run it more than once, it will fail.
+
+### Using Darktable as library ###
+
+We had the idea to use [cgo](https://golang.org/cmd/cgo/) and link directly against `libdarktable.so` to convert RAW images to JPEG, see [darktable-dev mailing list](https://www.mail-archive.com/darktable-dev@lists.darktable.org/msg03608.html). However this requires calling/wrapping a large number of C functions and also has other [disadvantages](https://dave.cheney.net/2016/01/18/cgo-is-not-go). The idea is postponed until a clear benefit becomes visible. Running `darktable-cli` or any other binary that does the job (see above) seems to be the way to go.
+
 ## Comparison of RAW to JPEG converters ##
 
 - [darktable](https://www.darktable.org/) - popular open-source photography app and raw developer; available for Mac, Linux and Windows; supports XMP (compatible with photoshop/lightroom?)
@@ -76,17 +88,7 @@ https://github.com/adobe-photoshop/generator-core
 
 See https://photo.stackexchange.com/questions/39532/command-line-approach-to-develop-raw-images-with-adobe-xmp-sidecars
 
-## Darktable ##
-
-We've recently upgraded Darktable from 2.6.2 to 3.1.0. Since the old PPA is not maintained anymore, we switched to this repository that is hosted by SuSE:
-
-https://software.opensuse.org/download.html?project=graphics:darktable:master&package=darktable
-
-Note that you can only run one instance of `darktable-cli` because it uses a lock file. If you run it more than once, it will fail.
-
-### Using Darktable as library ###
-
-We had the idea to use [cgo](https://golang.org/cmd/cgo/) and link directly against `libdarktable.so` to convert RAW images to JPEG, see [darktable-dev mailing list](https://www.mail-archive.com/darktable-dev@lists.darktable.org/msg03608.html). However this requires calling/wrapping a large number of C functions and also has other [disadvantages](https://dave.cheney.net/2016/01/18/cgo-is-not-go). The idea is postponed until a clear benefit becomes visible. Running `darktable-cli` or any other binary that does the job (see above) seems to be the way to go.
+This needs further investigation. Contributions welcome!
 
 ## Todo / Reading List ##
 
