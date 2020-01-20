@@ -2,7 +2,7 @@ To simplify running PhotoPrism on a server, you may prefer to use [Docker Compos
 
 ### Step 1: Configure ###
 
-Download [docker-compose.yml](https://dl.photoprism.org/docker/docker-compose.yml) (right click and *Save Link As...*) to a directory of your choice and edit directory names as needed:
+Download [docker-compose.yml](https://dl.photoprism.org/docker/docker-compose.yml) (right click and *Save Link As...* or use `wget`) to a directory of your choice and edit directory names as needed:
 
 ```
 wget https://dl.photoprism.org/docker/docker-compose.yml
