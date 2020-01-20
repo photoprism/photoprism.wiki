@@ -37,6 +37,7 @@ CMD photoprism start
 - https://www.telepresence.io/ - a local development environment for a remote Kubernetes cluster
 
 ## Links ##
+- https://github.com/estesp/manifest-tool
 - https://github.com/docker/app
 - https://github.com/moby/moby
 - https://hub.docker.com/r/multiarch/qemu-user-static/ - quemu for building multiarch images with Docker
