@@ -2,14 +2,16 @@ To simplify running PhotoPrism on a server, you may prefer to use [Docker Compos
 
 ### Step 1: Configure ###
 
-Download the config file [docker-compose.yml](https://raw.githubusercontent.com/photoprism/photoprism/master/docker/photoprism/docker-compose.yml) (right click and *Save Link As...*) to a directory of your choice.
+Download [docker-compose.yml](https://dl.photoprism.org/docker/docker-compose.yml) (right click and *Save Link As...*) to a directory of your choice and edit directory names as needed:
+
+```
+wget https://dl.photoprism.org/docker/docker-compose.yml
+```
 
 By default, a folder named `Photos` in your home directory will be used to store all images. You don't need to create it.
 
 PhotoPrism will also create the following sub-directories in your `Photos` folder: `Import`, `Export` and `Originals`. Copy photos to `Import` and import them from there, if you want to avoid duplicates.
 Files that can not be imported - like videos - will stay in the `Import` directory, nothing gets lost.
-
-If you prefer to use different directory names, you can change them in `docker-compose.yml`. See inline comments for instructions.
 
 ### Step 2: Run ###
 
@@ -19,11 +21,13 @@ Open a terminal, go to the directory in which you saved the config file and run 
 docker-compose up -d
 ```
 
-The Web frontend is now available at http://localhost:2342/. The port can be changed in `docker-compose.yml`. Remember to run `docker-compose restart` every time you touch the config.
+Now open http://localhost:2342/ in a Web browser to see the user interface. The default password is "photoprism".
+
+The port can be changed in `docker-compose.yml`. Remember to run `docker-compose restart` after changing the configuration. 
 
 ### Step 3: Import ###
 
-Connect to the application container and run `photoprism import` after putting files in the `Import` folder:
+Import photos from the Web UI or connect to the application container and run `photoprism import` after putting files in the `Import` folder:
 
 ```
 docker-compose exec photoprism bash
