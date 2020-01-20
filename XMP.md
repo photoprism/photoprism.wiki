@@ -9,7 +9,7 @@ Please send more XMP files for testing ([pull request](https://github.com/photop
 https://github.com/photoprism/photoprism/tree/develop/internal/meta/testdata
 
 ## Todo ##
-- Experiment with Adobe Lightroom to see how it uses sidecar files
+- Experiment with Adobe Lightroom to see how it uses sidecar files. The new version doesn't seem to use XMP to automatically sync metadata anymore, probably because Adobe focuses on cloud storage. Needs further investigation.
 - Create a matrix showing what fields are used/supported by which application/tool (Photoshop, Lightroom, Darktable and others, see [[Converting RAW to JPEG]]
 - Read http://www.exiv2.org/tags-xmp-crs.html (Camera Raw Schema)
 
