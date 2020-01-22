@@ -49,6 +49,10 @@ Due to the properties of S2 cell IDs, scaling and sharding should be easy if nee
 - https://www.gdeltproject.org/data.html#rawdatafiles
 
 ## Open Source Libraries ##
+- https://tegola.io/ - An open source vector tile server written in Go
+- https://tegola.io/tutorials/tegola-with-open-layers/ - Using Tegola with OpenLayers
+- https://github.com/go-spatial/tegola-osm - scripts for importing and running a mirror of OSM with tegola 
+- https://pelias.io/ - Pelias Geocoder ([GitHub](https://github.com/pelias/pelias))
 - https://github.com/Leaflet/Leaflet - JavaScript library for mobile-friendly interactive maps
 - https://github.com/tidwall/tile38 - a geospatial database and realtime geofencing server
 - https://github.com/melihmucuk/geocache - an in-memory cache that is suitable for geolocation based applications
