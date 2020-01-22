@@ -111,6 +111,7 @@ DELF: DEep Local Features
 Source: http://www.asimovinstitute.org/neural-network-zoo/
 
 ## Links ##
+- https://ai.facebook.com/blog/roberta-an-optimized-method-for-pretraining-self-supervised-nlp-systems/ - An optimized method for pretraining self-supervised NLP systems
 - https://github.com/zihangdai/xlnet - Generalized Autoregressive Pretraining for Language Understanding
 - https://pjreddie.com/darknet/yolo/ - real time image detection
 - https://pjreddie.com/darknet/imagenet/ - using use Darknet to classify images
