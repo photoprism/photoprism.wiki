@@ -46,6 +46,7 @@ In no way do we spurn other OSS projects like OpenStreetMap, as a Twitter user s
 - [Gradient Ventures](https://gradient.google/) - Investing in the future of AI
 - [OSS Captial](https://oss.capital/) - Open source software eats everything
 - [15 bekannte Pitch Decks](https://www.deutsche-startups.de/2016/01/04/15-bekannte-pitch-decks/) - von deutsche-startups.de
+- [Buddhify: Why we are different](https://buddhify.com/why-we-are-different/) - Made by a family business
 
 ## Maintaining, Contributing & Diversity ##
 
