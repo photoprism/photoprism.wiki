@@ -77,5 +77,6 @@ Code: https://github.com/photoprism/photoprism/blob/develop/internal/photoprism/
 ## Tutorials ##
 - https://developers.google.com/maps/solutions/store-locator/clothing-store-locator#findnearsql
 - https://blog.mastermaps.com/2014/08/showing-geotagged-photos-on-leaflet-map.html - Showing geotagged photos on a Leaflet map
+- https://rubenspgcavalcante.github.io/leaflet-ant-path/ - Animate polylines as ants walking in a path
 
 **[[Back to Metadata|Metadata]]** - see also: [[Color Extraction]], [[Face Recognition]], [[Image Classification]]
