@@ -111,6 +111,7 @@ DELF: DEep Local Features
 Source: http://www.asimovinstitute.org/neural-network-zoo/
 
 ## Links ##
+- https://github.com/zihangdai/xlnet - Generalized Autoregressive Pretraining for Language Understanding
 - https://pjreddie.com/darknet/yolo/ - real time image detection
 - https://pjreddie.com/darknet/imagenet/ - using use Darknet to classify images
 - https://github.com/ZanLabs/go-yolo - Golang binding for YOLO/Darknet recognition framework
