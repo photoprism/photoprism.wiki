@@ -6,6 +6,22 @@
 
 > Any fool can make something complicated. It takes a genius to make it simple.<br />— <cite>Woody Guthrie</cite>
 
+## Colors ##
+
+Our UI themes should all contain a color spectrum so that they look like a prism:
+
+- https://www.schemecolor.com/?s=colorful
+- https://www.schemecolor.com/?s=google
+- https://www.schemecolor.com/memories-of-the-garden.php
+- https://www.schemecolor.com/double-disclosure.php
+- https://www.schemecolor.com/true-lovers-color-scheme.php
+- https://www.schemecolor.com/sunset-painting.php
+- https://www.schemecolor.com/happy-with-self.php
+
+It's easiest to use the context menu for this:
+
+![context menu](https://dl.photoprism.org/assets/wiki/docs/prism-context-menu.jpg)
+
 ## Links ##
 - [[Screenshots]] - development of our user interface in time lapse ⏱
 - [[Open Source]] - why this has to be free software
