@@ -57,6 +57,13 @@ Improved UI with flat look, photo upload and powerful filters as well as new pag
 
 ![](https://dl.photoprism.org/assets/wiki/screenshots/20200115-photoprism-maps.jpg)
 
+## January 24, 2020 ##
+
+![](https://dl.photoprism.org/assets/wiki/screenshots/20200124-login.jpg)
+
+![](https://dl.photoprism.org/assets/wiki/screenshots/20200124-prism-context-menu.jpg)
+
+![](https://dl.photoprism.org/assets/wiki/screenshots/20200124-edit-photo-dialog.jpg)
 
 Next: **[[UI-Components]]**
 
