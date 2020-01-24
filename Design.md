@@ -6,6 +6,12 @@
 
 > Any fool can make something complicated. It takes a genius to make it simple.<br />— <cite>Woody Guthrie</cite>
 
+## Icons ##
+
+Since Vuetify is based on Material Design, we stick with the following icons and only use other icons when absolutely necessary (e.g. for sharing):
+
+https://material.io/resources/icons/
+
 ## Colors ##
 
 Our UI themes should all contain a color spectrum so that they look like a prism:
