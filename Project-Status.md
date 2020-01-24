@@ -51,6 +51,7 @@
   - Image for Raspberry Pi is now frequently updated with the latest code on the `master` branch.
   - Implemented complete password protection (public mode without password is still available): [#216](https://github.com/photoprism/photoprism/issues/216)
   - Started working on photo edit dialog: https://github.com/photoprism/photoprism/issues/212
+  - Updated screenshots to document development progress: https://github.com/photoprism/photoprism/wiki/Screenshots
 
 ## Current Activities ##
 - We'll continue to improve Places and do performance tests & optimizations so that large photo collections can be indexed and searched without issues.
