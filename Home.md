@@ -9,7 +9,7 @@ If you have a question or an idea, you are welcome to [contact us via email](mai
 Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) / [easy](https://github.com/photoprism/photoprism/issues?q=is%3Aissue+is%3Aopen+label%3Aeasy) can be good (first) contributions.
 
 ## Developer Guide ☕️ ##
-+ [[Project Status]] - recent progress and next steps
++ **[[Project Status]]** - recent progress and next steps
 + [[Getting Started]] - information necessary to get you started as contributor
   + [[Setup]] - how to set up your development environment
   + [[Directories]] - directory overview
