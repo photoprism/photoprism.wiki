@@ -4,6 +4,8 @@ Web browsers in general can not display RAW image files. They need to be convert
 
 In addition, PhotoPrism now also supports TIFF, PNG, BMP and GIF files. Be aware that files in those formats often don't contain useful metadata and are typically used for screenshots, charts, graphs and icons only.
 
+![](https://pbs.twimg.com/media/EPN3nNhW4AMggk8?format=jpg&name=large)
+
 ### Read-only mode ###
 
 Conversion is currently disabled in read-only mode because creating JPEGs from RAW is a pretty expensive operation and it makes sense to put the JPEG next to the RAW so that it can be found and used again in the future. Otherwise it might not be possible to match the files again and you don't want to put the expensively created JPEG file in a temporary directory or do all this on the fly in memory, unless you have a really fast computer. Most users want to make a backup of their files, so files that belong together should not be randomly distributed across the file system. 20 years from now, it's probably easier to open a JPEG than render a proprietary RAW file again in good quality.
