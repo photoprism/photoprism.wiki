@@ -16,6 +16,7 @@ https://material.io/resources/icons/
 
 Our UI themes should all contain a color spectrum so that they look like a prism:
 
+- https://www.nordtheme.com/#palettes-modularity
 - https://www.schemecolor.com/?s=colorful
 - https://www.schemecolor.com/?s=google
 - https://www.schemecolor.com/memories-of-the-garden.php
