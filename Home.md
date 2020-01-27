@@ -35,6 +35,7 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
   + [[REST API]] - for client / server communication 
   + [[Localization]] - adaptation for different languages and cultures 
   + [[Browsers]] - list of supported browsers
+  + [[Add translations]] - hpw to add translations
 + [[Mobile Apps]] - ios/android app development
 + [[Commands]] - command-line interface
 + [[Photo Library]] - supported file types and directory structure
