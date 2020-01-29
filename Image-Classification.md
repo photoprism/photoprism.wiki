@@ -14,11 +14,11 @@ tabby cat:
   see: cat
 ```
 
+<img src="https://pbs.twimg.com/media/EPdSzWNX0AELgCJ?format=jpg&name=medium" width="330" align="right" /> 
+
 This was necessary because we didn't find a [taxonomy](https://wordnet.princeton.edu/) suitable for consumers (mainly just scientific ones) and needed a lot of control to fine tune terms and their probability thresholds. The raw results were [not useful](https://github.com/photoprism/photoprism/issues/160) to a typical user. Indexing too many words, categories and alternatives also negatively affects performance and [leads to noise](https://github.com/photoprism/photoprism/issues/160). 
 
 It took us several months of testing until we were happy with the results and there are still labels to improve.
-
-![](https://pbs.twimg.com/media/EPcyA0YXsAAytGw?format=jpg&name=medium)
 
 ## Updating labels ##
 
