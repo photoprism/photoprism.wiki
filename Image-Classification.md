@@ -18,6 +18,8 @@ This was necessary because we didn't find a [taxonomy](https://wordnet.princeton
 
 It took us several months of testing until we were happy with the results and there are still labels to improve.
 
+![](https://pbs.twimg.com/media/EPcyA0YXsAAytGw?format=jpg&name=medium)
+
 ## Updating labels ##
 
 After editing or adding labels in [rules.yml](https://github.com/photoprism/photoprism/blob/develop/internal/classify/rules.yml), you now have to run `make generate` in the main project directory to generate native Go source from this file.
