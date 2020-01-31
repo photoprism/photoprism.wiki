@@ -18,7 +18,7 @@ on-demand size limit in pixels (720-3840) (default: 3840) [$PHOTOPRISM_THUMB_LIM
 
 `--thumb-filter value, -f value`
 
-resample filter (blackman, lanczos, cubic or linear) (default: "cubic") [$PHOTOPRISM_THUMB_FILTER]
+resample filter (blackman, lanczos, cubic or linear) (default: "lanczos") [$PHOTOPRISM_THUMB_FILTER]
 
 ## Example ##
 
