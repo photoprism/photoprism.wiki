@@ -1,6 +1,6 @@
 We use the [disintegration/imaging](https://github.com/disintegration/imaging) package to create thumbnails.
 
-For best results, you should (at least) set jpeg quality to 95 and use the "lanczos" filter. Obviously this will require significantly more storage and CPU time.
+For best results, you should (at least) set jpeg quality to 95 and use the "lanczos" filter. Obviously this will require significantly more storage and CPU time. From our experience, "cubic" might be 30% faster than "lanczos" on modern desktop and server CPUs. Keep in mind that you only need to create thumbnails once and then can enjoy them for the rest of your life.
 
 ## Config Options ##
 
