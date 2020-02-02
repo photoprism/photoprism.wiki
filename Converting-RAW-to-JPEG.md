@@ -16,13 +16,17 @@ With some effort, it might be possible to extract embedded JPEGs in acceptable q
 
 Idea: Put converted images in `cache/converted` by default with an option to automatically move / copy them to the `originals` directory. Feedback welcome.
 
+## Sips ##
+
+On a Mac, PhotoPrism can convert multiple files at once using Sips (pre-installed on OS X). It is not available for other operating systems, as far as we know.
+
 ## Darktable ##
 
-We've recently upgraded Darktable from 2.6.2 to 3.1.0. Since the old PPA is not maintained anymore, we switched to this repository that is hosted by SuSE:
+We've recently upgraded Darktable from 2.6.2 to 3.0.0. Since the old PPA is not maintained anymore, we switched to this repository that is hosted by SuSE:
 
 https://software.opensuse.org/download.html?project=graphics:darktable:master&package=darktable
 
-Note that you can only run one instance of `darktable-cli` because it uses a lock file. If you run it more than once, it will fail.
+Note that PhotoPrism can only run one instance of `darktable-cli` because it uses a lock file. If you run it more than once, it will fail. Be prepared to wait a bit.
 
 ### Using Darktable as library ###
 
