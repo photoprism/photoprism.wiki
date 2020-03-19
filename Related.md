@@ -10,6 +10,7 @@ Links to related projects, applications and services.
 - [digiKam](https://www.digikam.org/about/) - open-source digital photo management application based on Qt (KDE); available for Mac, Linux and Windows
 
 ## Personal Cloud (Home) ##
+- [FreeNAS](https://www.freenas.org/)
 - [MediaGoblin](https://mediagoblin.org/) - a free software media publishing platform that anyone can run
 - [Synology Photo Station](https://www.synology.com/en-global/dsm/feature/photo_station)
 - [Synology Moments](https://www.synology.com/en-global/dsm/feature/moments) - [Review](https://www.neowin.net/news/review-of-three-new-synology-applications-drive-moments-and-office)
