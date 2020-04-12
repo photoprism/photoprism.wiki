@@ -28,7 +28,7 @@ Now - inside this terminal - you can run tests and commands:
 ```
 make all
 make test
-./photoprism start
+./photoprism -p start
 ```
 
 You can see a list of all `make` targets in our [Makefile](https://github.com/photoprism/photoprism/blob/develop/Makefile). For example, `make install` will build a `photoprism` production binary without debug information and install it in the user's directory including all assets.
