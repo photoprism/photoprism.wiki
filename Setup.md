@@ -1,6 +1,8 @@
 Before you start, make sure you have [Git](https://git-scm.com/downloads) and [Docker](https://store.docker.com/search?q=docker&type=edition&offering=community) installed on your system.
 Instead of using Docker, you can create your own development environment
-based on our [Dockerfile](https://github.com/photoprism/photoprism/blob/develop/docker/development/Dockerfile) (not recommended). You'll need [Go](https://golang.org/dl/) >= 1.13, [TensorFlow for C](https://www.tensorflow.org/install/lang_c), [Make](http://www.gnu.org/software/make//make.html), [NPM](https://nodejs.org/en/download/) and [MySQL](https://dev.mysql.com/downloads/mysql/) (or MariaDB). Without Docker, test results will be less reliable and you also won't be able to use our other Dockerfiles (e.g. for TensorFlow).
+based on our [Dockerfile](https://github.com/photoprism/photoprism/blob/develop/docker/development/Dockerfile) (not recommended). You'll need [Go](https://golang.org/dl/) >= 1.13, [TensorFlow for C](https://www.tensorflow.org/install/lang_c), [Make](http://www.gnu.org/software/make//make.html), [NPM](https://nodejs.org/en/download/) and [MySQL](https://dev.mysql.com/downloads/mysql/) (or MariaDB). Without Docker, test results will be less reliable and you also won't be able to use our other Dockerfiles.
+
+Examples in our [Getting Started](https://docs.photoprism.org/en/latest/getting-started/docker-compose/) guide may not work for the development Docker image as it doesn't contain a pre-compiled `photoprism` binary, you need to download dependencies, build and install it first.
 
 **Step 1:** Run [Git](https://getcomposer.org/) to clone this project:
 
