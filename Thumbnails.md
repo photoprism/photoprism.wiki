@@ -4,21 +4,25 @@ For best results, you should (at least) set jpeg quality to 95 and use the "lanc
 
 ## Config Options ##
 
-`--thumb-quality value, -q value`
+`--jpeg-quality value, -q value`
 
-jpeg quality of thumbnails (25-100) (default: 90) [$PHOTOPRISM_THUMB_QUALITY]
+set to 95 for high-quality thumbnails (25-100) (default: 90) [$PHOTOPRISM_JPEG_QUALITY]
 
 `--thumb-size value, -s value`
 
-pre-render size limit in pixels (720-3840) (default: 2048) [$PHOTOPRISM_THUMB_SIZE]
+default thumbnail size limit in pixels (720-3840) (default: 2048) [$PHOTOPRISM_THUMB_SIZE]
 
 `--thumb-limit value, -x value`
 
-on-demand size limit in pixels (720-3840) (default: 3840) [$PHOTOPRISM_THUMB_LIMIT]
+on-demand thumbnail size limit in pixels (720-3840) (default: 3840) [$PHOTOPRISM_THUMB_LIMIT]
+
+`--thumb-uncached, -u`
+
+on-demand rendering of default thumbnails (high memory and cpu usage) [$PHOTOPRISM_THUMB_UNCACHED]
 
 `--thumb-filter value, -f value`
 
-resample filter (blackman, lanczos, cubic or linear) (default: "lanczos") [$PHOTOPRISM_THUMB_FILTER]
+resample filter (best to worst: blackman, lanczos, cubic, linear) (default: "lanczos") [$PHOTOPRISM_THUMB_FILTER]
 
 ## Example ##
 
