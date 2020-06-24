@@ -67,6 +67,9 @@ Improved UI with flat look, photo upload and powerful filters as well as new pag
 
 ![](https://pbs.twimg.com/media/EPN3nNhW4AMggk8?format=jpg&name=large)
 
+## June 24, 2020 ##
+
+![](https://dl.photoprism.org/assets/wiki/screenshots/20200624-preview.jpg)
 
 Next: **[[UI-Components]]**
 
