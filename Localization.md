@@ -1,1 +1,0 @@
-Our first release will be available in English only. This page is for collecting useful links and information.
