@@ -10,7 +10,7 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
 
 ## Developer Guide ☕️ ##
 + **[[Project Status]]** - recent progress and next steps
-+ [[Getting Started]] - information necessary to get you started as contributor
++ [Getting Started](https://docs.photoprism.org/developer-guide/) - information necessary to get you started as contributor
   + [[Setup]] - how to set up your development environment
   + [[Directories]] - directory overview
   + [[Configuration]] - configuration parameters and methods
