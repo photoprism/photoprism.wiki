@@ -24,27 +24,6 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
   + [[Privacy]] - data protection, privacy and the cloud
 + [[Mobile Apps]] - ios/android app development
 + [[Commands]] - command-line interface
-+ [[Photo Library]] - supported file types and directory structure
-  + [[Importing]] - importing new images
-  + [[Storage]] - database and file system storage explained
-  + [[Converting RAW to JPEG]] - how to create jpegs from uncompressed images
-  + [[High Efficiency Image File Format]] - HEIF is a new file format for images
-  + [[Thumbnails]] - low resolution versions of originals for viewing and sharing
-  + [[Samples]] - we  still need samples for the most common cameras
-+ [[Metadata]] - embedded, in sidecar files or computed via machine learning
-  + [[Geocoding]] - OpenStreetMap and Google Maps
-  + [[Color Extraction]] - what colors are dominant and relevant
-  + [[Image Classification]] - automated tagging using tensorflow 
-  + [[Face Recognition]] - how to detect and recognise human faces 
-  + [[XMP]] is the only [[Sidecar File|Sidecar Files]] format we currently support
-  + [[EXIF]] - exchangeable image file format (embedded)
-  + [Edit EXIF](https://github.com/photoprism/photoprism/wiki/Edit-EXIF-metadata-for-testing) - edit EXIF metadata for testing 
-+ [[Technologies]]
-  + [[Golang]] - helpful hints and resources for developers
-  + [[TensorFlow]] - information concerning the use of TensorFlow
-  + [[Docker]] - our docker environment
-  + [[Broadway]] - HTML5 display server for using desktop apps in a browser
-  + [[External APIs]] - API docs for Facebook, Twitter, Instagram, etc
 + [[Infrastructure]] - infrastructure overview and domains
   + [[Hosting]] - pricing, comparison, recommendations
   + [[Homepage]] - things related to our public homepage
