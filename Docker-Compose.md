@@ -1,4 +1,5 @@
-To simplify running PhotoPrism on a server, you may prefer to use [Docker Compose](https://docs.docker.com/compose/) - a tool for defining and running multi-container Docker applications.
+[See here](https://docs.photoprism.org/getting-started/docker-compose/)
+<!-- To simplify running PhotoPrism on a server, you may prefer to use [Docker Compose](https://docs.docker.com/compose/) - a tool for defining and running multi-container Docker applications.
 
 ### Step 1: Configure ###
 
@@ -42,4 +43,4 @@ photoprism index
 
 You should now be able to see your photos. You can continue using your favorite tools like Photoshop or Lightroom
 to edit images in the `Originals` folder. Run `photoprism index` to reindex them as needed.
-Even deleting and adding is possible. Easy, isn't it?
+Even deleting and adding is possible. Easy, isn't it? -->
