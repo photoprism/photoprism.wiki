@@ -22,14 +22,6 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
   + [[Kubernetes]] - for running in a Kubernetes cluster 
   + [[Security]] - finding and avoiding vulnerabilities
   + [[Privacy]] - data protection, privacy and the cloud
-+ [[Frontend]] - high-level overview, libraries and frameworks
-  + [[Screenshots]] - development of our user interface in time lapse ⏱
-  + [[UI Components]] - reusable building blocks
-  + [[Design]] - design guidelines and related links
-  + [[REST API]] - for client / server communication 
-  + [[Localization]] - adaptation for different languages and cultures 
-  + [[Browsers]] - list of supported browsers
-  + [[Add translations]] - how to add translations
 + [[Mobile Apps]] - ios/android app development
 + [[Commands]] - command-line interface
 + [[Photo Library]] - supported file types and directory structure
