@@ -1,4 +1,5 @@
-Running PhotoPrism on a Kubernetes cluster is pretty straightforward. 
+[See here](https://docs.photoprism.org/getting-started/kubernetes/)
+<!-- Running PhotoPrism on a Kubernetes cluster is pretty straightforward. 
 
 At a minimum, you can just define a Kubernetes `Service` and a `StatefulSet` and be up and running.
 For more real-world usage, you'll probably want to at least include persistent storage, 
@@ -128,3 +129,4 @@ spec:
   - hosts:
     - photoprism.my.domain
     secretName: photoprism-cert
+-->
