@@ -1,4 +1,5 @@
-> In any process, obsessing about the wait times will yield greater improvements than practically anything else, for longer than you might think. Automation, simplification, etc. are implementation details of that obsession.<br>— <cite>Dan North</cite>
+[See here](https://docs.photoprism.org/developer-guide/tests/)
+<!-- > In any process, obsessing about the wait times will yield greater improvements than practically anything else, for longer than you might think. Automation, simplification, etc. are implementation details of that obsession.<br>— <cite>Dan North</cite>
 
 # Unit Tests #
 ## Go ##
@@ -103,7 +104,7 @@ We decided to use TestCafe as tests are most stable and fast (because no waiting
 - https://funcunit.com/
 - https://www.browserstack.com/
 - http://nightwatchjs.org/ (used by [Mozilla's Coral Project](https://github.com/coralproject/talk))
-- https://developers.google.com/web/updates/2017/04/headless-chrome
+- https://developers.google.com/web/updates/2017/04/headless-chrome -->
 
 Next: **[[Issues]]**
 
