@@ -94,7 +94,7 @@ We decided to use TestCafe as tests are most stable and fast (because no waiting
 |Setup | easy via npm | easy via npm | easy via npm |
 |Usability | +++ |+++ | ++ |
 |Speed (3 tests) |2 min (headless chrome and firefox)<br> 1 min (only chrome headless)<br> 1 min (chrome headed)|5 min (headless electron)<br> 2,5 min (chrome headed)|7 min (chrome headed)<br> headless not working |
-|Stability | nice | unstable --> waiting times needed | unstable --> waiting times needed|
+|Stability | nice | unstable -> waiting times needed | unstable -> waiting times needed|
 |Documentation | +++ | ++ | ++|
 |Notes |easy to find elements |easy to find elements |additional library needed to find selectors by text|
 
