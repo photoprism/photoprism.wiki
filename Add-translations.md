@@ -1,1 +1,0 @@
-See https://docs.photoprism.org/developer-guide/translations/
