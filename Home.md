@@ -10,15 +10,9 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
 
 ## Developer Guide ☕️ ##
 + **[[Project Status]]** - recent progress and next steps
-+ [Getting Started](https://docs.photoprism.org/developer-guide/) - information necessary to get you started as contributor
-  + [[Setup]] - how to set up your development environment
-  + [[Directories]] - directory overview
-  + [[Configuration]] - configuration parameters and methods
-  + [[Tests]] - unit and acceptance testing
-  + [[Issues]] - bugs, ideas, epics and todos
-  + [[Pull Requests]] - how to submit code or documentation
-  + [[Code Quality]] - what quality means to us and how we measure it
-  + [[Documentation]] - godoc and docs.photoprism.org
++ [Getting Started](https://docs.photoprism.org/getting-started/)
++ [Developer Guide](https://docs.photoprism.org/developer-guide/)
++ [User Guide](https://docs.photoprism.org/user-guide/)
 + [[Community]] - the people behind the code
   + [[Love]] - what users love about this project
   + [[Open Source]] - why this has to be free software and related links
