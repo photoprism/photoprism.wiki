@@ -1,17 +1,7 @@
 **Quick Navigation**
-+ [[Table of contents|Home]]
-+ [[Project Status]]
-+ [[Getting Started]] / [[Setup]]
-+ [[Tests]] / [[Documentation]]
-+ [[Issues]] / [[Pull Requests]]
-+ [[Metadata]] / [[XMP]] / [[EXIF]]
-+ [[Technologies]] / [[Frontend]]
-+ [[Ideas]] / [[Related]] / [[Research]]
-+ [[Open Source]] / [[Design]]
-+ [[Community]] / [Team](https://docs.photoprism.org/en/latest/team/)
-+ [[FAQ]] / [[Glossary]] 
-
-Our user guide can be found on [docs.photoprism.org](https://docs.photoprism.org/en/latest/).
++ [Getting Started](https://docs.photoprism.org/getting-started/)
++ [Developer Guide](https://docs.photoprism.org/developer-guide/)
++ [User Guide](https://docs.photoprism.org/user-guide/)
 
 Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) / [easy](https://github.com/photoprism/photoprism/issues?q=is%3Aissue+is%3Aopen+label%3Aeasy) can be good (first) contributions.
 
