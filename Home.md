@@ -13,28 +13,6 @@ Issues labeled [help wanted](https://github.com/photoprism/photoprism/issues?q=i
 + [Getting Started](https://docs.photoprism.org/getting-started/)
 + [Developer Guide](https://docs.photoprism.org/developer-guide/)
 + [User Guide](https://docs.photoprism.org/user-guide/)
-+ [[Community]] - the people behind the code
-  + [[Love]] - what users love about this project
-  + [[Open Source]] - why this has to be free software and related links
-  + [[Meetups]] - you're welcome to join our regular meetings in Berlin
-+ [[Distribution]] - pre-built binaries for production / end users
-  + [[Docker Compose]] - for running our container image on servers
-  + [[Kubernetes]] - for running in a Kubernetes cluster 
-  + [[Security]] - finding and avoiding vulnerabilities
-  + [[Privacy]] - data protection, privacy and the cloud
-+ [[Mobile Apps]] - ios/android app development
-+ [[Commands]] - command-line interface
-+ [[Infrastructure]] - infrastructure overview and domains
-  + [[Hosting]] - pricing, comparison, recommendations
-  + [[Homepage]] - things related to our public homepage
-  + [[Hardware]] - for deep learning and development
-+ [[Ideas]] - collection of links, ideas and feedback
-  + [[Inbox]] - clipboard for unsorted correspondence
-  + [[Related]] - related / similar apps and services
-  + [[Concerns]] - list of user concerns
-  + [[Research]] - list of research papers and projects
-+ [[Glossary]] - definition of terms and acronyms
-+ [[FAQ]] - frequently asked questions
 
 ### Mailing List ###
 
@@ -42,9 +20,8 @@ Please join our [developers mailing list](https://groups.google.com/a/photoprism
 
 ### Developer Chat ###
 
-You are welcome to join our `#photoprism` channel on [gophers.slack.com](https://gophers.slack.com). If you don't have an account yet, you can create one on [invite.slack.golangbridge.org](https://invite.slack.golangbridge.org/). 
-
-There is also a [Gitter Chat](https://gitter.im/browseyourlife/community) available. 
+You are welcome to join our [Gitter Chat](https://gitter.im/browseyourlife/community)
+<!-- `#photoprism` channel on [gophers.slack.com](https://gophers.slack.com). If you don't have an account yet, you can create one on [invite.slack.golangbridge.org](https://invite.slack.golangbridge.org/). -->
 
 Please add important information from chat sessions to our Wiki or related GitHub issues.
 
